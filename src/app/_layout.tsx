@@ -17,6 +17,7 @@ import { getDatabase } from '@/db/database';
 import { getPreferences, loadSumiPersistedData } from '@/db/repositories';
 import { useSumiTheme } from '@/hooks/use-sumi-theme';
 import { getGeminiApiKey } from '@/services/gemini-analyzer';
+import { warmupAudioDb } from '@/services/tts-service';
 import { useAppStore } from '@/store/use-app-store';
 
 SplashScreen.preventAutoHideAsync();
@@ -55,6 +56,7 @@ export default function RootLayout() {
         hydrateSumi(sumiData);
         setHasGeminiKey(Boolean(apiKey));
         setDbReady(true, null);
+        warmupAudioDb();
       } catch (err) {
         if (!mounted) return;
         setDbReady(
