@@ -1,4 +1,3 @@
-import { Ionicons } from '@expo/vector-icons';
 import { Stack, useLocalSearchParams, useRouter } from 'expo-router';
 import React, { useEffect, useState } from 'react';
 import {
@@ -8,18 +7,20 @@ import {
   StyleSheet,
   Text,
   View,
-  useColorScheme,
 } from 'react-native';
 
 import { MiniQuizModal } from '@/components/mini-quiz-modal';
 import { SopSentenceView } from '@/components/sop-sentence-view';
+import { MicroLabel, SumiButton, WashiCard } from '@/components/sumi/sumi-ui';
 import { TokenDetailSheet } from '@/components/token-detail-sheet';
 import { SOP_ROLE_CONFIG } from '@/constants/sop-colors';
+import { SumiFonts } from '@/constants/sumi-theme';
 import {
   getSentenceWithNeighbors,
   savePreference,
   upsertSrsCard,
 } from '@/db/repositories';
+import { useSumiTheme } from '@/hooks/use-sumi-theme';
 import { speakJapanese, stopSpeaking } from '@/services/tts-service';
 import { useAppStore } from '@/store/use-app-store';
 import { KanjiDetail, SentenceBreakdown, SentenceToken } from '@/types/nihongo';
@@ -27,7 +28,7 @@ import { KanjiDetail, SentenceBreakdown, SentenceToken } from '@/types/nihongo';
 export default function DissectSentenceScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const router = useRouter();
-  const isDark = useColorScheme() === 'dark';
+  const { palette, isDark } = useSumiTheme();
 
   const showFurigana = useAppStore((s) => s.showFurigana);
   const showRomaji = useAppStore((s) => s.showRomaji);
@@ -99,8 +100,8 @@ export default function DissectSentenceScreen() {
     );
     setSavedBanner(
       inserted
-        ? `"${token.surface}" ditambahkan ke Review Deck!`
-        : `"${token.surface}" sudah ada di Review Deck.`
+        ? `"${token.surface}" ditambahkan ke Bookmark Review!`
+        : `"${token.surface}" sudah ada di Bookmark Review.`
     );
     bumpDataRevision();
   };
@@ -113,55 +114,44 @@ export default function DissectSentenceScreen() {
     });
     setSavedBanner(
       inserted
-        ? `Kanji "${kanji.char}" ditambahkan ke Review Deck!`
-        : `Kanji "${kanji.char}" sudah ada di Review Deck.`
+        ? `Kanji "${kanji.char}" ditambahkan ke Bookmark Review!`
+        : `Kanji "${kanji.char}" sudah ada di Bookmark Review.`
     );
     bumpDataRevision();
   };
 
   if (loading) {
     return (
-      <View style={[styles.center, { backgroundColor: isDark ? '#020617' : '#F8FAFC' }]}>
-        <ActivityIndicator size="large" color="#2563EB" />
+      <View style={[styles.center, { backgroundColor: palette.paper }]}>
+        <ActivityIndicator size="large" color={palette.shu} />
       </View>
     );
   }
 
   if (!sentence) {
     return (
-      <View style={[styles.center, { backgroundColor: isDark ? '#020617' : '#F8FAFC' }]}>
-        <Text style={{ color: isDark ? '#E2E8F0' : '#334155' }}>Kalimat tidak ditemukan.</Text>
+      <View style={[styles.center, { backgroundColor: palette.paper }]}>
+        <Text style={{ color: palette.inkSoft }}>Kalimat tidak ditemukan.</Text>
       </View>
     );
   }
 
   return (
-    <View style={[styles.root, { backgroundColor: isDark ? '#020617' : '#F8FAFC' }]}>
+    <View style={[styles.root, { backgroundColor: palette.paper }]}>
       <Stack.Screen options={{ title: sentence.lessonRef || 'Bedah Kalimat' }} />
 
       <ScrollView contentContainerStyle={styles.scrollContent}>
-        {/* Quick Toggles */}
         <View style={styles.toggleBar}>
           <Pressable
             onPress={() => togglePref('showFurigana', 'show_furigana', showFurigana)}
             style={[
               styles.toggleChip,
               {
-                backgroundColor: showFurigana
-                  ? isDark
-                    ? '#1E3A8A'
-                    : '#DBEAFE'
-                  : isDark
-                  ? '#1E293B'
-                  : '#FFFFFF',
-                borderColor: isDark ? '#334155' : '#CBD5E1',
+                borderColor: showFurigana ? palette.ai : palette.inkLine,
+                backgroundColor: showFurigana ? palette.paper2 : 'transparent',
               },
             ]}>
-            <Text
-              style={[
-                styles.toggleText,
-                { color: showFurigana ? (isDark ? '#93C5FD' : '#1D4ED8') : isDark ? '#94A3B8' : '#64748B' },
-              ]}>
+            <Text style={[styles.toggleText, { color: showFurigana ? palette.ai : palette.inkFaint }]}>
               あ Furigana {showFurigana ? 'ON' : 'OFF'}
             </Text>
           </Pressable>
@@ -171,21 +161,11 @@ export default function DissectSentenceScreen() {
             style={[
               styles.toggleChip,
               {
-                backgroundColor: showRomaji
-                  ? isDark
-                    ? '#1E3A8A'
-                    : '#DBEAFE'
-                  : isDark
-                  ? '#1E293B'
-                  : '#FFFFFF',
-                borderColor: isDark ? '#334155' : '#CBD5E1',
+                borderColor: showRomaji ? palette.ai : palette.inkLine,
+                backgroundColor: showRomaji ? palette.paper2 : 'transparent',
               },
             ]}>
-            <Text
-              style={[
-                styles.toggleText,
-                { color: showRomaji ? (isDark ? '#93C5FD' : '#1D4ED8') : isDark ? '#94A3B8' : '#64748B' },
-              ]}>
+            <Text style={[styles.toggleText, { color: showRomaji ? palette.ai : palette.inkFaint }]}>
               Aa Romaji {showRomaji ? 'ON' : 'OFF'}
             </Text>
           </Pressable>
@@ -195,72 +175,53 @@ export default function DissectSentenceScreen() {
             style={[
               styles.toggleChip,
               {
-                backgroundColor: showSopColors
-                  ? isDark
-                    ? '#1E3A8A'
-                    : '#DBEAFE'
-                  : isDark
-                  ? '#1E293B'
-                  : '#FFFFFF',
-                borderColor: isDark ? '#334155' : '#CBD5E1',
+                borderColor: showSopColors ? palette.shu : palette.inkLine,
+                backgroundColor: showSopColors ? palette.paper2 : 'transparent',
               },
             ]}>
-            <Text
-              style={[
-                styles.toggleText,
-                { color: showSopColors ? (isDark ? '#93C5FD' : '#1D4ED8') : isDark ? '#94A3B8' : '#64748B' },
-              ]}>
+            <Text style={[styles.toggleText, { color: showSopColors ? palette.shu : palette.inkFaint }]}>
               S-O-P {showSopColors ? 'ON' : 'OFF'}
             </Text>
           </Pressable>
         </View>
 
-        {/* Main Sentence Card */}
-        <View
-          style={[
-            styles.sentenceCard,
-            {
-              backgroundColor: isDark ? '#0F172A' : '#FFFFFF',
-              borderColor: isDark ? '#1E293B' : '#E2E8F0',
-            },
-          ]}>
+        <WashiCard>
           <View style={styles.cardTopRow}>
-            <Text style={[styles.refLabel, { color: isDark ? '#94A3B8' : '#64748B' }]}>
+            <MicroLabel>
               {sentence.speaker ? `Pembicara: ${sentence.speaker}` : sentence.lessonRef}
-            </Text>
+            </MicroLabel>
             <View style={styles.audioControls}>
               <Pressable
                 onPress={toggleRate}
-                style={[
-                  styles.rateBtn,
-                  { backgroundColor: isDark ? '#1E293B' : '#F1F5F9' },
-                ]}>
-                <Text style={[styles.rateText, { color: isDark ? '#E2E8F0' : '#334155' }]}>
+                style={[styles.rateBtn, { borderColor: palette.inkLine }]}>
+                <Text style={{ color: palette.inkSoft, fontSize: 11, fontWeight: '700' }}>
                   {ttsRate === 0.75 ? '🐢 0.75x' : '1.0x'}
                 </Text>
               </Pressable>
               <Pressable
                 onPress={() => speakJapanese(sentence.japanese, ttsRate)}
-                style={styles.speakSentenceBtn}>
-                <Ionicons name="volume-high" size={16} color="#FFFFFF" />
-                <Text style={styles.speakSentenceText}>Dengar</Text>
+                style={[styles.speakSentenceBtn, { backgroundColor: palette.ink }]}>
+                <Text style={{ color: palette.paper, fontSize: 12, fontWeight: '700' }}>
+                  🔊 Dengar
+                </Text>
               </Pressable>
             </View>
           </View>
 
-          <SopSentenceView
-            sentence={sentence}
-            selectedTokenId={selectedToken?.id ?? null}
-            onSelectToken={(t) => {
-              setSelectedToken(t);
-              setSavedBanner(null);
-            }}
-            showFurigana={showFurigana}
-            showRomaji={showRomaji}
-            showSopColors={showSopColors}
-          />
+          <View style={{ marginTop: 12 }}>
+            <SopSentenceView
+              sentence={sentence}
+              selectedTokenId={selectedToken?.id ?? null}
+              onSelectToken={(t) => {
+                setSelectedToken(t);
+                setSavedBanner(null);
+              }}
+              showFurigana={showFurigana}
+              showRomaji={showRomaji}
+              showSopColors={showSopColors}
+            />
+          </View>
 
-          {/* S-O-P Legend */}
           {showSopColors ? (
             <View style={styles.legendRow}>
               {(['TOPIC_SUBJECT', 'OBJECT', 'ADVERBIAL_TIME', 'PREDICATE'] as const).map(
@@ -271,10 +232,10 @@ export default function DissectSentenceScreen() {
                       <View
                         style={[
                           styles.legendDot,
-                          { backgroundColor: isDark ? cfg.darkBorder : cfg.lightBorder },
+                          { backgroundColor: isDark ? cfg.darkText : cfg.lightText },
                         ]}
                       />
-                      <Text style={[styles.legendText, { color: isDark ? '#94A3B8' : '#64748B' }]}>
+                      <Text style={{ color: palette.inkFaint, fontSize: 11 }}>
                         {cfg.labelId}
                       </Text>
                     </View>
@@ -288,41 +249,33 @@ export default function DissectSentenceScreen() {
             onPress={() => setShowTranslation((v) => !v)}
             style={[
               styles.translationBox,
-              {
-                backgroundColor: isDark ? '#1E293B' : '#F8FAFC',
-                borderColor: isDark ? '#334155' : '#E2E8F0',
-              },
+              { backgroundColor: palette.paper, borderColor: palette.inkLine },
             ]}>
             <View style={styles.transHeader}>
-              <Text style={[styles.transLabel, { color: isDark ? '#93C5FD' : '#2563EB' }]}>
-                Arti Bahasa Indonesia
+              <MicroLabel>Arti Bahasa Indonesia</MicroLabel>
+              <Text style={{ color: palette.inkFaint, fontSize: 11 }}>
+                {showTranslation ? 'Sembunyikan' : 'Tampilkan'}
               </Text>
-              <Ionicons
-                name={showTranslation ? 'eye-outline' : 'eye-off-outline'}
-                size={16}
-                color={isDark ? '#94A3B8' : '#64748B'}
-              />
             </View>
             {showTranslation ? (
               <>
-                <Text style={[styles.transText, { color: isDark ? '#F8FAFC' : '#0F172A' }]}>
+                <Text style={[styles.transText, { color: palette.ink, fontFamily: SumiFonts.sansBold }]}>
                   {sentence.translationId}
                 </Text>
                 {sentence.literalNote ? (
-                  <Text style={[styles.literalText, { color: isDark ? '#94A3B8' : '#64748B' }]}>
+                  <Text style={[styles.literalText, { color: palette.inkSoft }]}>
                     Pola: {sentence.literalNote}
                   </Text>
                 ) : null}
               </>
             ) : (
-              <Text style={[styles.hiddenHint, { color: isDark ? '#64748B' : '#94A3B8' }]}>
+              <Text style={{ color: palette.inkFaint, fontSize: 12, fontStyle: 'italic' }}>
                 Tap untuk lihat terjemahan...
               </Text>
             )}
           </Pressable>
-        </View>
+        </WashiCard>
 
-        {/* Token Detail Card */}
         <TokenDetailSheet
           token={selectedToken}
           ttsRate={ttsRate}
@@ -333,54 +286,34 @@ export default function DissectSentenceScreen() {
         />
       </ScrollView>
 
-      {/* Bottom Action Bar */}
       <View
         style={[
           styles.bottomBar,
-          {
-            backgroundColor: isDark ? '#0F172A' : '#FFFFFF',
-            borderTopColor: isDark ? '#1E293B' : '#E2E8F0',
-          },
+          { backgroundColor: palette.paper2, borderTopColor: palette.inkLine },
         ]}>
         <Pressable
           disabled={!prevId}
           onPress={() => prevId && router.replace(`/dissect/${prevId}`)}
           style={[styles.navBtn, !prevId && styles.navBtnDisabled]}>
-          <Ionicons
-            name="chevron-back"
-            size={18}
-            color={prevId ? (isDark ? '#E2E8F0' : '#0F172A') : '#64748B'}
-          />
-          <Text
-            style={[
-              styles.navBtnText,
-              { color: prevId ? (isDark ? '#E2E8F0' : '#0F172A') : '#64748B' },
-            ]}>
-            Sblm
+          <Text style={{ color: prevId ? palette.ink : palette.inkFaint, fontWeight: '700' }}>
+            ‹ Sblm
           </Text>
         </Pressable>
 
-        <Pressable onPress={() => setQuizOpen(true)} style={styles.quizBtn}>
-          <Ionicons name="flash" size={16} color="#FFFFFF" />
-          <Text style={styles.quizBtnText}>Latihan Cepat</Text>
-        </Pressable>
+        <SumiButton
+          label="⚡ Latihan Cepat"
+          tone="shu"
+          onPress={() => setQuizOpen(true)}
+          style={{ flex: 1, paddingVertical: 10 }}
+        />
 
         <Pressable
           disabled={!nextId}
           onPress={() => nextId && router.replace(`/dissect/${nextId}`)}
           style={[styles.navBtn, !nextId && styles.navBtnDisabled]}>
-          <Text
-            style={[
-              styles.navBtnText,
-              { color: nextId ? (isDark ? '#E2E8F0' : '#0F172A') : '#64748B' },
-            ]}>
-            Lanjut
+          <Text style={{ color: nextId ? palette.ink : palette.inkFaint, fontWeight: '700' }}>
+            Lanjut ›
           </Text>
-          <Ionicons
-            name="chevron-forward"
-            size={18}
-            color={nextId ? (isDark ? '#E2E8F0' : '#0F172A') : '#64748B'}
-          />
         </Pressable>
       </View>
 
@@ -395,165 +328,48 @@ export default function DissectSentenceScreen() {
 }
 
 const styles = StyleSheet.create({
-  root: {
-    flex: 1,
-  },
-  center: {
-    flex: 1,
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  scrollContent: {
-    padding: 16,
-    gap: 14,
-    paddingBottom: 24,
-  },
-  toggleBar: {
-    flexDirection: 'row',
-    flexWrap: 'wrap',
-    gap: 8,
-  },
+  root: { flex: 1 },
+  center: { flex: 1, alignItems: 'center', justifyContent: 'center' },
+  scrollContent: { padding: 16, gap: 14, paddingBottom: 24 },
+  toggleBar: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
   toggleChip: {
     borderWidth: 1,
-    borderRadius: 999,
-    paddingHorizontal: 12,
-    paddingVertical: 6,
+    borderRadius: 2,
+    paddingHorizontal: 10,
+    paddingVertical: 5,
   },
-  toggleText: {
-    fontSize: 12,
-    fontWeight: '700',
-  },
-  sentenceCard: {
-    borderWidth: 1,
-    borderRadius: 18,
-    padding: 16,
-    gap: 14,
-  },
+  toggleText: { fontSize: 11, fontWeight: '700' },
   cardTopRow: {
     flexDirection: 'row',
     justifyContent: 'space-between',
     alignItems: 'center',
     gap: 8,
   },
-  refLabel: {
-    flex: 1,
-    fontSize: 12,
-    fontWeight: '700',
-  },
-  audioControls: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 6,
-  },
-  rateBtn: {
-    borderRadius: 8,
-    paddingHorizontal: 8,
-    paddingVertical: 6,
-  },
-  rateText: {
-    fontSize: 12,
-    fontWeight: '700',
-  },
-  speakSentenceBtn: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 4,
-    backgroundColor: '#2563EB',
-    borderRadius: 8,
-    paddingHorizontal: 10,
-    paddingVertical: 6,
-  },
-  speakSentenceText: {
-    color: '#FFFFFF',
-    fontSize: 12,
-    fontWeight: '700',
-  },
-  legendRow: {
-    flexDirection: 'row',
-    flexWrap: 'wrap',
-    gap: 10,
-    paddingTop: 4,
-  },
-  legendItem: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 5,
-  },
-  legendDot: {
-    width: 9,
-    height: 9,
-    borderRadius: 99,
-  },
-  legendText: {
-    fontSize: 11,
-    fontWeight: '600',
-  },
+  audioControls: { flexDirection: 'row', alignItems: 'center', gap: 6 },
+  rateBtn: { borderWidth: 1, borderRadius: 2, paddingHorizontal: 8, paddingVertical: 5 },
+  speakSentenceBtn: { borderRadius: 2, paddingHorizontal: 10, paddingVertical: 5 },
+  legendRow: { flexDirection: 'row', flexWrap: 'wrap', gap: 10, marginTop: 12 },
+  legendItem: { flexDirection: 'row', alignItems: 'center', gap: 5 },
+  legendDot: { width: 8, height: 8, borderRadius: 99 },
   translationBox: {
     borderWidth: 1,
-    borderRadius: 12,
+    borderRadius: 2,
     padding: 12,
     gap: 4,
+    marginTop: 12,
   },
-  transHeader: {
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-    alignItems: 'center',
-  },
-  transLabel: {
-    fontSize: 11,
-    fontWeight: '700',
-    textTransform: 'uppercase',
-  },
-  transText: {
-    fontSize: 15,
-    fontWeight: '700',
-    lineHeight: 21,
-  },
-  literalText: {
-    fontSize: 12,
-    lineHeight: 17,
-    marginTop: 2,
-  },
-  hiddenHint: {
-    fontSize: 13,
-    fontStyle: 'italic',
-  },
+  transHeader: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
+  transText: { fontSize: 15, lineHeight: 21 },
+  literalText: { fontSize: 12, lineHeight: 17, marginTop: 2 },
   bottomBar: {
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
     borderTopWidth: 1,
     paddingHorizontal: 16,
-    paddingVertical: 12,
+    paddingVertical: 10,
     gap: 12,
   },
-  navBtn: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 4,
-    paddingVertical: 8,
-    paddingHorizontal: 10,
-  },
-  navBtnDisabled: {
-    opacity: 0.4,
-  },
-  navBtnText: {
-    fontSize: 13,
-    fontWeight: '700',
-  },
-  quizBtn: {
-    flex: 1,
-    flexDirection: 'row',
-    alignItems: 'center',
-    justifyContent: 'center',
-    gap: 6,
-    backgroundColor: '#16A34A',
-    borderRadius: 12,
-    paddingVertical: 11,
-  },
-  quizBtnText: {
-    color: '#FFFFFF',
-    fontSize: 14,
-    fontWeight: '800',
-  },
+  navBtn: { paddingVertical: 8, paddingHorizontal: 10 },
+  navBtnDisabled: { opacity: 0.35 },
 });

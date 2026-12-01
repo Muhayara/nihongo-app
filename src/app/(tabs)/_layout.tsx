@@ -1,92 +1,135 @@
-import { Ionicons } from '@expo/vector-icons';
 import { Tabs } from 'expo-router';
 import React from 'react';
-import { useColorScheme } from 'react-native';
+import { StyleSheet, Text, View } from 'react-native';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
+
+import { SumiFonts } from '@/constants/sumi-theme';
+import { useSumiTheme } from '@/hooks/use-sumi-theme';
+import { dueKeys } from '@/srs/fsrs-engine';
+import { useAppStore } from '@/store/use-app-store';
+
+function KanjiTabIcon({
+  kanji,
+  focused,
+  badge,
+}: {
+  kanji: string;
+  focused: boolean;
+  badge?: number;
+}) {
+  const { palette } = useSumiTheme();
+  return (
+    <View style={styles.iconWrap}>
+      <Text
+        style={[
+          styles.iconKanji,
+          {
+            color: focused ? palette.shu : palette.inkFaint,
+            fontFamily: focused ? SumiFonts.minchoBold : SumiFonts.mincho,
+          },
+        ]}>
+        {kanji}
+      </Text>
+      {badge && badge > 0 ? (
+        <View style={[styles.badgeDot, { backgroundColor: palette.shu }]}>
+          <Text style={[styles.badgeText, { color: palette.paper }]}>
+            {badge > 99 ? '99+' : badge}
+          </Text>
+        </View>
+      ) : null}
+    </View>
+  );
+}
 
 export default function TabsLayout() {
-  const isDark = useColorScheme() === 'dark';
-  const activeColor = isDark ? '#60A5FA' : '#2563EB';
-  const inactiveColor = isDark ? '#64748B' : '#94A3B8';
+  const { palette, t } = useSumiTheme();
+  const insets = useSafeAreaInsets();
+  const cards = useAppStore((s) => s.cards);
+  const dueCount = dueKeys(cards).length;
 
   return (
     <Tabs
       screenOptions={{
-        tabBarActiveTintColor: activeColor,
-        tabBarInactiveTintColor: inactiveColor,
+        headerShown: false,
+        tabBarActiveTintColor: palette.shu,
+        tabBarInactiveTintColor: palette.inkFaint,
         tabBarStyle: {
-          backgroundColor: isDark ? '#0F172A' : '#FFFFFF',
-          borderTopColor: isDark ? '#1E293B' : '#E2E8F0',
+          backgroundColor: palette.paper2,
+          borderTopColor: palette.inkLine,
+          height: 58 + insets.bottom,
+          paddingBottom: Math.max(6, insets.bottom),
+          paddingTop: 6,
         },
-        headerStyle: {
-          backgroundColor: isDark ? '#0F172A' : '#FFFFFF',
+        tabBarLabelStyle: {
+          fontFamily: SumiFonts.sansMedium,
+          fontSize: 10,
+          letterSpacing: 0.4,
         },
-        headerTintColor: isDark ? '#F8FAFC' : '#0F172A',
       }}>
       <Tabs.Screen
         name="index"
         options={{
-          title: 'Beranda',
-          tabBarIcon: ({ focused, size }) => (
-            <Ionicons
-              name={focused ? 'home' : 'home-outline'}
-              size={size}
-              color={focused ? activeColor : inactiveColor}
-            />
-          ),
-        }}
-      />
-      <Tabs.Screen
-        name="lessons"
-        options={{
-          title: 'Kurikulum',
-          tabBarIcon: ({ focused, size }) => (
-            <Ionicons
-              name={focused ? 'book' : 'book-outline'}
-              size={size}
-              color={focused ? activeColor : inactiveColor}
-            />
-          ),
-        }}
-      />
-      <Tabs.Screen
-        name="kana-kanji"
-        options={{
-          title: 'Kana & Kanji',
-          tabBarIcon: ({ focused, size }) => (
-            <Ionicons
-              name={focused ? 'grid' : 'grid-outline'}
-              size={size}
-              color={focused ? activeColor : inactiveColor}
-            />
-          ),
+          title: t.nav.home,
+          tabBarIcon: ({ focused }) => <KanjiTabIcon kanji="家" focused={focused} />,
         }}
       />
       <Tabs.Screen
         name="review"
         options={{
-          title: 'Review',
-          tabBarIcon: ({ focused, size }) => (
-            <Ionicons
-              name={focused ? 'layers' : 'layers-outline'}
-              size={size}
-              color={focused ? activeColor : inactiveColor}
-            />
+          title: t.nav.review,
+          tabBarIcon: ({ focused }) => (
+            <KanjiTabIcon kanji="復" focused={focused} badge={dueCount} />
           ),
         }}
       />
       <Tabs.Screen
-        name="settings"
+        name="browse"
         options={{
-          title: 'Pengaturan',
-          tabBarIcon: ({ focused, size }) => (
-            <Ionicons
-              name={focused ? 'settings' : 'settings-outline'}
-              size={size}
-              color={focused ? activeColor : inactiveColor}
-            />
-          ),
+          title: t.nav.browse,
+          tabBarIcon: ({ focused }) => <KanjiTabIcon kanji="壁" focused={focused} />,
+        }}
+      />
+      <Tabs.Screen
+        name="sentences"
+        options={{
+          title: t.nav.sentences,
+          tabBarIcon: ({ focused }) => <KanjiTabIcon kanji="文" focused={focused} />,
+        }}
+      />
+      <Tabs.Screen
+        name="write"
+        options={{
+          title: t.nav.write,
+          tabBarIcon: ({ focused }) => <KanjiTabIcon kanji="筆" focused={focused} />,
         }}
       />
     </Tabs>
   );
 }
+
+const styles = StyleSheet.create({
+  iconWrap: {
+    position: 'relative',
+    alignItems: 'center',
+    justifyContent: 'center',
+    minWidth: 28,
+  },
+  iconKanji: {
+    fontSize: 19,
+    lineHeight: 22,
+  },
+  badgeDot: {
+    position: 'absolute',
+    top: -4,
+    right: -12,
+    borderRadius: 99,
+    paddingHorizontal: 4,
+    paddingVertical: 1,
+    minWidth: 16,
+    alignItems: 'center',
+  },
+  badgeText: {
+    fontSize: 9,
+    fontWeight: '800',
+  },
+});

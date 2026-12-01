@@ -1,16 +1,10 @@
-import { Ionicons } from '@expo/vector-icons';
 import React, { useMemo, useState } from 'react';
-import {
-  Modal,
-  Pressable,
-  ScrollView,
-  StyleSheet,
-  Text,
-  View,
-  useColorScheme,
-} from 'react-native';
+import { Modal, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 
+import { HankoStamp, MicroLabel, SumiButton } from '@/components/sumi/sumi-ui';
+import { SumiFonts } from '@/constants/sumi-theme';
 import { recordQuizAttempt } from '@/db/repositories';
+import { useSumiTheme } from '@/hooks/use-sumi-theme';
 import { generateContextualQuizzes } from '@/services/quiz-generator';
 import { SentenceBreakdown } from '@/types/nihongo';
 
@@ -27,7 +21,7 @@ export function MiniQuizModal({
   onClose,
   onQuizCompleted,
 }: MiniQuizModalProps) {
-  const isDark = useColorScheme() === 'dark';
+  const { palette } = useSumiTheme();
   const questions = useMemo(
     () => (sentence ? generateContextualQuizzes(sentence) : []),
     [sentence]
@@ -52,9 +46,7 @@ export function MiniQuizModal({
     if (selectedOption !== null || !currentQ) return;
     setSelectedOption(option);
     const isCorrect = option === currentQ.correctAnswer;
-    if (isCorrect) {
-      setCorrectCount((c) => c + 1);
-    }
+    if (isCorrect) setCorrectCount((c) => c + 1);
     await recordQuizAttempt(currentQ.sentenceId, currentQ.type, isCorrect);
     onQuizCompleted();
   };
@@ -74,57 +66,46 @@ export function MiniQuizModal({
         <View
           style={[
             styles.sheet,
-            { backgroundColor: isDark ? '#0F172A' : '#FFFFFF' },
+            { backgroundColor: palette.paper, borderColor: palette.inkLine },
           ]}>
           <View style={styles.topRow}>
-            <Text style={[styles.title, { color: isDark ? '#F8FAFC' : '#0F172A' }]}>
-              Latihan Cepat Kalimat
+            <Text style={[styles.title, { color: palette.ink, fontFamily: SumiFonts.minchoBold }]}>
+              小テスト · Latihan Cepat
             </Text>
-            <Pressable onPress={resetAndClose} style={styles.closeBtn}>
-              <Ionicons name="close" size={24} color={isDark ? '#94A3B8' : '#475569'} />
+            <Pressable onPress={resetAndClose}>
+              <Text style={{ color: palette.inkFaint, fontSize: 18 }}>✕</Text>
             </Pressable>
           </View>
 
           {questions.length === 0 ? (
             <View style={styles.centerBox}>
-              <Text style={[styles.emptyText, { color: isDark ? '#CBD5E1' : '#475569' }]}>
-                Kalimat ini terlalu singkat untuk dibuatkan soal kuis otomatis. Coba kalimat lain ya!
+              <Text style={{ color: palette.inkSoft, textAlign: 'center' }}>
+                Kalimat ini terlalu singkat untuk dibuatkan soal kuis otomatis.
               </Text>
             </View>
           ) : finished ? (
             <View style={styles.centerBox}>
-              <Ionicons
-                name="trophy"
-                size={48}
-                color={correctCount === questions.length ? '#16A34A' : '#2563EB'}
+              <HankoStamp
+                text={correctCount === questions.length ? '花丸' : '○'}
+                tone={correctCount === questions.length ? 'matcha' : 'shu'}
               />
-              <Text style={[styles.resultTitle, { color: isDark ? '#F8FAFC' : '#0F172A' }]}>
+              <Text style={[styles.resultTitle, { color: palette.ink, fontFamily: SumiFonts.minchoBold }]}>
                 Skor: {correctCount} / {questions.length}
               </Text>
-              <Text style={[styles.resultSub, { color: isDark ? '#94A3B8' : '#64748B' }]}>
-                Hasil latihan sudah tercatat di statistik belajarmu.
-              </Text>
-              <Pressable onPress={resetAndClose} style={styles.primaryBtn}>
-                <Text style={styles.primaryBtnText}>Selesai</Text>
-              </Pressable>
+              <SumiButton label="Selesai" tone="shu" onPress={resetAndClose} />
             </View>
           ) : currentQ ? (
             <ScrollView contentContainerStyle={styles.quizBody}>
-              <Text style={[styles.progress, { color: isDark ? '#93C5FD' : '#2563EB' }]}>
-                Soal {currentIndex + 1} dari {questions.length}
-              </Text>
-              <Text style={[styles.prompt, { color: isDark ? '#F8FAFC' : '#0F172A' }]}>
+              <MicroLabel>{`Soal ${currentIndex + 1} dari ${questions.length}`}</MicroLabel>
+              <Text style={[styles.prompt, { color: palette.ink, fontFamily: SumiFonts.sansBold }]}>
                 {currentQ.promptId}
               </Text>
               <View
                 style={[
                   styles.contextBox,
-                  {
-                    backgroundColor: isDark ? '#1E293B' : '#F1F5F9',
-                    borderColor: isDark ? '#334155' : '#CBD5E1',
-                  },
+                  { backgroundColor: palette.paper2, borderColor: palette.inkLine },
                 ]}>
-                <Text style={[styles.contextText, { color: isDark ? '#F8FAFC' : '#0F172A' }]}>
+                <Text style={[styles.contextText, { color: palette.ink, fontFamily: SumiFonts.kyokasho }]}>
                   {currentQ.japaneseContext}
                 </Text>
               </View>
@@ -133,19 +114,17 @@ export function MiniQuizModal({
                 {currentQ.options.map((opt) => {
                   const isPicked = selectedOption === opt;
                   const isRight = opt === currentQ.correctAnswer;
-                  let bg = isDark ? '#1E293B' : '#F8FAFC';
-                  let border = isDark ? '#334155' : '#CBD5E1';
-                  let textColor = isDark ? '#F8FAFC' : '#0F172A';
+                  let border = palette.inkLine;
+                  let textColor = palette.ink;
+                  let bg = palette.paper2;
 
                   if (selectedOption !== null) {
                     if (isRight) {
-                      bg = isDark ? '#14532D' : '#DCFCE7';
-                      border = '#22C55E';
-                      textColor = isDark ? '#86EFAC' : '#15803D';
+                      border = palette.matcha;
+                      textColor = palette.matcha;
                     } else if (isPicked) {
-                      bg = isDark ? '#7F1D1D' : '#FEE2E2';
-                      border = '#EF4444';
-                      textColor = isDark ? '#FCA5A5' : '#B91C1C';
+                      border = palette.shu;
+                      textColor = palette.shu;
                     }
                   }
 
@@ -164,22 +143,20 @@ export function MiniQuizModal({
                 <View
                   style={[
                     styles.explanationBox,
-                    {
-                      backgroundColor: isDark ? '#1E293B' : '#EFF6FF',
-                      borderColor: isDark ? '#3B82F6' : '#BFDBFE',
-                    },
+                    { backgroundColor: palette.paper2, borderColor: palette.inkLine },
                   ]}>
-                  <Text style={[styles.explTitle, { color: isDark ? '#93C5FD' : '#1D4ED8' }]}>
-                    {selectedOption === currentQ.correctAnswer ? 'Benar!' : `Jawaban tepat: ${currentQ.correctAnswer}`}
-                  </Text>
-                  <Text style={[styles.explText, { color: isDark ? '#E2E8F0' : '#1E293B' }]}>
+                  <HankoStamp
+                    text={selectedOption === currentQ.correctAnswer ? '○ Benar' : `× ${currentQ.correctAnswer}`}
+                    tone={selectedOption === currentQ.correctAnswer ? 'matcha' : 'shu'}
+                  />
+                  <Text style={[styles.explText, { color: palette.inkSoft }]}>
                     {currentQ.explanationId}
                   </Text>
-                  <Pressable onPress={handleNext} style={styles.primaryBtn}>
-                    <Text style={styles.primaryBtnText}>
-                      {currentIndex + 1 < questions.length ? 'Soal Berikutnya' : 'Lihat Hasil'}
-                    </Text>
-                  </Pressable>
+                  <SumiButton
+                    label={currentIndex + 1 < questions.length ? 'Soal Berikutnya →' : 'Lihat Hasil →'}
+                    tone="shu"
+                    onPress={handleNext}
+                  />
                 </View>
               ) : null}
             </ScrollView>
@@ -197,8 +174,9 @@ const styles = StyleSheet.create({
     justifyContent: 'flex-end',
   },
   sheet: {
-    borderTopLeftRadius: 24,
-    borderTopRightRadius: 24,
+    borderTopWidth: 1,
+    borderTopLeftRadius: 4,
+    borderTopRightRadius: 4,
     padding: 20,
     maxHeight: '88%',
     minHeight: 360,
@@ -209,92 +187,21 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     marginBottom: 14,
   },
-  title: {
-    fontSize: 18,
-    fontWeight: '800',
-  },
-  closeBtn: {
-    padding: 4,
-  },
-  quizBody: {
-    gap: 14,
-    paddingBottom: 24,
-  },
-  progress: {
-    fontSize: 12,
-    fontWeight: '700',
-    textTransform: 'uppercase',
-  },
-  prompt: {
-    fontSize: 16,
-    fontWeight: '700',
-    lineHeight: 22,
-  },
-  contextBox: {
-    borderWidth: 1,
-    borderRadius: 12,
-    padding: 14,
-  },
-  contextText: {
-    fontSize: 16,
-    lineHeight: 24,
-    fontWeight: '600',
-  },
-  optionsList: {
-    gap: 10,
-  },
-  optionBtn: {
-    borderWidth: 1.5,
-    borderRadius: 12,
-    padding: 14,
-  },
-  optionText: {
-    fontSize: 16,
-    fontWeight: '700',
-  },
-  explanationBox: {
-    borderWidth: 1,
-    borderRadius: 12,
-    padding: 14,
-    gap: 8,
-  },
-  explTitle: {
-    fontSize: 14,
-    fontWeight: '800',
-  },
-  explText: {
-    fontSize: 13,
-    lineHeight: 19,
-  },
-  primaryBtn: {
-    backgroundColor: '#2563EB',
-    borderRadius: 12,
-    paddingVertical: 12,
-    paddingHorizontal: 20,
-    alignItems: 'center',
-    marginTop: 6,
-  },
-  primaryBtnText: {
-    color: '#FFFFFF',
-    fontSize: 15,
-    fontWeight: '700',
-  },
+  title: { fontSize: 18 },
+  quizBody: { gap: 12, paddingBottom: 24 },
+  prompt: { fontSize: 15, lineHeight: 22 },
+  contextBox: { borderWidth: 1, borderRadius: 2, padding: 14 },
+  contextText: { fontSize: 16, lineHeight: 24 },
+  optionsList: { gap: 8 },
+  optionBtn: { borderWidth: 1.5, borderRadius: 2, padding: 13 },
+  optionText: { fontSize: 15, fontWeight: '700' },
+  explanationBox: { borderWidth: 1, borderRadius: 2, padding: 14, gap: 8 },
+  explText: { fontSize: 13, lineHeight: 19 },
   centerBox: {
     alignItems: 'center',
     justifyContent: 'center',
     paddingVertical: 32,
-    gap: 12,
+    gap: 14,
   },
-  emptyText: {
-    fontSize: 14,
-    textAlign: 'center',
-  },
-  resultTitle: {
-    fontSize: 22,
-    fontWeight: '800',
-  },
-  resultSub: {
-    fontSize: 14,
-    textAlign: 'center',
-  },
+  resultTitle: { fontSize: 22 },
 });

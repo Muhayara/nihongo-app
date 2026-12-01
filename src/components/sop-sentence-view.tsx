@@ -1,7 +1,9 @@
 import React from 'react';
-import { Pressable, StyleSheet, Text, View, useColorScheme } from 'react-native';
+import { Pressable, StyleSheet, Text, View } from 'react-native';
 
 import { getSopStyle } from '@/constants/sop-colors';
+import { SumiFonts } from '@/constants/sumi-theme';
+import { useSumiTheme } from '@/hooks/use-sumi-theme';
 import { SentenceBreakdown, SentenceToken } from '@/types/nihongo';
 
 interface SopSentenceViewProps {
@@ -21,14 +23,17 @@ export function SopSentenceView({
   showRomaji,
   showSopColors,
 }: SopSentenceViewProps) {
-  const isDark = useColorScheme() === 'dark';
+  const { palette, isDark } = useSumiTheme();
 
   const shouldShowReadingAbove = (token: SentenceToken): boolean => {
     if (!showFurigana || token.pos === 'PUNCTUATION') return false;
     if (token.scriptType === 'KANJI' || token.scriptType === 'MIXED') {
       return token.reading !== token.surface;
     }
-    if (token.pos === 'PARTICLE' && (token.surface === 'は' || token.surface === 'へ' || token.surface === 'を')) {
+    if (
+      token.pos === 'PARTICLE' &&
+      (token.surface === 'は' || token.surface === 'へ' || token.surface === 'を')
+    ) {
       return true;
     }
     return false;
@@ -46,7 +51,11 @@ export function SopSentenceView({
           if (isPunct) {
             return (
               <View key={token.id} style={styles.punctWrap}>
-                <Text style={[styles.punctText, { color: isDark ? '#94A3B8' : '#64748B' }]}>
+                <Text
+                  style={[
+                    styles.punctText,
+                    { color: palette.inkFaint, fontFamily: SumiFonts.kyokasho },
+                  ]}>
                   {token.surface}
                 </Text>
               </View>
@@ -60,20 +69,12 @@ export function SopSentenceView({
               style={[
                 styles.tokenChip,
                 {
-                  backgroundColor: showSopColors
-                    ? sop.bg
-                    : isDark
-                    ? '#1E293B'
-                    : '#F8FAFC',
+                  backgroundColor: showSopColors ? sop.bg : palette.paper,
                   borderColor: isSelected
-                    ? isDark
-                      ? '#FFFFFF'
-                      : '#0F172A'
+                    ? palette.ink
                     : showSopColors
                     ? sop.border
-                    : isDark
-                    ? '#334155'
-                    : '#E2E8F0',
+                    : palette.inkLine,
                   borderWidth: isSelected ? 2 : 1,
                 },
               ]}>
@@ -81,7 +82,7 @@ export function SopSentenceView({
                 <Text
                   style={[
                     styles.furiganaText,
-                    { color: showSopColors ? sop.text : isDark ? '#93C5FD' : '#2563EB' },
+                    { color: showSopColors ? sop.text : palette.ai },
                   ]}>
                   {token.reading}
                 </Text>
@@ -92,13 +93,16 @@ export function SopSentenceView({
               <Text
                 style={[
                   styles.surfaceText,
-                  { color: showSopColors ? sop.text : isDark ? '#F8FAFC' : '#0F172A' },
+                  {
+                    color: showSopColors ? sop.text : palette.ink,
+                    fontFamily: SumiFonts.kyokasho,
+                  },
                 ]}>
                 {token.surface}
               </Text>
 
               {showRomaji ? (
-                <Text style={[styles.romajiText, { color: isDark ? '#CBD5E1' : '#475569' }]}>
+                <Text style={[styles.romajiText, { color: palette.inkSoft }]}>
                   {token.romaji}
                 </Text>
               ) : null}
@@ -109,7 +113,7 @@ export function SopSentenceView({
 
       {showSopColors && sentence.clauses.length > 0 ? (
         <View style={styles.clausesSection}>
-          <Text style={[styles.sectionMicroTitle, { color: isDark ? '#94A3B8' : '#64748B' }]}>
+          <Text style={[styles.sectionMicroTitle, { color: palette.inkFaint }]}>
             Struktur Kalimat (S-O-P):
           </Text>
           <View style={styles.clausesRow}>
@@ -131,7 +135,11 @@ export function SopSentenceView({
                     <Text style={[styles.clauseRoleLabel, { color: sop.text }]}>
                       {clause.labelId}
                     </Text>
-                    <Text style={[styles.clauseChunkText, { color: isDark ? '#F8FAFC' : '#0F172A' }]}>
+                    <Text
+                      style={[
+                        styles.clauseChunkText,
+                        { color: palette.ink, fontFamily: SumiFonts.kyokasho },
+                      ]}>
                       {chunkText}
                     </Text>
                   </View>
@@ -145,9 +153,7 @@ export function SopSentenceView({
 }
 
 const styles = StyleSheet.create({
-  container: {
-    gap: 14,
-  },
+  container: { gap: 14 },
   tokensWrap: {
     flexDirection: 'row',
     flexWrap: 'wrap',
@@ -155,7 +161,7 @@ const styles = StyleSheet.create({
     gap: 6,
   },
   tokenChip: {
-    borderRadius: 10,
+    borderRadius: 2,
     paddingHorizontal: 9,
     paddingVertical: 6,
     alignItems: 'center',
@@ -167,10 +173,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: 1,
     justifyContent: 'flex-end',
   },
-  punctText: {
-    fontSize: 22,
-    fontWeight: '600',
-  },
+  punctText: { fontSize: 22 },
   furiganaText: {
     fontSize: 11,
     fontWeight: '600',
@@ -184,23 +187,21 @@ const styles = StyleSheet.create({
   },
   surfaceText: {
     fontSize: 22,
-    fontWeight: '700',
     lineHeight: 28,
   },
   romajiText: {
     fontSize: 11,
     marginTop: 2,
-    fontWeight: '500',
   },
   clausesSection: {
     gap: 8,
     paddingTop: 6,
   },
   sectionMicroTitle: {
-    fontSize: 12,
-    fontWeight: '600',
+    fontSize: 11,
+    fontWeight: '700',
     textTransform: 'uppercase',
-    letterSpacing: 0.4,
+    letterSpacing: 1.5,
   },
   clausesRow: {
     flexDirection: 'row',
@@ -209,7 +210,7 @@ const styles = StyleSheet.create({
   },
   clausePill: {
     borderWidth: 1,
-    borderRadius: 10,
+    borderRadius: 2,
     paddingHorizontal: 10,
     paddingVertical: 6,
     gap: 2,
@@ -221,6 +222,5 @@ const styles = StyleSheet.create({
   },
   clauseChunkText: {
     fontSize: 14,
-    fontWeight: '600',
   },
 });

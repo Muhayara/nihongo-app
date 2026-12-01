@@ -1,4 +1,3 @@
-import { Ionicons } from '@expo/vector-icons';
 import { Link, useRouter } from 'expo-router';
 import React, { useState } from 'react';
 import {
@@ -9,9 +8,11 @@ import {
   Text,
   TextInput,
   View,
-  useColorScheme,
 } from 'react-native';
 
+import { MicroLabel, SumiButton, WashiCard } from '@/components/sumi/sumi-ui';
+import { SumiFonts } from '@/constants/sumi-theme';
+import { useSumiTheme } from '@/hooks/use-sumi-theme';
 import { analyzeJapaneseWithGemini } from '@/services/gemini-analyzer';
 import { useAppStore } from '@/store/use-app-store';
 
@@ -22,7 +23,7 @@ const SAMPLES = [
 ];
 
 export default function AnalyzeScreen() {
-  const isDark = useColorScheme() === 'dark';
+  const { palette } = useSumiTheme();
   const router = useRouter();
   const hasGeminiKey = useAppStore((s) => s.hasGeminiKey);
   const bumpDataRevision = useAppStore((s) => s.bumpDataRevision);
@@ -43,9 +44,12 @@ export default function AnalyzeScreen() {
         router.replace(`/dissect/${result.firstSentenceId}`);
       }
     } catch (err) {
-      const msg = err instanceof Error ? err.message : 'Terjadi kesalahan saat menganalisis.';
+      const msg =
+        err instanceof Error ? err.message : 'Terjadi kesalahan saat menganalisis.';
       if (msg === 'NO_API_KEY') {
-        setErrorMsg('Gemini API Key belum diatur. Buka tab Pengaturan untuk memasukkan API Key kamu.');
+        setErrorMsg(
+          'Gemini API Key belum diatur. Buka Pengaturan (設) untuk memasukkan API Key kamu.'
+        );
       } else {
         setErrorMsg(msg);
       }
@@ -56,89 +60,73 @@ export default function AnalyzeScreen() {
 
   return (
     <ScrollView
-      style={{ backgroundColor: isDark ? '#020617' : '#F8FAFC' }}
+      style={{ backgroundColor: palette.paper }}
       contentContainerStyle={styles.container}
       keyboardShouldPersistTaps="handled">
-      <View
-        style={[
-          styles.infoCard,
-          {
-            backgroundColor: isDark ? '#0F172A' : '#FFFFFF',
-            borderColor: isDark ? '#1E293B' : '#E2E8F0',
-          },
-        ]}>
-        <Text style={[styles.title, { color: isDark ? '#F8FAFC' : '#0F172A' }]}>
-          Bedah Kalimat / Percakapan Bebas
+      <WashiCard watermark="解">
+        <MicroLabel>AI · Gemini Sentence Analyzer</MicroLabel>
+        <Text style={[styles.title, { color: palette.ink, fontFamily: SumiFonts.minchoBold }]}>
+          Bedah Kalimat & Percakapan Bebas
         </Text>
-        <Text style={[styles.subtitle, { color: isDark ? '#94A3B8' : '#475569' }]}>
-          Tempel kalimat Jepang atau dialog multi-baris dari buku, anime, atau kerjaan. Gemini AI bakal memecah bacaan Kanji, partikel (は/に/が/を), konjugasi, dan struktur S-O-P lalu menyimpannya ke cache offline.
+        <Text style={[styles.subtitle, { color: palette.inkSoft }]}>
+          Tempel kalimat Jepang atau dialog multi-baris. Gemini AI akan memecah Kanji, partikel (は/に/が/を), konjugasi, dan struktur S-O-P lalu menyimpannya ke cache offline.
         </Text>
-      </View>
+      </WashiCard>
 
       {!hasGeminiKey ? (
-        <View
-          style={[
-            styles.warningCard,
-            {
-              backgroundColor: isDark ? '#451A03' : '#FEF3C7',
-              borderColor: isDark ? '#B45309' : '#FCD34D',
-            },
-          ]}>
-          <Ionicons name="key-outline" size={20} color={isDark ? '#FDE68A' : '#B45309'} />
-          <View style={{ flex: 1, gap: 4 }}>
-            <Text style={[styles.warnTitle, { color: isDark ? '#FEF3C7' : '#92400E' }]}>
-              Gemini API Key belum dipasang
-            </Text>
-            <Text style={[styles.warnBody, { color: isDark ? '#FDE68A' : '#B45309' }]}>
-              Masukkan API Key Gemini gratis/pribadi (BYOK) di Pengaturan untuk memakai fitur bedah AI.
-            </Text>
+        <WashiCard style={{ borderColor: palette.shu }}>
+          <View style={styles.warnRow}>
+            <View style={{ flex: 1, gap: 3 }}>
+              <Text style={{ color: palette.shu, fontWeight: '700', fontSize: 13 }}>
+                Gemini API Key belum dipasang
+              </Text>
+              <Text style={{ color: palette.inkSoft, fontSize: 12 }}>
+                Masukkan API Key Gemini (BYOK) di halaman Pengaturan.
+              </Text>
+            </View>
+            <Link href="/settings" asChild>
+              <Pressable style={[styles.warnBtn, { backgroundColor: palette.shu }]}>
+                <Text style={{ color: palette.paper, fontSize: 12, fontWeight: '700' }}>
+                  Atur
+                </Text>
+              </Pressable>
+            </Link>
           </View>
-          <Link href="/settings" asChild>
-            <Pressable style={styles.warnBtn}>
-              <Text style={styles.warnBtnText}>Atur</Text>
-            </Pressable>
-          </Link>
-        </View>
+        </WashiCard>
       ) : null}
 
       <View style={styles.inputSection}>
-        <Text style={[styles.label, { color: isDark ? '#CBD5E1' : '#334155' }]}>
-          Kalimat atau Dialog Bahasa Jepang
-        </Text>
+        <MicroLabel>Teks Bahasa Jepang</MicroLabel>
         <TextInput
           multiline
           numberOfLines={5}
           value={inputText}
           onChangeText={setInputText}
           placeholder="Contoh: 私は毎日日本語を勉強します。"
-          placeholderTextColor={isDark ? '#64748B' : '#94A3B8'}
+          placeholderTextColor={palette.inkFaint}
           style={[
             styles.textArea,
             {
-              backgroundColor: isDark ? '#0F172A' : '#FFFFFF',
-              borderColor: isDark ? '#334155' : '#CBD5E1',
-              color: isDark ? '#F8FAFC' : '#0F172A',
+              backgroundColor: palette.paper2,
+              borderColor: palette.inkLine,
+              color: palette.ink,
+              fontFamily: SumiFonts.kyokasho,
             },
           ]}
         />
       </View>
 
       <View style={styles.samplesSection}>
-        <Text style={[styles.label, { color: isDark ? '#94A3B8' : '#64748B' }]}>
-          Contoh Cepat (tap untuk isi):
-        </Text>
+        <MicroLabel>Contoh Cepat (tap untuk isi)</MicroLabel>
         {SAMPLES.map((sample, idx) => (
           <Pressable
             key={idx}
             onPress={() => setInputText(sample)}
             style={[
               styles.sampleChip,
-              {
-                backgroundColor: isDark ? '#0F172A' : '#FFFFFF',
-                borderColor: isDark ? '#1E293B' : '#E2E8F0',
-              },
+              { backgroundColor: palette.paper2, borderColor: palette.inkLine },
             ]}>
-            <Text style={[styles.sampleText, { color: isDark ? '#E2E8F0' : '#1E293B' }]}>
+            <Text style={[styles.sampleText, { color: palette.ink, fontFamily: SumiFonts.kyokasho }]}>
               {sample}
             </Text>
           </Pressable>
@@ -146,135 +134,56 @@ export default function AnalyzeScreen() {
       </View>
 
       {errorMsg ? (
-        <View
-          style={[
-            styles.errorBox,
-            { backgroundColor: isDark ? '#7F1D1D' : '#FEE2E2' },
-          ]}>
-          <Text style={[styles.errorText, { color: isDark ? '#FCA5A5' : '#B91C1C' }]}>
+        <WashiCard style={{ borderColor: palette.shu }}>
+          <Text style={{ color: palette.shu, fontSize: 13, fontWeight: '700' }}>
             {errorMsg}
           </Text>
-        </View>
+        </WashiCard>
       ) : null}
 
-      <Pressable
-        disabled={loading || !inputText.trim()}
-        onPress={handleAnalyze}
-        style={[
-          styles.submitBtn,
-          (loading || !inputText.trim()) && styles.submitDisabled,
-        ]}>
-        {loading ? (
-          <ActivityIndicator color="#FFFFFF" />
-        ) : (
-          <Ionicons name="sparkles" size={18} color="#FFFFFF" />
-        )}
-        <Text style={styles.submitText}>
-          {loading ? 'Membedah Kalimat...' : 'Bedah Sekarang dengan AI'}
-        </Text>
-      </Pressable>
+      {loading ? (
+        <View style={styles.loadingRow}>
+          <ActivityIndicator color={palette.shu} />
+          <Text style={{ color: palette.inkSoft, fontSize: 13 }}>
+            Membedah kalimat dengan Gemini AI...
+          </Text>
+        </View>
+      ) : (
+        <SumiButton
+          label="✨ Bedah Sekarang"
+          tone="shu"
+          disabled={!inputText.trim()}
+          onPress={handleAnalyze}
+        />
+      )}
     </ScrollView>
   );
 }
 
 const styles = StyleSheet.create({
-  container: {
-    padding: 16,
-    gap: 16,
-    paddingBottom: 40,
-  },
-  infoCard: {
-    borderWidth: 1,
-    borderRadius: 16,
-    padding: 16,
-    gap: 6,
-  },
-  title: {
-    fontSize: 18,
-    fontWeight: '800',
-  },
-  subtitle: {
-    fontSize: 13,
-    lineHeight: 19,
-  },
-  warningCard: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    borderWidth: 1,
-    borderRadius: 14,
-    padding: 12,
-    gap: 10,
-  },
-  warnTitle: {
-    fontSize: 13,
-    fontWeight: '800',
-  },
-  warnBody: {
-    fontSize: 12,
-    lineHeight: 17,
-  },
-  warnBtn: {
-    backgroundColor: '#D97706',
-    borderRadius: 8,
-    paddingHorizontal: 12,
-    paddingVertical: 7,
-  },
-  warnBtnText: {
-    color: '#FFFFFF',
-    fontSize: 12,
-    fontWeight: '800',
-  },
-  inputSection: {
-    gap: 8,
-  },
-  label: {
-    fontSize: 13,
-    fontWeight: '700',
-  },
+  container: { padding: 16, gap: 14, paddingBottom: 40 },
+  title: { fontSize: 20, marginTop: 6 },
+  subtitle: { fontSize: 13, lineHeight: 19, marginTop: 4 },
+  warnRow: { flexDirection: 'row', alignItems: 'center', gap: 10 },
+  warnBtn: { borderRadius: 2, paddingHorizontal: 12, paddingVertical: 8 },
+  inputSection: { gap: 8 },
   textArea: {
     borderWidth: 1,
-    borderRadius: 14,
+    borderRadius: 2,
     padding: 14,
     minHeight: 120,
     textAlignVertical: 'top',
     fontSize: 16,
     lineHeight: 24,
   },
-  samplesSection: {
-    gap: 8,
-  },
-  sampleChip: {
-    borderWidth: 1,
-    borderRadius: 12,
-    padding: 12,
-  },
-  sampleText: {
-    fontSize: 14,
-    lineHeight: 20,
-  },
-  errorBox: {
-    borderRadius: 12,
-    padding: 12,
-  },
-  errorText: {
-    fontSize: 13,
-    fontWeight: '600',
-  },
-  submitBtn: {
+  samplesSection: { gap: 8 },
+  sampleChip: { borderWidth: 1, borderRadius: 2, padding: 12 },
+  sampleText: { fontSize: 14, lineHeight: 20 },
+  loadingRow: {
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'center',
-    gap: 8,
-    backgroundColor: '#2563EB',
-    borderRadius: 14,
-    paddingVertical: 15,
-  },
-  submitDisabled: {
-    opacity: 0.5,
-  },
-  submitText: {
-    color: '#FFFFFF',
-    fontSize: 15,
-    fontWeight: '800',
+    gap: 10,
+    paddingVertical: 14,
   },
 });
