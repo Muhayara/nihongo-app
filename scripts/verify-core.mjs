@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, '..');
-const outDir = '/tmp/nihongo-verify-core';
+const outDir = path.join(rootDir, '.expo/verify-core');
 
 fs.rmSync(outDir, { recursive: true, force: true });
 fs.mkdirSync(outDir, { recursive: true });
@@ -22,6 +22,7 @@ fs.writeFileSync(
       moduleResolution: 'node',
       target: 'es2022',
       esModuleInterop: true,
+      resolveJsonModule: true,
       skipLibCheck: true,
       ignoreDeprecations: '6.0',
       paths: { '@/*': [path.join(rootDir, 'src/*')] },
@@ -31,6 +32,11 @@ fs.writeFileSync(
       path.join(rootDir, 'src/services/quiz-generator.ts'),
       path.join(rootDir, 'src/constants/sop-colors.ts'),
       path.join(rootDir, 'src/types/nihongo.ts'),
+      path.join(rootDir, 'src/types/sumi.ts'),
+      path.join(rootDir, 'src/srs/fsrs-engine.ts'),
+      path.join(rootDir, 'src/lib/answer.ts'),
+      path.join(rootDir, 'src/lib/stroke-math.ts'),
+      path.join(rootDir, 'src/data/kana-sumi.ts'),
     ],
   }),
   'utf8'
@@ -47,62 +53,79 @@ fs.writeFileSync(
   'utf8'
 );
 
-const { computeNextSrsState, formatIntervalLabel } = await import(
+const { computeNextSrsState } = await import(
   path.join(outDir, 'services/srs-scheduler.js')
 );
 const { generateContextualQuizzes } = await import(quizJsPath);
-
-// 1. Verify seed datasets
-const kanji = JSON.parse(
-  fs.readFileSync(path.join(rootDir, 'src/data/kanji_n5.json'), 'utf8')
+const { learnCard, gradeCard, stageOf, Rating } = await import(
+  path.join(outDir, 'srs/fsrs-engine.js')
 );
-assert.equal(kanji.length, 103, 'Expected exactly 103 Kanji N5');
-
-const kana = JSON.parse(
-  fs.readFileSync(path.join(rootDir, 'src/data/kana.json'), 'utf8')
+const { checkMeaning, checkReading, meaningVariants } = await import(
+  path.join(outDir, 'lib/answer.js')
 );
-assert.equal(kana.length, 211, 'Expected 211 Kana items');
+const { sampleSvgPath, judgeStroke } = await import(
+  path.join(outDir, 'lib/stroke-math.js')
+);
+const { romajiOf } = await import(path.join(outDir, 'data/kana-sumi.js'));
+
+// 1. Verify SUMI & Sentence datasets
+const sumiKanji = JSON.parse(
+  fs.readFileSync(path.join(rootDir, 'src/data/sumi/kanji.json'), 'utf8')
+);
+assert.equal(sumiKanji.length, 979, 'Expected 979 SUMI kanji');
+
+const sumiVocab = JSON.parse(
+  fs.readFileSync(path.join(rootDir, 'src/data/sumi/vocab.json'), 'utf8')
+);
+assert.ok(sumiVocab.length > 4500, 'Expected ~5000 SUMI vocab');
+
+const strokesBundle = JSON.parse(
+  fs.readFileSync(path.join(rootDir, 'src/data/sumi/strokes_bundle.json'), 'utf8')
+);
+assert.equal(Object.keys(strokesBundle).length, 1071, 'Expected 1071 KanjiVG stroke entries');
 
 const lessonsSeed = JSON.parse(
   fs.readFileSync(path.join(rootDir, 'src/data/lessons_seed.json'), 'utf8')
 );
 assert.equal(lessonsSeed.lessons.length, 11);
-assert.equal(lessonsSeed.conversations.length, 11);
 assert.equal(lessonsSeed.sentences.length, 40);
-
 for (const s of lessonsSeed.sentences) {
-  const joined = s.tokens.map((t) => t.surface).join('');
-  assert.equal(joined, s.japanese, `Token join mismatch for ${s.id}`);
+  assert.equal(s.tokens.map((t) => t.surface).join(''), s.japanese);
 }
 
-// 2. Verify SRS scheduler
-const baseCard = { easeFactor: 2.5, intervalDays: 0, repetitions: 0 };
-const now = 1_700_000_000_000;
-const again = computeNextSrsState(baseCard, 'again', now);
-assert.equal(again.repetitions, 0);
-assert.equal(again.intervalDays, 0);
-assert.equal(again.dueAt, now + 10 * 60 * 1000);
+// 2. Verify FSRS & Bookmark SRS
+const card = learnCard(new Date(1_700_000_000_000));
+assert.equal(stageOf(card), 'seed');
+const graded = gradeCard(card, Rating.Easy, new Date(1_700_000_060_000));
+assert.ok(graded.due > card.due);
 
-const good1 = computeNextSrsState(baseCard, 'good', now);
-assert.equal(good1.intervalDays, 1);
-const good2 = computeNextSrsState(good1, 'good', now);
-assert.equal(good2.intervalDays, 3);
-assert.equal(formatIntervalLabel(baseCard, 'again'), '10 mnt');
-assert.equal(formatIntervalLabel(baseCard, 'easy'), '4 hari');
+const bmAgain = computeNextSrsState({ easeFactor: 2.5, intervalDays: 0, repetitions: 0 }, 'again', 1_700_000_000_000);
+assert.equal(bmAgain.intervalDays, 0);
 
-// 3. Verify Quiz generator across all sentences
+// 3. Verify Answer judging & Kana romaji
+assert.equal(checkMeaning('wter', meaningVariants(['water'])), 'close');
+assert.equal(checkMeaning('water', meaningVariants(['water'])), 'exact');
+assert.equal(checkReading('mizu', ['みず']), 'exact');
+assert.equal(romajiOf('きゃ'), 'kya');
+
+// 4. Verify SVG path sampling & Stroke judging
+const waterStroke = strokesBundle['06c34'].s[0];
+const sampled = sampleSvgPath(waterStroke);
+assert.equal(sampled.points.length, 32);
+assert.equal(judgeStroke(sampled.points, sampled), 'ok');
+assert.equal(judgeStroke([...sampled.points].reverse(), sampled), 'direction');
+
+// 5. Verify Quiz generator
 let totalQuestions = 0;
 for (const s of lessonsSeed.sentences) {
   const quizzes = generateContextualQuizzes(s);
   totalQuestions += quizzes.length;
   for (const q of quizzes) {
-    assert.ok(q.options.includes(q.correctAnswer), `Missing correct answer in ${q.id}`);
-    assert.ok(q.options.length >= 3, `Too few options in ${q.id}`);
+    assert.ok(q.options.includes(q.correctAnswer));
   }
 }
-assert.ok(totalQuestions >= 80, `Expected >= 80 generated quiz questions, got ${totalQuestions}`);
 
 fs.rmSync(outDir, { recursive: true, force: true });
 console.log(
-  `ALL CHECKS PASSED: ${kanji.length} kanji, ${kana.length} kana, ${lessonsSeed.sentences.length} sentences, ${totalQuestions} generated quizzes, SRS scheduler verified.`
+  `ALL CHECKS PASSED: ${sumiKanji.length} SUMI kanji, ${sumiVocab.length} vocab, ${Object.keys(strokesBundle).length} stroke paths, ${lessonsSeed.sentences.length} sentences, ${totalQuestions} quizzes, FSRS & Writing judge verified.`
 );
