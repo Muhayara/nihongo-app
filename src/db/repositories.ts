@@ -1,5 +1,9 @@
 import { getDatabase } from '@/db/database';
 import { computeNextSrsState } from '@/services/srs-scheduler';
+import { CardRec, DayStat, StreakState } from '@/srs/fsrs-engine';
+import { PaperThemeMode } from '@/constants/sumi-theme';
+import { Lang } from '@/lib/sumi-i18n';
+import { Level } from '@/types/sumi';
 import {
   ConversationRecord,
   KanaItem,
@@ -13,6 +17,76 @@ import {
   SrsItemType,
   UserPreferences,
 } from '@/types/nihongo';
+
+export interface SumiSettings {
+  dailyNew: number;
+  levels: Level[];
+  reviewMode: 'typed' | 'flash';
+  autoAudio: boolean;
+  batch: number;
+}
+
+export interface SumiPersistedData {
+  cards: Record<string, CardRec>;
+  days: Record<string, DayStat>;
+  streak: StreakState;
+  writing: Record<string, number>;
+  sumiSettings: SumiSettings;
+  lang: Lang;
+  paperTheme: PaperThemeMode;
+}
+
+const DEFAULT_SUMI_DATA: SumiPersistedData = {
+  cards: {},
+  days: {},
+  streak: { current: 0, best: 0, last: null },
+  writing: {},
+  sumiSettings: {
+    dailyNew: 10,
+    levels: [5, 4, 3, 2],
+    reviewMode: 'typed',
+    autoAudio: true,
+    batch: 5,
+  },
+  lang: 'id',
+  paperTheme: 'washi',
+};
+
+export async function loadSumiPersistedData(): Promise<SumiPersistedData> {
+  const db = await getDatabase();
+  const row = await db.getFirstAsync<{ value: string }>(
+    `SELECT value FROM sumi_kv WHERE key = 'sumi_state_v1'`
+  );
+  if (!row) return DEFAULT_SUMI_DATA;
+  try {
+    const parsed = JSON.parse(row.value) as Partial<SumiPersistedData>;
+    return {
+      cards: parsed.cards ?? {},
+      days: parsed.days ?? {},
+      streak: parsed.streak ?? DEFAULT_SUMI_DATA.streak,
+      writing: parsed.writing ?? {},
+      sumiSettings: {
+        ...DEFAULT_SUMI_DATA.sumiSettings,
+        ...(parsed.sumiSettings ?? {}),
+      },
+      lang: parsed.lang === 'en' ? 'en' : 'id',
+      paperTheme:
+        parsed.paperTheme === 'yoru' || parsed.paperTheme === 'auto'
+          ? parsed.paperTheme
+          : 'washi',
+    };
+  } catch {
+    return DEFAULT_SUMI_DATA;
+  }
+}
+
+export async function saveSumiPersistedData(data: SumiPersistedData): Promise<void> {
+  const db = await getDatabase();
+  await db.runAsync(
+    `INSERT OR REPLACE INTO sumi_kv (key, value) VALUES ('sumi_state_v1', ?)`,
+    JSON.stringify(data)
+  );
+}
 
 function parseSentenceRow(row: {
   id: string;
