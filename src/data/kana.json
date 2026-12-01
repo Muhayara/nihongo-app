@@ -1,0 +1,1901 @@
+[
+  {
+    "char": "あ",
+    "romaji": "a",
+    "script": "hiragana",
+    "subtype": "basic",
+    "rowGroup": "あ行",
+    "mnemonicId": "Seperti huruf 'a' berteriak",
+    "masteryStatus": 2
+  },
+  {
+    "char": "い",
+    "romaji": "i",
+    "script": "hiragana",
+    "subtype": "basic",
+    "rowGroup": "あ行",
+    "mnemonicId": "Dua garis sejajar seperti 'ii'",
+    "masteryStatus": 2
+  },
+  {
+    "char": "う",
+    "romaji": "u",
+    "script": "hiragana",
+    "subtype": "basic",
+    "rowGroup": "あ行",
+    "mnemonicId": "Seperti telinga miring 'u'",
+    "masteryStatus": 2
+  },
+  {
+    "char": "え",
+    "romaji": "e",
+    "script": "hiragana",
+    "subtype": "basic",
+    "rowGroup": "あ行",
+    "mnemonicId": "Seperti orang berlari 'e'",
+    "masteryStatus": 2
+  },
+  {
+    "char": "お",
+    "romaji": "o",
+    "script": "hiragana",
+    "subtype": "basic",
+    "rowGroup": "あ行",
+    "mnemonicId": "Huruf 'o' dengan titik di kanan",
+    "masteryStatus": 2
+  },
+  {
+    "char": "か",
+    "romaji": "ka",
+    "script": "hiragana",
+    "subtype": "basic",
+    "rowGroup": "か行",
+    "mnemonicId": "Pedang memotong 'ka'",
+    "masteryStatus": 2
+  },
+  {
+    "char": "き",
+    "romaji": "ki",
+    "script": "hiragana",
+    "subtype": "basic",
+    "rowGroup": "か行",
+    "mnemonicId": "Seperti kunci (key)",
+    "masteryStatus": 2
+  },
+  {
+    "char": "く",
+    "romaji": "ku",
+    "script": "hiragana",
+    "subtype": "basic",
+    "rowGroup": "か行",
+    "mnemonicId": "Paruh burung berkicau 'ku'",
+    "masteryStatus": 2
+  },
+  {
+    "char": "け",
+    "romaji": "ke",
+    "script": "hiragana",
+    "subtype": "basic",
+    "rowGroup": "か行",
+    "mnemonicId": "Tongkat kayu 'ke'",
+    "masteryStatus": 2
+  },
+  {
+    "char": "こ",
+    "romaji": "ko",
+    "script": "hiragana",
+    "subtype": "basic",
+    "rowGroup": "か行",
+    "mnemonicId": "Dua garis sejajar 'ko'",
+    "masteryStatus": 2
+  },
+  {
+    "char": "さ",
+    "romaji": "sa",
+    "script": "hiragana",
+    "subtype": "basic",
+    "rowGroup": "さ行",
+    "mnemonicId": "Mirip き tapi garis bawah cuma satu",
+    "masteryStatus": 2
+  },
+  {
+    "char": "し",
+    "romaji": "shi",
+    "script": "hiragana",
+    "subtype": "basic",
+    "rowGroup": "さ行",
+    "mnemonicId": "Pancingan ikan 'shi'",
+    "masteryStatus": 2
+  },
+  {
+    "char": "す",
+    "romaji": "su",
+    "script": "hiragana",
+    "subtype": "basic",
+    "rowGroup": "さ行",
+    "mnemonicId": "Lingkaran ayunan 'su'",
+    "masteryStatus": 2
+  },
+  {
+    "char": "せ",
+    "romaji": "se",
+    "script": "hiragana",
+    "subtype": "basic",
+    "rowGroup": "さ行",
+    "mnemonicId": "Wajah sedang senyum 'se'",
+    "masteryStatus": 2
+  },
+  {
+    "char": "そ",
+    "romaji": "so",
+    "script": "hiragana",
+    "subtype": "basic",
+    "rowGroup": "さ行",
+    "mnemonicId": "Zigzag jahitan 'so'",
+    "masteryStatus": 2
+  },
+  {
+    "char": "た",
+    "romaji": "ta",
+    "script": "hiragana",
+    "subtype": "basic",
+    "rowGroup": "た行",
+    "mnemonicId": "Huruf 't' dan 'a'",
+    "masteryStatus": 2
+  },
+  {
+    "char": "ち",
+    "romaji": "chi",
+    "script": "hiragana",
+    "subtype": "basic",
+    "rowGroup": "た行",
+    "mnemonicId": "Seperti angka 5 'chi'",
+    "masteryStatus": 2
+  },
+  {
+    "char": "つ",
+    "romaji": "tsu",
+    "script": "hiragana",
+    "subtype": "basic",
+    "rowGroup": "た行",
+    "mnemonicId": "Ombak tsunami 'tsu'",
+    "masteryStatus": 2
+  },
+  {
+    "char": "て",
+    "romaji": "te",
+    "script": "hiragana",
+    "subtype": "basic",
+    "rowGroup": "た行",
+    "mnemonicId": "Pegangan tangan 'te'",
+    "masteryStatus": 2
+  },
+  {
+    "char": "と",
+    "romaji": "to",
+    "script": "hiragana",
+    "subtype": "basic",
+    "rowGroup": "た行",
+    "mnemonicId": "Jari kaki tertusuk duri 'to'",
+    "masteryStatus": 2
+  },
+  {
+    "char": "な",
+    "romaji": "na",
+    "script": "hiragana",
+    "subtype": "basic",
+    "rowGroup": "な行",
+    "mnemonicId": "Simpul tali 'na'",
+    "masteryStatus": 2
+  },
+  {
+    "char": "に",
+    "romaji": "ni",
+    "script": "hiragana",
+    "subtype": "basic",
+    "rowGroup": "な行",
+    "mnemonicId": "Lutut (knee) 'ni'",
+    "masteryStatus": 2
+  },
+  {
+    "char": "ぬ",
+    "romaji": "nu",
+    "script": "hiragana",
+    "subtype": "basic",
+    "rowGroup": "な行",
+    "mnemonicId": "Mi (noodles) melingkar 'nu'",
+    "masteryStatus": 2
+  },
+  {
+    "char": "ね",
+    "romaji": "ne",
+    "script": "hiragana",
+    "subtype": "basic",
+    "rowGroup": "な行",
+    "mnemonicId": "Kucing (neko) berlingkar",
+    "masteryStatus": 2
+  },
+  {
+    "char": "の",
+    "romaji": "no",
+    "script": "hiragana",
+    "subtype": "basic",
+    "rowGroup": "な行",
+    "mnemonicId": "Tanda dilarang (NO)",
+    "masteryStatus": 2
+  },
+  {
+    "char": "は",
+    "romaji": "ha",
+    "script": "hiragana",
+    "subtype": "basic",
+    "rowGroup": "は行",
+    "mnemonicId": "Huruf H + a ('ha')",
+    "masteryStatus": 2
+  },
+  {
+    "char": "ひ",
+    "romaji": "hi",
+    "script": "hiragana",
+    "subtype": "basic",
+    "rowGroup": "は行",
+    "mnemonicId": "Senyum lebar 'hihi'",
+    "masteryStatus": 2
+  },
+  {
+    "char": "ふ",
+    "romaji": "fu",
+    "script": "hiragana",
+    "subtype": "basic",
+    "rowGroup": "は行",
+    "mnemonicId": "Gunung Fuji 'fu'",
+    "masteryStatus": 2
+  },
+  {
+    "char": "へ",
+    "romaji": "he",
+    "script": "hiragana",
+    "subtype": "basic",
+    "rowGroup": "は行",
+    "mnemonicId": "Bukit kecil 'he'",
+    "masteryStatus": 2
+  },
+  {
+    "char": "ほ",
+    "romaji": "ho",
+    "script": "hiragana",
+    "subtype": "basic",
+    "rowGroup": "は行",
+    "mnemonicId": "Mirip は tapi dua garis atas 'ho'",
+    "masteryStatus": 2
+  },
+  {
+    "char": "ま",
+    "romaji": "ma",
+    "script": "hiragana",
+    "subtype": "basic",
+    "rowGroup": "ま行",
+    "mnemonicId": "Mama menggendong 'ma'",
+    "masteryStatus": 2
+  },
+  {
+    "char": "み",
+    "romaji": "mi",
+    "script": "hiragana",
+    "subtype": "basic",
+    "rowGroup": "ま行",
+    "mnemonicId": "Angka 21 'mi'",
+    "masteryStatus": 2
+  },
+  {
+    "char": "む",
+    "romaji": "mu",
+    "script": "hiragana",
+    "subtype": "basic",
+    "rowGroup": "ま行",
+    "mnemonicId": "Sapi melenguh 'muu'",
+    "masteryStatus": 2
+  },
+  {
+    "char": "め",
+    "romaji": "me",
+    "script": "hiragana",
+    "subtype": "basic",
+    "rowGroup": "ま行",
+    "mnemonicId": "Mata (me) melingkar",
+    "masteryStatus": 2
+  },
+  {
+    "char": "も",
+    "romaji": "mo",
+    "script": "hiragana",
+    "subtype": "basic",
+    "rowGroup": "ま行",
+    "mnemonicId": "Kail dengan dua umpan 'mo'",
+    "masteryStatus": 2
+  },
+  {
+    "char": "や",
+    "romaji": "ya",
+    "script": "hiragana",
+    "subtype": "basic",
+    "rowGroup": "や行",
+    "mnemonicId": "Tanduk yak 'ya'",
+    "masteryStatus": 2
+  },
+  {
+    "char": "ゆ",
+    "romaji": "yu",
+    "script": "hiragana",
+    "subtype": "basic",
+    "rowGroup": "や行",
+    "mnemonicId": "Ikan berenang 'yu'",
+    "masteryStatus": 2
+  },
+  {
+    "char": "よ",
+    "romaji": "yo",
+    "script": "hiragana",
+    "subtype": "basic",
+    "rowGroup": "や行",
+    "mnemonicId": "Yo-yo menggantung 'yo'",
+    "masteryStatus": 2
+  },
+  {
+    "char": "ら",
+    "romaji": "ra",
+    "script": "hiragana",
+    "subtype": "basic",
+    "rowGroup": "ら行",
+    "mnemonicId": "Kelinci (rabbit) duduk 'ra'",
+    "masteryStatus": 2
+  },
+  {
+    "char": "り",
+    "romaji": "ri",
+    "script": "hiragana",
+    "subtype": "basic",
+    "rowGroup": "ら行",
+    "mnemonicId": "Aliran sungai 'ri'",
+    "masteryStatus": 2
+  },
+  {
+    "char": "る",
+    "romaji": "ru",
+    "script": "hiragana",
+    "subtype": "basic",
+    "rowGroup": "ら行",
+    "mnemonicId": "Angka 3 berekor lingkaran 'ru'",
+    "masteryStatus": 2
+  },
+  {
+    "char": "れ",
+    "romaji": "re",
+    "script": "hiragana",
+    "subtype": "basic",
+    "rowGroup": "ら行",
+    "mnemonicId": "Mirip ね tapi ekornya keluar 're'",
+    "masteryStatus": 2
+  },
+  {
+    "char": "ろ",
+    "romaji": "ro",
+    "script": "hiragana",
+    "subtype": "basic",
+    "rowGroup": "ら行",
+    "mnemonicId": "Angka 3 tanpa lingkaran 'ro'",
+    "masteryStatus": 2
+  },
+  {
+    "char": "わ",
+    "romaji": "wa",
+    "script": "hiragana",
+    "subtype": "basic",
+    "rowGroup": "わ行",
+    "mnemonicId": "Mirip れ tapi bulat di kanan 'wa'",
+    "masteryStatus": 2
+  },
+  {
+    "char": "を",
+    "romaji": "wo/o",
+    "script": "hiragana",
+    "subtype": "basic",
+    "rowGroup": "わ行",
+    "mnemonicId": "Partikel objek, selalu dibaca 'o'",
+    "masteryStatus": 2
+  },
+  {
+    "char": "ん",
+    "romaji": "n",
+    "script": "hiragana",
+    "subtype": "basic",
+    "rowGroup": "わ行",
+    "mnemonicId": "Seperti huruf 'n'",
+    "masteryStatus": 2
+  },
+  {
+    "char": "が",
+    "romaji": "ga",
+    "script": "hiragana",
+    "subtype": "dakuten",
+    "rowGroup": "が行",
+    "mnemonicId": "Tanda teng-teng (゛) mengubah konsonan jadi bersuara (k→g, s→z, t→d, h→b)",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ぎ",
+    "romaji": "gi",
+    "script": "hiragana",
+    "subtype": "dakuten",
+    "rowGroup": "が行",
+    "mnemonicId": "Tanda teng-teng (゛) mengubah konsonan jadi bersuara (k→g, s→z, t→d, h→b)",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ぐ",
+    "romaji": "gu",
+    "script": "hiragana",
+    "subtype": "dakuten",
+    "rowGroup": "が行",
+    "mnemonicId": "Tanda teng-teng (゛) mengubah konsonan jadi bersuara (k→g, s→z, t→d, h→b)",
+    "masteryStatus": 0
+  },
+  {
+    "char": "げ",
+    "romaji": "ge",
+    "script": "hiragana",
+    "subtype": "dakuten",
+    "rowGroup": "が行",
+    "mnemonicId": "Tanda teng-teng (゛) mengubah konsonan jadi bersuara (k→g, s→z, t→d, h→b)",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ご",
+    "romaji": "go",
+    "script": "hiragana",
+    "subtype": "dakuten",
+    "rowGroup": "が行",
+    "mnemonicId": "Tanda teng-teng (゛) mengubah konsonan jadi bersuara (k→g, s→z, t→d, h→b)",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ざ",
+    "romaji": "za",
+    "script": "hiragana",
+    "subtype": "dakuten",
+    "rowGroup": "ざ行",
+    "mnemonicId": "Tanda teng-teng (゛) mengubah konsonan jadi bersuara (k→g, s→z, t→d, h→b)",
+    "masteryStatus": 0
+  },
+  {
+    "char": "じ",
+    "romaji": "ji",
+    "script": "hiragana",
+    "subtype": "dakuten",
+    "rowGroup": "ざ行",
+    "mnemonicId": "Tanda teng-teng (゛) mengubah konsonan jadi bersuara (k→g, s→z, t→d, h→b)",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ず",
+    "romaji": "zu",
+    "script": "hiragana",
+    "subtype": "dakuten",
+    "rowGroup": "ざ行",
+    "mnemonicId": "Tanda teng-teng (゛) mengubah konsonan jadi bersuara (k→g, s→z, t→d, h→b)",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ぜ",
+    "romaji": "ze",
+    "script": "hiragana",
+    "subtype": "dakuten",
+    "rowGroup": "ざ行",
+    "mnemonicId": "Tanda teng-teng (゛) mengubah konsonan jadi bersuara (k→g, s→z, t→d, h→b)",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ぞ",
+    "romaji": "zo",
+    "script": "hiragana",
+    "subtype": "dakuten",
+    "rowGroup": "ざ行",
+    "mnemonicId": "Tanda teng-teng (゛) mengubah konsonan jadi bersuara (k→g, s→z, t→d, h→b)",
+    "masteryStatus": 0
+  },
+  {
+    "char": "だ",
+    "romaji": "da",
+    "script": "hiragana",
+    "subtype": "dakuten",
+    "rowGroup": "だ行",
+    "mnemonicId": "Tanda teng-teng (゛) mengubah konsonan jadi bersuara (k→g, s→z, t→d, h→b)",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ぢ",
+    "romaji": "ji (di)",
+    "script": "hiragana",
+    "subtype": "dakuten",
+    "rowGroup": "だ行",
+    "mnemonicId": "Tanda teng-teng (゛) mengubah konsonan jadi bersuara (k→g, s→z, t→d, h→b)",
+    "masteryStatus": 0
+  },
+  {
+    "char": "づ",
+    "romaji": "zu (du)",
+    "script": "hiragana",
+    "subtype": "dakuten",
+    "rowGroup": "だ行",
+    "mnemonicId": "Tanda teng-teng (゛) mengubah konsonan jadi bersuara (k→g, s→z, t→d, h→b)",
+    "masteryStatus": 0
+  },
+  {
+    "char": "で",
+    "romaji": "de",
+    "script": "hiragana",
+    "subtype": "dakuten",
+    "rowGroup": "だ行",
+    "mnemonicId": "Tanda teng-teng (゛) mengubah konsonan jadi bersuara (k→g, s→z, t→d, h→b)",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ど",
+    "romaji": "do",
+    "script": "hiragana",
+    "subtype": "dakuten",
+    "rowGroup": "だ行",
+    "mnemonicId": "Tanda teng-teng (゛) mengubah konsonan jadi bersuara (k→g, s→z, t→d, h→b)",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ば",
+    "romaji": "ba",
+    "script": "hiragana",
+    "subtype": "dakuten",
+    "rowGroup": "ば行",
+    "mnemonicId": "Tanda teng-teng (゛) mengubah konsonan jadi bersuara (k→g, s→z, t→d, h→b)",
+    "masteryStatus": 0
+  },
+  {
+    "char": "び",
+    "romaji": "bi",
+    "script": "hiragana",
+    "subtype": "dakuten",
+    "rowGroup": "ば行",
+    "mnemonicId": "Tanda teng-teng (゛) mengubah konsonan jadi bersuara (k→g, s→z, t→d, h→b)",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ぶ",
+    "romaji": "bu",
+    "script": "hiragana",
+    "subtype": "dakuten",
+    "rowGroup": "ば行",
+    "mnemonicId": "Tanda teng-teng (゛) mengubah konsonan jadi bersuara (k→g, s→z, t→d, h→b)",
+    "masteryStatus": 0
+  },
+  {
+    "char": "べ",
+    "romaji": "be",
+    "script": "hiragana",
+    "subtype": "dakuten",
+    "rowGroup": "ば行",
+    "mnemonicId": "Tanda teng-teng (゛) mengubah konsonan jadi bersuara (k→g, s→z, t→d, h→b)",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ぼ",
+    "romaji": "bo",
+    "script": "hiragana",
+    "subtype": "dakuten",
+    "rowGroup": "ば行",
+    "mnemonicId": "Tanda teng-teng (゛) mengubah konsonan jadi bersuara (k→g, s→z, t→d, h→b)",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ぱ",
+    "romaji": "pa",
+    "script": "hiragana",
+    "subtype": "handakuten",
+    "rowGroup": "ぱ行",
+    "mnemonicId": "Lingkaran kecil maru (゜) mengubah deret H menjadi P",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ぴ",
+    "romaji": "pi",
+    "script": "hiragana",
+    "subtype": "handakuten",
+    "rowGroup": "ぱ行",
+    "mnemonicId": "Lingkaran kecil maru (゜) mengubah deret H menjadi P",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ぷ",
+    "romaji": "pu",
+    "script": "hiragana",
+    "subtype": "handakuten",
+    "rowGroup": "ぱ行",
+    "mnemonicId": "Lingkaran kecil maru (゜) mengubah deret H menjadi P",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ぺ",
+    "romaji": "pe",
+    "script": "hiragana",
+    "subtype": "handakuten",
+    "rowGroup": "ぱ行",
+    "mnemonicId": "Lingkaran kecil maru (゜) mengubah deret H menjadi P",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ぽ",
+    "romaji": "po",
+    "script": "hiragana",
+    "subtype": "handakuten",
+    "rowGroup": "ぱ行",
+    "mnemonicId": "Lingkaran kecil maru (゜) mengubah deret H menjadi P",
+    "masteryStatus": 0
+  },
+  {
+    "char": "きゃ",
+    "romaji": "kya",
+    "script": "hiragana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + や/ゆ/よ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "きゅ",
+    "romaji": "kyu",
+    "script": "hiragana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + や/ゆ/よ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "きょ",
+    "romaji": "kyo",
+    "script": "hiragana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + や/ゆ/よ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "しゃ",
+    "romaji": "sha",
+    "script": "hiragana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + や/ゆ/よ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "しゅ",
+    "romaji": "shu",
+    "script": "hiragana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + や/ゆ/よ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "しょ",
+    "romaji": "sho",
+    "script": "hiragana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + や/ゆ/よ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ちゃ",
+    "romaji": "cha",
+    "script": "hiragana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + や/ゆ/よ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ちゅ",
+    "romaji": "chu",
+    "script": "hiragana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + や/ゆ/よ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ちょ",
+    "romaji": "cho",
+    "script": "hiragana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + や/ゆ/よ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "にゃ",
+    "romaji": "nya",
+    "script": "hiragana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + や/ゆ/よ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "にゅ",
+    "romaji": "nyu",
+    "script": "hiragana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + や/ゆ/よ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "にょ",
+    "romaji": "nyo",
+    "script": "hiragana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + や/ゆ/よ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ひゃ",
+    "romaji": "hya",
+    "script": "hiragana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + や/ゆ/よ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ひゅ",
+    "romaji": "hyu",
+    "script": "hiragana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + や/ゆ/よ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ひょ",
+    "romaji": "hyo",
+    "script": "hiragana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + や/ゆ/よ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "みゃ",
+    "romaji": "mya",
+    "script": "hiragana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + や/ゆ/よ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "みゅ",
+    "romaji": "myu",
+    "script": "hiragana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + や/ゆ/よ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "みょ",
+    "romaji": "myo",
+    "script": "hiragana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + や/ゆ/よ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "りゃ",
+    "romaji": "rya",
+    "script": "hiragana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + や/ゆ/よ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "りゅ",
+    "romaji": "ryu",
+    "script": "hiragana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + や/ゆ/よ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "りょ",
+    "romaji": "ryo",
+    "script": "hiragana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + や/ゆ/よ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ぎゃ",
+    "romaji": "gya",
+    "script": "hiragana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + や/ゆ/よ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ぎゅ",
+    "romaji": "gyu",
+    "script": "hiragana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + や/ゆ/よ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ぎょ",
+    "romaji": "gyo",
+    "script": "hiragana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + や/ゆ/よ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "じゃ",
+    "romaji": "ja",
+    "script": "hiragana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + や/ゆ/よ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "じゅ",
+    "romaji": "ju",
+    "script": "hiragana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + や/ゆ/よ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "じょ",
+    "romaji": "jo",
+    "script": "hiragana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + や/ゆ/よ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "びゃ",
+    "romaji": "bya",
+    "script": "hiragana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + や/ゆ/よ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "びゅ",
+    "romaji": "byu",
+    "script": "hiragana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + や/ゆ/よ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "びょ",
+    "romaji": "byo",
+    "script": "hiragana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + や/ゆ/よ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ぴゃ",
+    "romaji": "pya",
+    "script": "hiragana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + や/ゆ/よ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ぴゅ",
+    "romaji": "pyu",
+    "script": "hiragana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + や/ゆ/よ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ぴょ",
+    "romaji": "pyo",
+    "script": "hiragana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + や/ゆ/よ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "っ",
+    "romaji": "(konsonan ganda)",
+    "script": "hiragana",
+    "subtype": "sokuon",
+    "rowGroup": "khusus",
+    "mnemonicId": "っ kecil menggandakan konsonan huruf berikutnya (mis. きって = kitte)",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ア",
+    "romaji": "a",
+    "script": "katakana",
+    "subtype": "basic",
+    "rowGroup": "ア行",
+    "mnemonicId": "Kapak terbalik menunjuk 'A'",
+    "masteryStatus": 0
+  },
+  {
+    "char": "イ",
+    "romaji": "i",
+    "script": "katakana",
+    "subtype": "basic",
+    "rowGroup": "ア行",
+    "mnemonicId": "Tiang miring huruf 'I'",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ウ",
+    "romaji": "u",
+    "script": "katakana",
+    "subtype": "basic",
+    "rowGroup": "ア行",
+    "mnemonicId": "Mirip う versi kotak bersudut",
+    "masteryStatus": 0
+  },
+  {
+    "char": "エ",
+    "romaji": "e",
+    "script": "katakana",
+    "subtype": "basic",
+    "rowGroup": "ア行",
+    "mnemonicId": "Huruf I kapital / rel kereta 'E'",
+    "masteryStatus": 0
+  },
+  {
+    "char": "オ",
+    "romaji": "o",
+    "script": "katakana",
+    "subtype": "basic",
+    "rowGroup": "ア行",
+    "mnemonicId": "Pemain opera angkat kaki 'O'",
+    "masteryStatus": 0
+  },
+  {
+    "char": "カ",
+    "romaji": "ka",
+    "script": "katakana",
+    "subtype": "basic",
+    "rowGroup": "カ行",
+    "mnemonicId": "Sama seperti か tapi kaku tanpa titik",
+    "masteryStatus": 0
+  },
+  {
+    "char": "キ",
+    "romaji": "ki",
+    "script": "katakana",
+    "subtype": "basic",
+    "rowGroup": "カ行",
+    "mnemonicId": "Kunci mekanik 'ki'",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ク",
+    "romaji": "ku",
+    "script": "katakana",
+    "subtype": "basic",
+    "rowGroup": "カ行",
+    "mnemonicId": "Ekor pendek dari ケ 'ku'",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ケ",
+    "romaji": "ke",
+    "script": "katakana",
+    "subtype": "basic",
+    "rowGroup": "カ行",
+    "mnemonicId": "Huruf K miring 'ke'",
+    "masteryStatus": 0
+  },
+  {
+    "char": "コ",
+    "romaji": "ko",
+    "script": "katakana",
+    "subtype": "basic",
+    "rowGroup": "カ行",
+    "mnemonicId": "Sudut kotak terbuka ke kiri 'ko'",
+    "masteryStatus": 0
+  },
+  {
+    "char": "サ",
+    "romaji": "sa",
+    "script": "katakana",
+    "subtype": "basic",
+    "rowGroup": "サ行",
+    "mnemonicId": "Pagar berpalang 'sa'",
+    "masteryStatus": 0
+  },
+  {
+    "char": "シ",
+    "romaji": "shi",
+    "script": "katakana",
+    "subtype": "basic",
+    "rowGroup": "サ行",
+    "mnemonicId": "Senyum melihat ke atas kanan (garis miring mendatar)",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ス",
+    "romaji": "su",
+    "script": "katakana",
+    "subtype": "basic",
+    "rowGroup": "サ行",
+    "mnemonicId": "Orang main ski 'su'",
+    "masteryStatus": 0
+  },
+  {
+    "char": "セ",
+    "romaji": "se",
+    "script": "katakana",
+    "subtype": "basic",
+    "rowGroup": "サ行",
+    "mnemonicId": "Mirip せ versi siku tajam",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ソ",
+    "romaji": "so",
+    "script": "katakana",
+    "subtype": "basic",
+    "rowGroup": "サ行",
+    "mnemonicId": "Dua garis turun ke bawah (hati-hati mirip ン)",
+    "masteryStatus": 0
+  },
+  {
+    "char": "タ",
+    "romaji": "ta",
+    "script": "katakana",
+    "subtype": "basic",
+    "rowGroup": "タ行",
+    "mnemonicId": "Mirip ク dengan garis tengah 'ta'",
+    "masteryStatus": 0
+  },
+  {
+    "char": "チ",
+    "romaji": "chi",
+    "script": "katakana",
+    "subtype": "basic",
+    "rowGroup": "タ行",
+    "mnemonicId": "Pemukul bisbol 'chi'",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ツ",
+    "romaji": "tsu",
+    "script": "katakana",
+    "subtype": "basic",
+    "rowGroup": "タ行",
+    "mnemonicId": "Tiga tetes hujan turun tajam (hati-hati mirip シ)",
+    "masteryStatus": 0
+  },
+  {
+    "char": "テ",
+    "romaji": "te",
+    "script": "katakana",
+    "subtype": "basic",
+    "rowGroup": "タ行",
+    "mnemonicId": "Meja huruf T 'te'",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ト",
+    "romaji": "to",
+    "script": "katakana",
+    "subtype": "basic",
+    "rowGroup": "タ行",
+    "mnemonicId": "Totem kayu 'to'",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ナ",
+    "romaji": "na",
+    "script": "katakana",
+    "subtype": "basic",
+    "rowGroup": "ナ行",
+    "mnemonicId": "Salib miring 'na'",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ニ",
+    "romaji": "ni",
+    "script": "katakana",
+    "subtype": "basic",
+    "rowGroup": "ナ行",
+    "mnemonicId": "Angka dua (ni dalam b. Jepang)",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ヌ",
+    "romaji": "nu",
+    "script": "katakana",
+    "subtype": "basic",
+    "rowGroup": "ナ行",
+    "mnemonicId": "Sumpit menyilang 'nu'",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ネ",
+    "romaji": "ne",
+    "script": "katakana",
+    "subtype": "basic",
+    "rowGroup": "ナ行",
+    "mnemonicId": "Pohon natal 'ne'",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ノ",
+    "romaji": "no",
+    "script": "katakana",
+    "subtype": "basic",
+    "rowGroup": "ナ行",
+    "mnemonicId": "Satu garis tebasan 'no'",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ハ",
+    "romaji": "ha",
+    "script": "katakana",
+    "subtype": "basic",
+    "rowGroup": "ハ行",
+    "mnemonicId": "Atap rumah terbelah 'ha'",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ヒ",
+    "romaji": "hi",
+    "script": "katakana",
+    "subtype": "basic",
+    "rowGroup": "ハ行",
+    "mnemonicId": "Siku huruf H miring 'hi'",
+    "masteryStatus": 0
+  },
+  {
+    "char": "フ",
+    "romaji": "fu",
+    "script": "katakana",
+    "subtype": "basic",
+    "rowGroup": "ハ行",
+    "mnemonicId": "Puncak bersudut 'fu'",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ヘ",
+    "romaji": "he",
+    "script": "katakana",
+    "subtype": "basic",
+    "rowGroup": "ハ行",
+    "mnemonicId": "Sama persis dengan Hiragana へ",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ホ",
+    "romaji": "ho",
+    "script": "katakana",
+    "subtype": "basic",
+    "rowGroup": "ハ行",
+    "mnemonicId": "Salib dengan kaki dua 'ho'",
+    "masteryStatus": 0
+  },
+  {
+    "char": "マ",
+    "romaji": "ma",
+    "script": "katakana",
+    "subtype": "basic",
+    "rowGroup": "マ行",
+    "mnemonicId": "Sudut kanan bawah 'ma'",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ミ",
+    "romaji": "mi",
+    "script": "katakana",
+    "subtype": "basic",
+    "rowGroup": "マ行",
+    "mnemonicId": "Tiga garis sejajar 'mi' (3 = mi)",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ム",
+    "romaji": "mu",
+    "script": "katakana",
+    "subtype": "basic",
+    "rowGroup": "マ行",
+    "mnemonicId": "Tanduk banteng 'mu'",
+    "masteryStatus": 0
+  },
+  {
+    "char": "メ",
+    "romaji": "me",
+    "script": "katakana",
+    "subtype": "basic",
+    "rowGroup": "マ行",
+    "mnemonicId": "Tanda silang bekas luka 'me'",
+    "masteryStatus": 0
+  },
+  {
+    "char": "モ",
+    "romaji": "mo",
+    "script": "katakana",
+    "subtype": "basic",
+    "rowGroup": "マ行",
+    "mnemonicId": "Mirip も tanpa lengkungan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ヤ",
+    "romaji": "ya",
+    "script": "katakana",
+    "subtype": "basic",
+    "rowGroup": "ヤ行",
+    "mnemonicId": "Mirip や bersudut tajam",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ユ",
+    "romaji": "yu",
+    "script": "katakana",
+    "subtype": "basic",
+    "rowGroup": "ヤ行",
+    "mnemonicId": "Pipa U berbelok 'yu'",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ヨ",
+    "romaji": "yo",
+    "script": "katakana",
+    "subtype": "basic",
+    "rowGroup": "ヤ行",
+    "mnemonicId": "Huruf E terbalik 'yo'",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ラ",
+    "romaji": "ra",
+    "script": "katakana",
+    "subtype": "basic",
+    "rowGroup": "ラ行",
+    "mnemonicId": "Topi datar di atas フ 'ra'",
+    "masteryStatus": 0
+  },
+  {
+    "char": "リ",
+    "romaji": "ri",
+    "script": "katakana",
+    "subtype": "basic",
+    "rowGroup": "ラ行",
+    "mnemonicId": "Sama seperti り tapi tegak kaku",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ル",
+    "romaji": "ru",
+    "script": "katakana",
+    "subtype": "basic",
+    "rowGroup": "ラ行",
+    "mnemonicId": "Dua kaki melangkah 'ru'",
+    "masteryStatus": 0
+  },
+  {
+    "char": "レ",
+    "romaji": "re",
+    "script": "katakana",
+    "subtype": "basic",
+    "rowGroup": "ラ行",
+    "mnemonicId": "Satu kaki melangkah 're'",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ロ",
+    "romaji": "ro",
+    "script": "katakana",
+    "subtype": "basic",
+    "rowGroup": "ラ行",
+    "mnemonicId": "Kotak mulut (ro) sempurna",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ワ",
+    "romaji": "wa",
+    "script": "katakana",
+    "subtype": "basic",
+    "rowGroup": "ワ行",
+    "mnemonicId": "Gelas anggur kosong 'wa'",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ヲ",
+    "romaji": "wo/o",
+    "script": "katakana",
+    "subtype": "basic",
+    "rowGroup": "ワ行",
+    "mnemonicId": "Jarang dipakai, sama bunyi dengan オ",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ン",
+    "romaji": "n",
+    "script": "katakana",
+    "subtype": "basic",
+    "rowGroup": "ワ行",
+    "mnemonicId": "Satu titik dan garis naik dari bawah kiri (hati-hati mirip ソ)",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ガ",
+    "romaji": "ga",
+    "script": "katakana",
+    "subtype": "dakuten",
+    "rowGroup": "ガ行",
+    "mnemonicId": "Tanda teng-teng (゛) mengubah konsonan jadi bersuara",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ギ",
+    "romaji": "gi",
+    "script": "katakana",
+    "subtype": "dakuten",
+    "rowGroup": "ガ行",
+    "mnemonicId": "Tanda teng-teng (゛) mengubah konsonan jadi bersuara",
+    "masteryStatus": 0
+  },
+  {
+    "char": "グ",
+    "romaji": "gu",
+    "script": "katakana",
+    "subtype": "dakuten",
+    "rowGroup": "ガ行",
+    "mnemonicId": "Tanda teng-teng (゛) mengubah konsonan jadi bersuara",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ゲ",
+    "romaji": "ge",
+    "script": "katakana",
+    "subtype": "dakuten",
+    "rowGroup": "ガ行",
+    "mnemonicId": "Tanda teng-teng (゛) mengubah konsonan jadi bersuara",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ゴ",
+    "romaji": "go",
+    "script": "katakana",
+    "subtype": "dakuten",
+    "rowGroup": "ガ行",
+    "mnemonicId": "Tanda teng-teng (゛) mengubah konsonan jadi bersuara",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ザ",
+    "romaji": "za",
+    "script": "katakana",
+    "subtype": "dakuten",
+    "rowGroup": "ザ行",
+    "mnemonicId": "Tanda teng-teng (゛) mengubah konsonan jadi bersuara",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ジ",
+    "romaji": "ji",
+    "script": "katakana",
+    "subtype": "dakuten",
+    "rowGroup": "ザ行",
+    "mnemonicId": "Tanda teng-teng (゛) mengubah konsonan jadi bersuara",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ズ",
+    "romaji": "zu",
+    "script": "katakana",
+    "subtype": "dakuten",
+    "rowGroup": "ザ行",
+    "mnemonicId": "Tanda teng-teng (゛) mengubah konsonan jadi bersuara",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ゼ",
+    "romaji": "ze",
+    "script": "katakana",
+    "subtype": "dakuten",
+    "rowGroup": "ザ行",
+    "mnemonicId": "Tanda teng-teng (゛) mengubah konsonan jadi bersuara",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ゾ",
+    "romaji": "zo",
+    "script": "katakana",
+    "subtype": "dakuten",
+    "rowGroup": "ザ行",
+    "mnemonicId": "Tanda teng-teng (゛) mengubah konsonan jadi bersuara",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ダ",
+    "romaji": "da",
+    "script": "katakana",
+    "subtype": "dakuten",
+    "rowGroup": "ダ行",
+    "mnemonicId": "Tanda teng-teng (゛) mengubah konsonan jadi bersuara",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ヂ",
+    "romaji": "ji (di)",
+    "script": "katakana",
+    "subtype": "dakuten",
+    "rowGroup": "ダ行",
+    "mnemonicId": "Tanda teng-teng (゛) mengubah konsonan jadi bersuara",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ヅ",
+    "romaji": "zu (du)",
+    "script": "katakana",
+    "subtype": "dakuten",
+    "rowGroup": "ダ行",
+    "mnemonicId": "Tanda teng-teng (゛) mengubah konsonan jadi bersuara",
+    "masteryStatus": 0
+  },
+  {
+    "char": "デ",
+    "romaji": "de",
+    "script": "katakana",
+    "subtype": "dakuten",
+    "rowGroup": "ダ行",
+    "mnemonicId": "Tanda teng-teng (゛) mengubah konsonan jadi bersuara",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ド",
+    "romaji": "do",
+    "script": "katakana",
+    "subtype": "dakuten",
+    "rowGroup": "ダ行",
+    "mnemonicId": "Tanda teng-teng (゛) mengubah konsonan jadi bersuara",
+    "masteryStatus": 0
+  },
+  {
+    "char": "バ",
+    "romaji": "ba",
+    "script": "katakana",
+    "subtype": "dakuten",
+    "rowGroup": "バ行",
+    "mnemonicId": "Tanda teng-teng (゛) mengubah konsonan jadi bersuara",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ビ",
+    "romaji": "bi",
+    "script": "katakana",
+    "subtype": "dakuten",
+    "rowGroup": "バ行",
+    "mnemonicId": "Tanda teng-teng (゛) mengubah konsonan jadi bersuara",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ブ",
+    "romaji": "bu",
+    "script": "katakana",
+    "subtype": "dakuten",
+    "rowGroup": "バ行",
+    "mnemonicId": "Tanda teng-teng (゛) mengubah konsonan jadi bersuara",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ベ",
+    "romaji": "be",
+    "script": "katakana",
+    "subtype": "dakuten",
+    "rowGroup": "バ行",
+    "mnemonicId": "Tanda teng-teng (゛) mengubah konsonan jadi bersuara",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ボ",
+    "romaji": "bo",
+    "script": "katakana",
+    "subtype": "dakuten",
+    "rowGroup": "バ行",
+    "mnemonicId": "Tanda teng-teng (゛) mengubah konsonan jadi bersuara",
+    "masteryStatus": 0
+  },
+  {
+    "char": "パ",
+    "romaji": "pa",
+    "script": "katakana",
+    "subtype": "handakuten",
+    "rowGroup": "パ行",
+    "mnemonicId": "Lingkaran kecil maru (゜) mengubah deret H menjadi P",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ピ",
+    "romaji": "pi",
+    "script": "katakana",
+    "subtype": "handakuten",
+    "rowGroup": "パ行",
+    "mnemonicId": "Lingkaran kecil maru (゜) mengubah deret H menjadi P",
+    "masteryStatus": 0
+  },
+  {
+    "char": "プ",
+    "romaji": "pu",
+    "script": "katakana",
+    "subtype": "handakuten",
+    "rowGroup": "パ行",
+    "mnemonicId": "Lingkaran kecil maru (゜) mengubah deret H menjadi P",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ペ",
+    "romaji": "pe",
+    "script": "katakana",
+    "subtype": "handakuten",
+    "rowGroup": "パ行",
+    "mnemonicId": "Lingkaran kecil maru (゜) mengubah deret H menjadi P",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ポ",
+    "romaji": "po",
+    "script": "katakana",
+    "subtype": "handakuten",
+    "rowGroup": "パ行",
+    "mnemonicId": "Lingkaran kecil maru (゜) mengubah deret H menjadi P",
+    "masteryStatus": 0
+  },
+  {
+    "char": "キャ",
+    "romaji": "kya",
+    "script": "katakana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + ヤ/ユ/ヨ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "キュ",
+    "romaji": "kyu",
+    "script": "katakana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + ヤ/ユ/ヨ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "キョ",
+    "romaji": "kyo",
+    "script": "katakana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + ヤ/ユ/ヨ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "シャ",
+    "romaji": "sha",
+    "script": "katakana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + ヤ/ユ/ヨ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "シュ",
+    "romaji": "shu",
+    "script": "katakana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + ヤ/ユ/ヨ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ショ",
+    "romaji": "sho",
+    "script": "katakana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + ヤ/ユ/ヨ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "チャ",
+    "romaji": "cha",
+    "script": "katakana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + ヤ/ユ/ヨ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "チュ",
+    "romaji": "chu",
+    "script": "katakana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + ヤ/ユ/ヨ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "チョ",
+    "romaji": "cho",
+    "script": "katakana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + ヤ/ユ/ヨ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ニャ",
+    "romaji": "nya",
+    "script": "katakana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + ヤ/ユ/ヨ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ニュ",
+    "romaji": "nyu",
+    "script": "katakana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + ヤ/ユ/ヨ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ニョ",
+    "romaji": "nyo",
+    "script": "katakana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + ヤ/ユ/ヨ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ヒャ",
+    "romaji": "hya",
+    "script": "katakana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + ヤ/ユ/ヨ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ヒュ",
+    "romaji": "hyu",
+    "script": "katakana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + ヤ/ユ/ヨ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ヒョ",
+    "romaji": "hyo",
+    "script": "katakana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + ヤ/ユ/ヨ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ミャ",
+    "romaji": "mya",
+    "script": "katakana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + ヤ/ユ/ヨ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ミュ",
+    "romaji": "myu",
+    "script": "katakana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + ヤ/ユ/ヨ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ミョ",
+    "romaji": "myo",
+    "script": "katakana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + ヤ/ユ/ヨ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "リャ",
+    "romaji": "rya",
+    "script": "katakana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + ヤ/ユ/ヨ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "リュ",
+    "romaji": "ryu",
+    "script": "katakana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + ヤ/ユ/ヨ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "リョ",
+    "romaji": "ryo",
+    "script": "katakana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + ヤ/ユ/ヨ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ギャ",
+    "romaji": "gya",
+    "script": "katakana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + ヤ/ユ/ヨ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ギュ",
+    "romaji": "gyu",
+    "script": "katakana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + ヤ/ユ/ヨ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ギョ",
+    "romaji": "gyo",
+    "script": "katakana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + ヤ/ユ/ヨ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ジャ",
+    "romaji": "ja",
+    "script": "katakana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + ヤ/ユ/ヨ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ジュ",
+    "romaji": "ju",
+    "script": "katakana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + ヤ/ユ/ヨ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ジョ",
+    "romaji": "jo",
+    "script": "katakana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + ヤ/ユ/ヨ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ビャ",
+    "romaji": "bya",
+    "script": "katakana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + ヤ/ユ/ヨ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ビュ",
+    "romaji": "byu",
+    "script": "katakana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + ヤ/ユ/ヨ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ビョ",
+    "romaji": "byo",
+    "script": "katakana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + ヤ/ユ/ヨ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ピャ",
+    "romaji": "pya",
+    "script": "katakana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + ヤ/ユ/ヨ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ピュ",
+    "romaji": "pyu",
+    "script": "katakana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + ヤ/ユ/ヨ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ピョ",
+    "romaji": "pyo",
+    "script": "katakana",
+    "subtype": "yoon",
+    "rowGroup": "拗音",
+    "mnemonicId": "Gabungan huruf vokal 'i' + ヤ/ユ/ヨ kecil membentuk satu ketukan",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ッ",
+    "romaji": "(konsonan ganda)",
+    "script": "katakana",
+    "subtype": "sokuon",
+    "rowGroup": "khusus",
+    "mnemonicId": "ッ kecil menggandakan konsonan berikutnya (mis. ネットワーク = nettowaaku)",
+    "masteryStatus": 0
+  },
+  {
+    "char": "ー",
+    "romaji": "(vokal panjang)",
+    "script": "katakana",
+    "subtype": "sokuon",
+    "rowGroup": "khusus",
+    "mnemonicId": "Garis panjang memperpanjang vokal huruf sebelumnya 1 ketukan (mis. サーバー = saabaa)",
+    "masteryStatus": 0
+  }
+]

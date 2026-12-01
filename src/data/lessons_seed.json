@@ -1,0 +1,5998 @@
+{
+  "lessons": [
+    {
+      "id": "mnn-01",
+      "title": "Bab 1: Perkenalan Diri (～は～です)",
+      "category": "minna",
+      "level": "N5",
+      "sortOrder": 1,
+      "description": "Partikel は, も, の, akhiran です/じゃありません, dan pertanyaan か."
+    },
+    {
+      "id": "mnn-02",
+      "title": "Bab 2: Ini & Itu (これ・それ・あれ)",
+      "category": "minna",
+      "level": "N5",
+      "sortOrder": 2,
+      "description": "Kata tunjuk benda これ/それ/あれ, kepemilikan の, dan kata tanya 何."
+    },
+    {
+      "id": "mnn-03",
+      "title": "Bab 3: Tempat & Lokasi (ここ・そこ・あそこ)",
+      "category": "minna",
+      "level": "N5",
+      "sortOrder": 3,
+      "description": "Menanyakan lokasi dengan どこ, negara/perusahaan dengan お国, dan harga いくら."
+    },
+    {
+      "id": "mnn-04",
+      "title": "Bab 4: Waktu & Kata Kerja ます",
+      "category": "minna",
+      "level": "N5",
+      "sortOrder": 4,
+      "description": "Jam, hari, partikel に untuk waktu spesifik, dan konjugasi sopan ます/ません/ました."
+    },
+    {
+      "id": "mnn-05",
+      "title": "Bab 5: Pergi, Datang & Pulang",
+      "category": "minna",
+      "level": "N5",
+      "sortOrder": 5,
+      "description": "Partikel tujuan へ, alat transportasi で, dan teman aksi と dengan 行きます/来ます/帰ります."
+    },
+    {
+      "id": "mnn-06",
+      "title": "Bab 6: Kata Kerja Transitif (～を します)",
+      "category": "minna",
+      "level": "N5",
+      "sortOrder": 6,
+      "description": "Partikel objek langsung を, lokasi aksi で, dan ajakan ～ませんか / ～ましょう."
+    },
+    {
+      "id": "mnn-07",
+      "title": "Bab 7: Memberi & Menerima",
+      "category": "minna",
+      "level": "N5",
+      "sortOrder": 7,
+      "description": "Pola alat/bahasa dengan で, serta kata kerja あげます (memberi) dan もらいます (menerima)."
+    },
+    {
+      "id": "mnn-08",
+      "title": "Bab 8: Kata Sifat (い & な)",
+      "category": "minna",
+      "level": "N5",
+      "sortOrder": 8,
+      "description": "Perbedaan kata sifat-い dan kata sifat-な beserta bentuk negatifnya."
+    },
+    {
+      "id": "mnn-09",
+      "title": "Bab 9: Suka, Bisa & Mengerti",
+      "category": "minna",
+      "level": "N5",
+      "sortOrder": 9,
+      "description": "Partikel が sebelum 好き/上手/わかります, serta penghubung alasan から."
+    },
+    {
+      "id": "mnn-10",
+      "title": "Bab 10: Keberadaan (あります・います)",
+      "category": "minna",
+      "level": "N5",
+      "sortOrder": 10,
+      "description": "Membedakan あります (benda mati) vs います (makhluk hidup) dengan partikel に & が."
+    },
+    {
+      "id": "it-01",
+      "title": "Bonus IT: Standup & Kerja Engineer di Jepang",
+      "category": "it_japan",
+      "level": "N5+",
+      "sortOrder": 11,
+      "description": "Percakapan dunia kerja IT/Network di Jepang dengan kosakata Katakana teknis."
+    }
+  ],
+  "conversations": [
+    {
+      "id": "conv-mnn-01",
+      "lessonId": "mnn-01",
+      "title": "Perkenalan di Kantor Baru",
+      "situationId": "Kai memperkenalkan diri kepada Sato-san di hari pertama masuk kantor."
+    },
+    {
+      "id": "conv-mnn-02",
+      "lessonId": "mnn-02",
+      "title": "Menanyakan Barang di Meja",
+      "situationId": "Memastikan pemilik buku catatan dan kartu identitas di ruang kerja."
+    },
+    {
+      "id": "conv-mnn-03",
+      "lessonId": "mnn-03",
+      "title": "Mencari Toilet & Ruang Rapat",
+      "situationId": "Bertanya lokasi ruangan dan lantai di gedung perusahaan."
+    },
+    {
+      "id": "conv-mnn-04",
+      "lessonId": "mnn-04",
+      "title": "Jadwal Kerja & Belajar Pagi",
+      "situationId": "Membahas jam bangun, jam mulai kantor, dan kegiatan kemarin malam."
+    },
+    {
+      "id": "conv-mnn-05",
+      "lessonId": "mnn-05",
+      "title": "Pulang Naik Kereta ke Tokyo",
+      "situationId": "Menanyakan tujuan perjalanan dan transportasi yang dipakai."
+    },
+    {
+      "id": "conv-mnn-06",
+      "lessonId": "mnn-06",
+      "title": "Makan Siang & Rencana Akhir Pekan",
+      "situationId": "Mengajak rekan kerja makan siang dan berdiskusi aktivitas akhir pekan."
+    },
+    {
+      "id": "conv-mnn-07",
+      "lessonId": "mnn-07",
+      "title": "Hadiah & Belajar Pakai Laptop",
+      "situationId": "Bertanya hadiah oleh-oleh dan cara menulis laporan dengan PC."
+    },
+    {
+      "id": "conv-mnn-08",
+      "lessonId": "mnn-08",
+      "title": "Kesan Tentang Kota Tokyo",
+      "situationId": "Menceritakan suasana kota dan makanan Jepang dengan kata sifat."
+    },
+    {
+      "id": "conv-mnn-09",
+      "lessonId": "mnn-09",
+      "title": "Hobi, Musik & Kemampuan Bahasa",
+      "situationId": "Mengobrol soal kesukaan dan alasan belajar bahasa Jepang."
+    },
+    {
+      "id": "conv-mnn-10",
+      "lessonId": "mnn-10",
+      "title": "Mencari Mouse & Rekan Tim",
+      "situationId": "Menanyakan posisi barang di atas meja dan keberadaan Tanaka-san."
+    },
+    {
+      "id": "conv-it-01",
+      "lessonId": "it-01",
+      "title": "Daily Standup Tim Infrastruktur",
+      "situationId": "Diskusi singkat soal server, jaringan Wi-Fi, dan pengecekan log pagi ini."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "mnn-01-c1",
+      "source": "curated",
+      "lessonId": "mnn-01",
+      "lessonRef": "Minna no Nihongo I - Bab 1",
+      "conversationId": "conv-mnn-01",
+      "seqOrder": 1,
+      "speaker": "Kai",
+      "japanese": "私はカイです。",
+      "translationId": "Saya adalah Kai.",
+      "literalNote": "Topik(Saya) + Predikat(adalah Kai).",
+      "clauses": [
+        {
+          "role": "TOPIC_SUBJECT",
+          "labelId": "Topik / Subjek",
+          "tokenIds": [
+            "t1",
+            "t2"
+          ]
+        },
+        {
+          "role": "PREDICATE",
+          "labelId": "Predikat",
+          "tokenIds": [
+            "t3",
+            "t4",
+            "t5"
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "id": "t1",
+          "surface": "私",
+          "reading": "わたし",
+          "romaji": "watashi",
+          "scriptType": "KANJI",
+          "pos": "PRONOUN",
+          "posLabelId": "Kata Ganti",
+          "sopRole": "TOPIC_SUBJECT",
+          "meaningId": "saya",
+          "grammarNoteId": "Kata ganti orang pertama netral dan sopan.",
+          "kanjiDetails": [
+            {
+              "char": "私",
+              "onyomi": "シ",
+              "kunyomi": "わたし",
+              "meaningId": "saya",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "surface": "は",
+          "reading": "わ",
+          "romaji": "wa",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Topik",
+          "sopRole": "TOPIC_SUBJECT",
+          "meaningId": "(penanda topik)",
+          "grammarNoteId": "Ditulis は (ha), namun dibaca 'wa' saat menjadi partikel topik."
+        },
+        {
+          "id": "t3",
+          "surface": "カイ",
+          "reading": "かい",
+          "romaji": "kai",
+          "scriptType": "KATAKANA",
+          "pos": "NOUN",
+          "posLabelId": "Nama Orang (Katakana)",
+          "sopRole": "PREDICATE",
+          "meaningId": "Kai",
+          "grammarNoteId": "Nama asing ditulis menggunakan Katakana.",
+          "kanaNoteId": "カ (ka) + イ (i) = kai."
+        },
+        {
+          "id": "t4",
+          "surface": "です",
+          "reading": "です",
+          "romaji": "desu",
+          "scriptType": "HIRAGANA",
+          "pos": "COPULA",
+          "posLabelId": "Kopula Sopan",
+          "sopRole": "PREDICATE",
+          "meaningId": "adalah",
+          "grammarNoteId": "Menutup kalimat kata benda dengan nada sopan (dibaca 'des')."
+        },
+        {
+          "id": "t5",
+          "surface": "。",
+          "reading": "。",
+          "romaji": ".",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Tanda Titik",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": ".",
+          "grammarNoteId": "Tanda titik bahasa Jepang (kuten)."
+        }
+      ]
+    },
+    {
+      "id": "mnn-01-c2",
+      "source": "curated",
+      "lessonId": "mnn-01",
+      "lessonRef": "Minna no Nihongo I - Bab 1",
+      "conversationId": "conv-mnn-01",
+      "seqOrder": 2,
+      "speaker": "Kai",
+      "japanese": "インドネシアから来ました。",
+      "translationId": "Saya datang dari Indonesia.",
+      "literalNote": "Keterangan Asal(dari Indonesia) + Predikat(datang).",
+      "clauses": [
+        {
+          "role": "ADVERBIAL_PLACE",
+          "labelId": "Keterangan Asal",
+          "tokenIds": [
+            "t1",
+            "t2"
+          ]
+        },
+        {
+          "role": "PREDICATE",
+          "labelId": "Predikat",
+          "tokenIds": [
+            "t3",
+            "t4"
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "id": "t1",
+          "surface": "インドネシア",
+          "reading": "いんどねしあ",
+          "romaji": "indoneshia",
+          "scriptType": "KATAKANA",
+          "pos": "PLACE_NOUN",
+          "posLabelId": "Nama Negara (Katakana)",
+          "sopRole": "ADVERBIAL_PLACE",
+          "meaningId": "Indonesia",
+          "grammarNoteId": "Nama negara selain Jepang/Tiongkok/Korea ditulis dengan Katakana.",
+          "kanaNoteId": "Perhatikan シ (shi) + ャ/ァ kecil menjadi 'shia'."
+        },
+        {
+          "id": "t2",
+          "surface": "から",
+          "reading": "から",
+          "romaji": "kara",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Asal",
+          "sopRole": "ADVERBIAL_PLACE",
+          "meaningId": "dari",
+          "grammarNoteId": "Menunjukkan titik asal tempat atau waktu."
+        },
+        {
+          "id": "t3",
+          "surface": "来ました",
+          "reading": "きました",
+          "romaji": "kimashita",
+          "scriptType": "MIXED",
+          "pos": "VERB",
+          "posLabelId": "Kata Kerja Lampau",
+          "sopRole": "PREDICATE",
+          "meaningId": "datang (telah datang)",
+          "grammarNoteId": "Bentuk lampau sopan dari 来る (kuru).",
+          "conjugation": {
+            "dictionaryForm": "来る (kuru)",
+            "group": "Irregular (Kelompok 3)",
+            "stem": "来 (ki)",
+            "ending": "ました (lampau sopan)",
+            "negative": "来ません",
+            "past": "来ました",
+            "teForm": "来て"
+          },
+          "kanjiDetails": [
+            {
+              "char": "来",
+              "onyomi": "ライ",
+              "kunyomi": "く(る)/き(ます)",
+              "meaningId": "datang",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t4",
+          "surface": "。",
+          "reading": "。",
+          "romaji": ".",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Tanda Titik",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": ".",
+          "grammarNoteId": "Tanda titik."
+        }
+      ]
+    },
+    {
+      "id": "mnn-01-c3",
+      "source": "curated",
+      "lessonId": "mnn-01",
+      "lessonRef": "Minna no Nihongo I - Bab 1",
+      "conversationId": "conv-mnn-01",
+      "seqOrder": 3,
+      "speaker": "Sato",
+      "japanese": "カイさんはエンジニアですか。",
+      "translationId": "Apakah Kai-san seorang engineer?",
+      "literalNote": "Topik(Kai-san) + Predikat(apakah engineer?).",
+      "clauses": [
+        {
+          "role": "TOPIC_SUBJECT",
+          "labelId": "Topik / Subjek",
+          "tokenIds": [
+            "t1",
+            "t2"
+          ]
+        },
+        {
+          "role": "PREDICATE",
+          "labelId": "Predikat",
+          "tokenIds": [
+            "t3",
+            "t4",
+            "t5",
+            "t6"
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "id": "t1",
+          "surface": "カイさん",
+          "reading": "かいさん",
+          "romaji": "kai-san",
+          "scriptType": "MIXED",
+          "pos": "NOUN",
+          "posLabelId": "Nama + Akhiran Sopan",
+          "sopRole": "TOPIC_SUBJECT",
+          "meaningId": "Saudara Kai",
+          "grammarNoteId": "Akhiran さん dipakai untuk menghormati lawan bicara (jangan pakai untuk diri sendiri)."
+        },
+        {
+          "id": "t2",
+          "surface": "は",
+          "reading": "わ",
+          "romaji": "wa",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Topik",
+          "sopRole": "TOPIC_SUBJECT",
+          "meaningId": "(penanda topik)",
+          "grammarNoteId": "Menandai Kai-san sebagai topik pertanyaan."
+        },
+        {
+          "id": "t3",
+          "surface": "エンジニア",
+          "reading": "えんじにあ",
+          "romaji": "enjinia",
+          "scriptType": "KATAKANA",
+          "pos": "NOUN",
+          "posLabelId": "Kata Benda (Serapan)",
+          "sopRole": "PREDICATE",
+          "meaningId": "engineer / insinyur",
+          "grammarNoteId": "Kata serapan bahasa Inggris ditulis dengan Katakana.",
+          "kanaNoteId": "ン (n) + ジ (ji) + ニ (ni) + ア (a)."
+        },
+        {
+          "id": "t4",
+          "surface": "です",
+          "reading": "です",
+          "romaji": "desu",
+          "scriptType": "HIRAGANA",
+          "pos": "COPULA",
+          "posLabelId": "Kopula Sopan",
+          "sopRole": "PREDICATE",
+          "meaningId": "adalah",
+          "grammarNoteId": "Kopula sopan."
+        },
+        {
+          "id": "t5",
+          "surface": "か",
+          "reading": "か",
+          "romaji": "ka",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Tanya",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": "apakah?",
+          "grammarNoteId": "Partikel か di akhir kalimat mengubah pernyataan menjadi kalimat tanya tanpa perlu tanda '?'."
+        },
+        {
+          "id": "t6",
+          "surface": "。",
+          "reading": "。",
+          "romaji": ".",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Tanda Titik",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": ".",
+          "grammarNoteId": "Tanda titik."
+        }
+      ]
+    },
+    {
+      "id": "mnn-01-c4",
+      "source": "curated",
+      "lessonId": "mnn-01",
+      "lessonRef": "Minna no Nihongo I - Bab 1",
+      "conversationId": "conv-mnn-01",
+      "seqOrder": 4,
+      "speaker": "Kai",
+      "japanese": "はい、私はネットワークのエンジニアです。",
+      "translationId": "Ya, saya adalah engineer jaringan.",
+      "literalNote": "Penghubung(Ya) + Topik(Saya) + Predikat(engineer jaringan).",
+      "clauses": [
+        {
+          "role": "CONJUNCTION",
+          "labelId": "Respon",
+          "tokenIds": [
+            "t1",
+            "t2"
+          ]
+        },
+        {
+          "role": "TOPIC_SUBJECT",
+          "labelId": "Topik / Subjek",
+          "tokenIds": [
+            "t3",
+            "t4"
+          ]
+        },
+        {
+          "role": "PREDICATE",
+          "labelId": "Predikat",
+          "tokenIds": [
+            "t5",
+            "t6",
+            "t7",
+            "t8",
+            "t9"
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "id": "t1",
+          "surface": "はい",
+          "reading": "はい",
+          "romaji": "hai",
+          "scriptType": "HIRAGANA",
+          "pos": "EXPRESSION",
+          "posLabelId": "Kata Seru",
+          "sopRole": "CONJUNCTION",
+          "meaningId": "ya",
+          "grammarNoteId": "Jawaban afirmatif sopan."
+        },
+        {
+          "id": "t2",
+          "surface": "、",
+          "reading": "、",
+          "romaji": ",",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Koma",
+          "sopRole": "CONJUNCTION",
+          "meaningId": ",",
+          "grammarNoteId": "Tanda koma (touten)."
+        },
+        {
+          "id": "t3",
+          "surface": "私",
+          "reading": "わたし",
+          "romaji": "watashi",
+          "scriptType": "KANJI",
+          "pos": "PRONOUN",
+          "posLabelId": "Kata Ganti",
+          "sopRole": "TOPIC_SUBJECT",
+          "meaningId": "saya",
+          "grammarNoteId": "Kata ganti orang pertama.",
+          "kanjiDetails": [
+            {
+              "char": "私",
+              "onyomi": "シ",
+              "kunyomi": "わたし",
+              "meaningId": "saya",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t4",
+          "surface": "は",
+          "reading": "わ",
+          "romaji": "wa",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Topik",
+          "sopRole": "TOPIC_SUBJECT",
+          "meaningId": "(penanda topik)",
+          "grammarNoteId": "Dibaca 'wa'."
+        },
+        {
+          "id": "t5",
+          "surface": "ネットワーク",
+          "reading": "ねっとわーく",
+          "romaji": "nettowaaku",
+          "scriptType": "KATAKANA",
+          "pos": "NOUN",
+          "posLabelId": "Kata Benda (Katakana)",
+          "sopRole": "PREDICATE",
+          "meaningId": "jaringan (network)",
+          "grammarNoteId": "Mengandung ッ kecil (konsonan ganda t) dan ー (vokal panjang a).",
+          "kanaNoteId": "ッ menggandakan konsonan 't' (ne-tto), ー memanjangkan 'wa'."
+        },
+        {
+          "id": "t6",
+          "surface": "の",
+          "reading": "の",
+          "romaji": "no",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Penghubung Kata Benda",
+          "sopRole": "PREDICATE",
+          "meaningId": "(penghubung/milik)",
+          "grammarNoteId": "Menghubungkan dua kata benda: kata benda 1 menerangkan kata benda 2."
+        },
+        {
+          "id": "t7",
+          "surface": "エンジニア",
+          "reading": "えんじにあ",
+          "romaji": "enjinia",
+          "scriptType": "KATAKANA",
+          "pos": "NOUN",
+          "posLabelId": "Kata Benda (Katakana)",
+          "sopRole": "PREDICATE",
+          "meaningId": "engineer",
+          "grammarNoteId": "Profesi IT."
+        },
+        {
+          "id": "t8",
+          "surface": "です",
+          "reading": "です",
+          "romaji": "desu",
+          "scriptType": "HIRAGANA",
+          "pos": "COPULA",
+          "posLabelId": "Kopula Sopan",
+          "sopRole": "PREDICATE",
+          "meaningId": "adalah",
+          "grammarNoteId": "Penutup sopan."
+        },
+        {
+          "id": "t9",
+          "surface": "。",
+          "reading": "。",
+          "romaji": ".",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Tanda Titik",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": ".",
+          "grammarNoteId": "Tanda titik."
+        }
+      ]
+    },
+    {
+      "id": "mnn-01-p1",
+      "source": "curated",
+      "lessonId": "mnn-01",
+      "lessonRef": "Minna no Nihongo I - Bab 1 (Pola)",
+      "conversationId": null,
+      "seqOrder": 5,
+      "speaker": null,
+      "japanese": "田中さんは学生じゃありません。",
+      "translationId": "Tanaka-san bukan mahasiswa.",
+      "literalNote": "Topik(Tanaka-san) + Predikat(bukan mahasiswa).",
+      "clauses": [
+        {
+          "role": "TOPIC_SUBJECT",
+          "labelId": "Topik / Subjek",
+          "tokenIds": [
+            "t1",
+            "t2"
+          ]
+        },
+        {
+          "role": "PREDICATE",
+          "labelId": "Predikat",
+          "tokenIds": [
+            "t3",
+            "t4",
+            "t5"
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "id": "t1",
+          "surface": "田中さん",
+          "reading": "たなかさん",
+          "romaji": "tanaka-san",
+          "scriptType": "MIXED",
+          "pos": "NOUN",
+          "posLabelId": "Nama Orang",
+          "sopRole": "TOPIC_SUBJECT",
+          "meaningId": "Saudara Tanaka",
+          "grammarNoteId": "Nama keluarga Jepang + さん.",
+          "kanjiDetails": [
+            {
+              "char": "田",
+              "onyomi": "デン",
+              "kunyomi": "た",
+              "meaningId": "sawah",
+              "jlpt": "N5"
+            },
+            {
+              "char": "中",
+              "onyomi": "チュウ",
+              "kunyomi": "なか",
+              "meaningId": "tengah",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "surface": "は",
+          "reading": "わ",
+          "romaji": "wa",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Topik",
+          "sopRole": "TOPIC_SUBJECT",
+          "meaningId": "(penanda topik)",
+          "grammarNoteId": "Penanda topik."
+        },
+        {
+          "id": "t3",
+          "surface": "学生",
+          "reading": "がくせい",
+          "romaji": "gakusei",
+          "scriptType": "KANJI",
+          "pos": "NOUN",
+          "posLabelId": "Kata Benda",
+          "sopRole": "PREDICATE",
+          "meaningId": "mahasiswa / pelajar",
+          "grammarNoteId": "Gabungan 学 (belajar) + 生 (hidup).",
+          "kanjiDetails": [
+            {
+              "char": "学",
+              "onyomi": "ガク",
+              "kunyomi": "まな(ぶ)",
+              "meaningId": "belajar",
+              "jlpt": "N5"
+            },
+            {
+              "char": "生",
+              "onyomi": "セイ/ショウ",
+              "kunyomi": "い(きる)/う(まれる)",
+              "meaningId": "hidup/lahir",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t4",
+          "surface": "じゃありません",
+          "reading": "じゃありません",
+          "romaji": "ja arimasen",
+          "scriptType": "HIRAGANA",
+          "pos": "COPULA",
+          "posLabelId": "Kopula Negatif Sopan",
+          "sopRole": "PREDICATE",
+          "meaningId": "bukan",
+          "grammarNoteId": "Bentuk negatif sopan dari です (dalam situasi resmi: ではありません).",
+          "kanaNoteId": "じ + ゃ kecil = 'ja'."
+        },
+        {
+          "id": "t5",
+          "surface": "。",
+          "reading": "。",
+          "romaji": ".",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Tanda Titik",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": ".",
+          "grammarNoteId": "Tanda titik."
+        }
+      ]
+    },
+    {
+      "id": "mnn-01-p2",
+      "source": "curated",
+      "lessonId": "mnn-01",
+      "lessonRef": "Minna no Nihongo I - Bab 1 (Pola)",
+      "conversationId": null,
+      "seqOrder": 6,
+      "speaker": null,
+      "japanese": "ミラーさんも会社員です。",
+      "translationId": "Miller-san juga karyawan perusahaan.",
+      "literalNote": "Topik(Miller-san juga) + Predikat(adalah karyawan).",
+      "clauses": [
+        {
+          "role": "TOPIC_SUBJECT",
+          "labelId": "Topik / Subjek",
+          "tokenIds": [
+            "t1",
+            "t2"
+          ]
+        },
+        {
+          "role": "PREDICATE",
+          "labelId": "Predikat",
+          "tokenIds": [
+            "t3",
+            "t4",
+            "t5"
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "id": "t1",
+          "surface": "ミラーさん",
+          "reading": "みらーさん",
+          "romaji": "miraa-san",
+          "scriptType": "MIXED",
+          "pos": "NOUN",
+          "posLabelId": "Nama Orang",
+          "sopRole": "TOPIC_SUBJECT",
+          "meaningId": "Saudara Miller",
+          "grammarNoteId": "Katakana + さん.",
+          "kanaNoteId": "ラ + ー = 'raa' (vokal panjang)."
+        },
+        {
+          "id": "t2",
+          "surface": "も",
+          "reading": "も",
+          "romaji": "mo",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel 'Juga'",
+          "sopRole": "TOPIC_SUBJECT",
+          "meaningId": "juga",
+          "grammarNoteId": "Menggantikan は saat kondisinya sama dengan kalimat sebelumnya."
+        },
+        {
+          "id": "t3",
+          "surface": "会社員",
+          "reading": "かいしゃいん",
+          "romaji": "kaishain",
+          "scriptType": "KANJI",
+          "pos": "NOUN",
+          "posLabelId": "Kata Benda",
+          "sopRole": "PREDICATE",
+          "meaningId": "karyawan perusahaan",
+          "grammarNoteId": "会社 (perusahaan) + 員 (anggota).",
+          "kanjiDetails": [
+            {
+              "char": "会",
+              "onyomi": "カイ",
+              "kunyomi": "あ(う)",
+              "meaningId": "bertemu",
+              "jlpt": "N5"
+            },
+            {
+              "char": "社",
+              "onyomi": "シャ",
+              "kunyomi": "やしろ",
+              "meaningId": "perusahaan",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t4",
+          "surface": "です",
+          "reading": "です",
+          "romaji": "desu",
+          "scriptType": "HIRAGANA",
+          "pos": "COPULA",
+          "posLabelId": "Kopula Sopan",
+          "sopRole": "PREDICATE",
+          "meaningId": "adalah",
+          "grammarNoteId": "Penutup sopan."
+        },
+        {
+          "id": "t5",
+          "surface": "。",
+          "reading": "。",
+          "romaji": ".",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Tanda Titik",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": ".",
+          "grammarNoteId": "Tanda titik."
+        }
+      ]
+    },
+    {
+      "id": "mnn-02-c1",
+      "source": "curated",
+      "lessonId": "mnn-02",
+      "lessonRef": "Minna no Nihongo I - Bab 2",
+      "conversationId": "conv-mnn-02",
+      "seqOrder": 1,
+      "speaker": "A",
+      "japanese": "それは何ですか。",
+      "translationId": "Itu apa?",
+      "literalNote": "Topik(Itu) + Predikat(apa?).",
+      "clauses": [
+        {
+          "role": "TOPIC_SUBJECT",
+          "labelId": "Topik / Subjek",
+          "tokenIds": [
+            "t1",
+            "t2"
+          ]
+        },
+        {
+          "role": "PREDICATE",
+          "labelId": "Predikat",
+          "tokenIds": [
+            "t3",
+            "t4",
+            "t5",
+            "t6"
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "id": "t1",
+          "surface": "それ",
+          "reading": "それ",
+          "romaji": "sore",
+          "scriptType": "HIRAGANA",
+          "pos": "PRONOUN",
+          "posLabelId": "Kata Tunjuk Benda",
+          "sopRole": "TOPIC_SUBJECT",
+          "meaningId": "itu (dekat lawan bicara)",
+          "grammarNoteId": "これ (dekat pembicara), それ (dekat lawan bicara), あれ (jauh dari keduanya)."
+        },
+        {
+          "id": "t2",
+          "surface": "は",
+          "reading": "わ",
+          "romaji": "wa",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Topik",
+          "sopRole": "TOPIC_SUBJECT",
+          "meaningId": "(penanda topik)",
+          "grammarNoteId": "Dibaca 'wa'."
+        },
+        {
+          "id": "t3",
+          "surface": "何",
+          "reading": "なん",
+          "romaji": "nan",
+          "scriptType": "KANJI",
+          "pos": "PRONOUN",
+          "posLabelId": "Kata Tanya",
+          "sopRole": "PREDICATE",
+          "meaningId": "apa",
+          "grammarNoteId": "Dibaca なん sebelum です/の/だ, dibaca なに di tempat lain.",
+          "kanjiDetails": [
+            {
+              "char": "何",
+              "onyomi": "カ",
+              "kunyomi": "なに/なん",
+              "meaningId": "apa",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t4",
+          "surface": "です",
+          "reading": "です",
+          "romaji": "desu",
+          "scriptType": "HIRAGANA",
+          "pos": "COPULA",
+          "posLabelId": "Kopula Sopan",
+          "sopRole": "PREDICATE",
+          "meaningId": "adalah",
+          "grammarNoteId": "Kopula sopan."
+        },
+        {
+          "id": "t5",
+          "surface": "か",
+          "reading": "か",
+          "romaji": "ka",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Tanya",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": "?",
+          "grammarNoteId": "Penanda kalimat tanya."
+        },
+        {
+          "id": "t6",
+          "surface": "。",
+          "reading": "。",
+          "romaji": ".",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Tanda Titik",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": ".",
+          "grammarNoteId": "Tanda titik."
+        }
+      ]
+    },
+    {
+      "id": "mnn-02-c2",
+      "source": "curated",
+      "lessonId": "mnn-02",
+      "lessonRef": "Minna no Nihongo I - Bab 2",
+      "conversationId": "conv-mnn-02",
+      "seqOrder": 2,
+      "speaker": "B",
+      "japanese": "これは日本語の本です。",
+      "translationId": "Ini adalah buku bahasa Jepang.",
+      "literalNote": "Topik(Ini) + Predikat(buku bahasa Jepang).",
+      "clauses": [
+        {
+          "role": "TOPIC_SUBJECT",
+          "labelId": "Topik / Subjek",
+          "tokenIds": [
+            "t1",
+            "t2"
+          ]
+        },
+        {
+          "role": "PREDICATE",
+          "labelId": "Predikat",
+          "tokenIds": [
+            "t3",
+            "t4",
+            "t5",
+            "t6",
+            "t7"
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "id": "t1",
+          "surface": "これ",
+          "reading": "これ",
+          "romaji": "kore",
+          "scriptType": "HIRAGANA",
+          "pos": "PRONOUN",
+          "posLabelId": "Kata Tunjuk Benda",
+          "sopRole": "TOPIC_SUBJECT",
+          "meaningId": "ini",
+          "grammarNoteId": "Menunjuk benda dekat pembicara."
+        },
+        {
+          "id": "t2",
+          "surface": "は",
+          "reading": "わ",
+          "romaji": "wa",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Topik",
+          "sopRole": "TOPIC_SUBJECT",
+          "meaningId": "(penanda topik)",
+          "grammarNoteId": "Penanda topik."
+        },
+        {
+          "id": "t3",
+          "surface": "日本語",
+          "reading": "にほんご",
+          "romaji": "nihongo",
+          "scriptType": "KANJI",
+          "pos": "NOUN",
+          "posLabelId": "Kata Benda",
+          "sopRole": "PREDICATE",
+          "meaningId": "bahasa Jepang",
+          "grammarNoteId": "日本 (Jepang) + 語 (bahasa).",
+          "kanjiDetails": [
+            {
+              "char": "日",
+              "onyomi": "ニチ/ジツ",
+              "kunyomi": "ひ/か",
+              "meaningId": "hari/matahari",
+              "jlpt": "N5"
+            },
+            {
+              "char": "本",
+              "onyomi": "ホン",
+              "kunyomi": "もと",
+              "meaningId": "asal/buku",
+              "jlpt": "N5"
+            },
+            {
+              "char": "語",
+              "onyomi": "ゴ",
+              "kunyomi": "かた(る)",
+              "meaningId": "bahasa",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t4",
+          "surface": "の",
+          "reading": "の",
+          "romaji": "no",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Penjelas",
+          "sopRole": "PREDICATE",
+          "meaningId": "(tentang / milik)",
+          "grammarNoteId": "Menjelaskan isi atau topik dari 本 (buku)."
+        },
+        {
+          "id": "t5",
+          "surface": "本",
+          "reading": "ほん",
+          "romaji": "hon",
+          "scriptType": "KANJI",
+          "pos": "NOUN",
+          "posLabelId": "Kata Benda",
+          "sopRole": "PREDICATE",
+          "meaningId": "buku",
+          "grammarNoteId": "Kata benda utama.",
+          "kanjiDetails": [
+            {
+              "char": "本",
+              "onyomi": "ホン",
+              "kunyomi": "もと",
+              "meaningId": "buku/asal",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t6",
+          "surface": "です",
+          "reading": "です",
+          "romaji": "desu",
+          "scriptType": "HIRAGANA",
+          "pos": "COPULA",
+          "posLabelId": "Kopula Sopan",
+          "sopRole": "PREDICATE",
+          "meaningId": "adalah",
+          "grammarNoteId": "Penutup sopan."
+        },
+        {
+          "id": "t7",
+          "surface": "。",
+          "reading": "。",
+          "romaji": ".",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Tanda Titik",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": ".",
+          "grammarNoteId": "Tanda titik."
+        }
+      ]
+    },
+    {
+      "id": "mnn-02-c3",
+      "source": "curated",
+      "lessonId": "mnn-02",
+      "lessonRef": "Minna no Nihongo I - Bab 2",
+      "conversationId": "conv-mnn-02",
+      "seqOrder": 3,
+      "speaker": "A",
+      "japanese": "このノートはあなたのですか。",
+      "translationId": "Apakah buku catatan ini milik Anda?",
+      "literalNote": "Topik(Buku catatan ini) + Predikat(milik Anda?).",
+      "clauses": [
+        {
+          "role": "TOPIC_SUBJECT",
+          "labelId": "Topik / Subjek",
+          "tokenIds": [
+            "t1",
+            "t2",
+            "t3"
+          ]
+        },
+        {
+          "role": "PREDICATE",
+          "labelId": "Predikat",
+          "tokenIds": [
+            "t4",
+            "t5",
+            "t6",
+            "t7",
+            "t8"
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "id": "t1",
+          "surface": "この",
+          "reading": "この",
+          "romaji": "kono",
+          "scriptType": "HIRAGANA",
+          "pos": "PRONOUN",
+          "posLabelId": "Kata Tunjuk + KB",
+          "sopRole": "TOPIC_SUBJECT",
+          "meaningId": "ini (harus diikuti kata benda)",
+          "grammarNoteId": "Berbeda dengan これ yang berdiri sendiri, この selalu menempel pada kata benda."
+        },
+        {
+          "id": "t2",
+          "surface": "ノート",
+          "reading": "のーと",
+          "romaji": "nooto",
+          "scriptType": "KATAKANA",
+          "pos": "NOUN",
+          "posLabelId": "Kata Benda (Katakana)",
+          "sopRole": "TOPIC_SUBJECT",
+          "meaningId": "buku catatan (notebook)",
+          "grammarNoteId": "Dari bahasa Inggris 'note'.",
+          "kanaNoteId": "ノ + ー = 'noo' panjang."
+        },
+        {
+          "id": "t3",
+          "surface": "は",
+          "reading": "わ",
+          "romaji": "wa",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Topik",
+          "sopRole": "TOPIC_SUBJECT",
+          "meaningId": "(penanda topik)",
+          "grammarNoteId": "Penanda topik."
+        },
+        {
+          "id": "t4",
+          "surface": "あなた",
+          "reading": "あなた",
+          "romaji": "anata",
+          "scriptType": "HIRAGANA",
+          "pos": "PRONOUN",
+          "posLabelId": "Kata Ganti",
+          "sopRole": "PREDICATE",
+          "meaningId": "Anda / kamu",
+          "grammarNoteId": "Dalam percakapan nyata di Jepang, lebih umum menyebut nama + さん daripada あなた."
+        },
+        {
+          "id": "t5",
+          "surface": "の",
+          "reading": "の",
+          "romaji": "no",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Kepemilikan",
+          "sopRole": "PREDICATE",
+          "meaningId": "milik ...",
+          "grammarNoteId": "Kata benda setelah の (ノート) boleh dihilangkan jika sudah jelas dari konteks."
+        },
+        {
+          "id": "t6",
+          "surface": "です",
+          "reading": "です",
+          "romaji": "desu",
+          "scriptType": "HIRAGANA",
+          "pos": "COPULA",
+          "posLabelId": "Kopula Sopan",
+          "sopRole": "PREDICATE",
+          "meaningId": "adalah",
+          "grammarNoteId": "Kopula."
+        },
+        {
+          "id": "t7",
+          "surface": "か",
+          "reading": "か",
+          "romaji": "ka",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Tanya",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": "?",
+          "grammarNoteId": "Penanda tanya."
+        },
+        {
+          "id": "t8",
+          "surface": "。",
+          "reading": "。",
+          "romaji": ".",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Tanda Titik",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": ".",
+          "grammarNoteId": "Tanda titik."
+        }
+      ]
+    },
+    {
+      "id": "mnn-02-c4",
+      "source": "curated",
+      "lessonId": "mnn-02",
+      "lessonRef": "Minna no Nihongo I - Bab 2",
+      "conversationId": "conv-mnn-02",
+      "seqOrder": 4,
+      "speaker": "B",
+      "japanese": "いいえ、私のではありません。",
+      "translationId": "Bukan, bukan milik saya.",
+      "literalNote": "Respon(Bukan) + Predikat(bukan milik saya).",
+      "clauses": [
+        {
+          "role": "CONJUNCTION",
+          "labelId": "Respon",
+          "tokenIds": [
+            "t1",
+            "t2"
+          ]
+        },
+        {
+          "role": "PREDICATE",
+          "labelId": "Predikat",
+          "tokenIds": [
+            "t3",
+            "t4",
+            "t5",
+            "t6"
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "id": "t1",
+          "surface": "いいえ",
+          "reading": "いいえ",
+          "romaji": "iie",
+          "scriptType": "HIRAGANA",
+          "pos": "EXPRESSION",
+          "posLabelId": "Kata Seru",
+          "sopRole": "CONJUNCTION",
+          "meaningId": "tidak / bukan",
+          "grammarNoteId": "Jawaban negatif sopan."
+        },
+        {
+          "id": "t2",
+          "surface": "、",
+          "reading": "、",
+          "romaji": ",",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Koma",
+          "sopRole": "CONJUNCTION",
+          "meaningId": ",",
+          "grammarNoteId": "Tanda koma."
+        },
+        {
+          "id": "t3",
+          "surface": "私",
+          "reading": "わたし",
+          "romaji": "watashi",
+          "scriptType": "KANJI",
+          "pos": "PRONOUN",
+          "posLabelId": "Kata Ganti",
+          "sopRole": "PREDICATE",
+          "meaningId": "saya",
+          "grammarNoteId": "Kata ganti orang pertama.",
+          "kanjiDetails": [
+            {
+              "char": "私",
+              "onyomi": "シ",
+              "kunyomi": "わたし",
+              "meaningId": "saya",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t4",
+          "surface": "の",
+          "reading": "の",
+          "romaji": "no",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Kepemilikan",
+          "sopRole": "PREDICATE",
+          "meaningId": "milik",
+          "grammarNoteId": "Menunjukkan kepemilikan."
+        },
+        {
+          "id": "t5",
+          "surface": "ではありません",
+          "reading": "ではありません",
+          "romaji": "dewa arimasen",
+          "scriptType": "HIRAGANA",
+          "pos": "COPULA",
+          "posLabelId": "Kopula Negatif Formal",
+          "sopRole": "PREDICATE",
+          "meaningId": "bukan",
+          "grammarNoteId": "Bentuk negatif resmi dari です (は tetap dibaca 'wa' di sini)."
+        },
+        {
+          "id": "t6",
+          "surface": "。",
+          "reading": "。",
+          "romaji": ".",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Tanda Titik",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": ".",
+          "grammarNoteId": "Tanda titik."
+        }
+      ]
+    },
+    {
+      "id": "mnn-03-c1",
+      "source": "curated",
+      "lessonId": "mnn-03",
+      "lessonRef": "Minna no Nihongo I - Bab 3",
+      "conversationId": "conv-mnn-03",
+      "seqOrder": 1,
+      "speaker": "A",
+      "japanese": "すみません、トイレはどこですか。",
+      "translationId": "Permisi, toilet di mana?",
+      "literalNote": "Sapaan(Permisi) + Topik(toilet) + Predikat(di mana?).",
+      "clauses": [
+        {
+          "role": "CONJUNCTION",
+          "labelId": "Sapaan",
+          "tokenIds": [
+            "t1",
+            "t2"
+          ]
+        },
+        {
+          "role": "TOPIC_SUBJECT",
+          "labelId": "Topik / Subjek",
+          "tokenIds": [
+            "t3",
+            "t4"
+          ]
+        },
+        {
+          "role": "PREDICATE",
+          "labelId": "Predikat",
+          "tokenIds": [
+            "t5",
+            "t6",
+            "t7",
+            "t8"
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "id": "t1",
+          "surface": "すみません",
+          "reading": "すみません",
+          "romaji": "sumimasen",
+          "scriptType": "HIRAGANA",
+          "pos": "EXPRESSION",
+          "posLabelId": "Ungkapan Sopan",
+          "sopRole": "CONJUNCTION",
+          "meaningId": "permisi / maaf",
+          "grammarNoteId": "Dipakai untuk memanggil orang atau meminta maaf dengan sopan."
+        },
+        {
+          "id": "t2",
+          "surface": "、",
+          "reading": "、",
+          "romaji": ",",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Koma",
+          "sopRole": "CONJUNCTION",
+          "meaningId": ",",
+          "grammarNoteId": "Tanda koma."
+        },
+        {
+          "id": "t3",
+          "surface": "トイレ",
+          "reading": "といれ",
+          "romaji": "toire",
+          "scriptType": "KATAKANA",
+          "pos": "PLACE_NOUN",
+          "posLabelId": "Tempat (Katakana)",
+          "sopRole": "TOPIC_SUBJECT",
+          "meaningId": "toilet",
+          "grammarNoteId": "Dari bahasa Inggris 'toilet'."
+        },
+        {
+          "id": "t4",
+          "surface": "は",
+          "reading": "わ",
+          "romaji": "wa",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Topik",
+          "sopRole": "TOPIC_SUBJECT",
+          "meaningId": "(penanda topik)",
+          "grammarNoteId": "Penanda topik."
+        },
+        {
+          "id": "t5",
+          "surface": "どこ",
+          "reading": "どこ",
+          "romaji": "doko",
+          "scriptType": "HIRAGANA",
+          "pos": "PRONOUN",
+          "posLabelId": "Kata Tanya Tempat",
+          "sopRole": "PREDICATE",
+          "meaningId": "di mana",
+          "grammarNoteId": "Bentuk sopannya adalah どちら."
+        },
+        {
+          "id": "t6",
+          "surface": "です",
+          "reading": "です",
+          "romaji": "desu",
+          "scriptType": "HIRAGANA",
+          "pos": "COPULA",
+          "posLabelId": "Kopula Sopan",
+          "sopRole": "PREDICATE",
+          "meaningId": "adalah",
+          "grammarNoteId": "Kopula."
+        },
+        {
+          "id": "t7",
+          "surface": "か",
+          "reading": "か",
+          "romaji": "ka",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Tanya",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": "?",
+          "grammarNoteId": "Penanda tanya."
+        },
+        {
+          "id": "t8",
+          "surface": "。",
+          "reading": "。",
+          "romaji": ".",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Tanda Titik",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": ".",
+          "grammarNoteId": "Tanda titik."
+        }
+      ]
+    },
+    {
+      "id": "mnn-03-c2",
+      "source": "curated",
+      "lessonId": "mnn-03",
+      "lessonRef": "Minna no Nihongo I - Bab 3",
+      "conversationId": "conv-mnn-03",
+      "seqOrder": 2,
+      "speaker": "B",
+      "japanese": "あそこです。エレベーターの右です。",
+      "translationId": "Di sana. Di sebelah kanan lift.",
+      "literalNote": "Predikat(Di sana). Predikat(Di kanan lift).",
+      "clauses": [
+        {
+          "role": "PREDICATE",
+          "labelId": "Lokasi",
+          "tokenIds": [
+            "t1",
+            "t2",
+            "t3",
+            "t4",
+            "t5",
+            "t6",
+            "t7",
+            "t8"
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "id": "t1",
+          "surface": "あそこ",
+          "reading": "あそこ",
+          "romaji": "asoko",
+          "scriptType": "HIRAGANA",
+          "pos": "PLACE_NOUN",
+          "posLabelId": "Kata Tunjuk Tempat",
+          "sopRole": "PREDICATE",
+          "meaningId": "di sana (jauh)",
+          "grammarNoteId": "ここ (di sini), そこ (di situ), あそこ (di sana)."
+        },
+        {
+          "id": "t2",
+          "surface": "です",
+          "reading": "です",
+          "romaji": "desu",
+          "scriptType": "HIRAGANA",
+          "pos": "COPULA",
+          "posLabelId": "Kopula Sopan",
+          "sopRole": "PREDICATE",
+          "meaningId": "adalah",
+          "grammarNoteId": "Kopula."
+        },
+        {
+          "id": "t3",
+          "surface": "。",
+          "reading": "。",
+          "romaji": ".",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Titik",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": ".",
+          "grammarNoteId": "Titik."
+        },
+        {
+          "id": "t4",
+          "surface": "エレベーター",
+          "reading": "えれべーたー",
+          "romaji": "erebeetaa",
+          "scriptType": "KATAKANA",
+          "pos": "NOUN",
+          "posLabelId": "Kata Benda (Katakana)",
+          "sopRole": "PREDICATE",
+          "meaningId": "lift (elevator)",
+          "grammarNoteId": "Perhatikan dua vokal panjang ベー dan ター."
+        },
+        {
+          "id": "t5",
+          "surface": "の",
+          "reading": "の",
+          "romaji": "no",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Posisi",
+          "sopRole": "PREDICATE",
+          "meaningId": "dari / di",
+          "grammarNoteId": "Menghubungkan benda patokan dengan arah/posisi."
+        },
+        {
+          "id": "t6",
+          "surface": "右",
+          "reading": "みぎ",
+          "romaji": "migi",
+          "scriptType": "KANJI",
+          "pos": "PLACE_NOUN",
+          "posLabelId": "Kata Arah",
+          "sopRole": "PREDICATE",
+          "meaningId": "kanan",
+          "grammarNoteId": "Kebalikan dari 左 (hidari = kiri).",
+          "kanjiDetails": [
+            {
+              "char": "右",
+              "onyomi": "ウ/ユウ",
+              "kunyomi": "みぎ",
+              "meaningId": "kanan",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t7",
+          "surface": "です",
+          "reading": "です",
+          "romaji": "desu",
+          "scriptType": "HIRAGANA",
+          "pos": "COPULA",
+          "posLabelId": "Kopula Sopan",
+          "sopRole": "PREDICATE",
+          "meaningId": "adalah",
+          "grammarNoteId": "Kopula."
+        },
+        {
+          "id": "t8",
+          "surface": "。",
+          "reading": "。",
+          "romaji": ".",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Titik",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": ".",
+          "grammarNoteId": "Titik."
+        }
+      ]
+    },
+    {
+      "id": "mnn-03-c3",
+      "source": "curated",
+      "lessonId": "mnn-03",
+      "lessonRef": "Minna no Nihongo I - Bab 3",
+      "conversationId": "conv-mnn-03",
+      "seqOrder": 3,
+      "speaker": "A",
+      "japanese": "このコンピュータはいくらですか。",
+      "translationId": "Komputer ini harganya berapa?",
+      "literalNote": "Topik(Komputer ini) + Predikat(berapa?).",
+      "clauses": [
+        {
+          "role": "TOPIC_SUBJECT",
+          "labelId": "Topik / Subjek",
+          "tokenIds": [
+            "t1",
+            "t2",
+            "t3"
+          ]
+        },
+        {
+          "role": "PREDICATE",
+          "labelId": "Predikat",
+          "tokenIds": [
+            "t4",
+            "t5",
+            "t6",
+            "t7"
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "id": "t1",
+          "surface": "この",
+          "reading": "この",
+          "romaji": "kono",
+          "scriptType": "HIRAGANA",
+          "pos": "PRONOUN",
+          "posLabelId": "Kata Tunjuk",
+          "sopRole": "TOPIC_SUBJECT",
+          "meaningId": "ini",
+          "grammarNoteId": "Melekat pada コンピュータ."
+        },
+        {
+          "id": "t2",
+          "surface": "コンピュータ",
+          "reading": "こんぴゅーた",
+          "romaji": "konpyuuta",
+          "scriptType": "KATAKANA",
+          "pos": "NOUN",
+          "posLabelId": "Kata Benda (Katakana)",
+          "sopRole": "TOPIC_SUBJECT",
+          "meaningId": "komputer",
+          "grammarNoteId": "Gabungan ピュ (pyu) + ー (panjang).",
+          "kanaNoteId": "ピ + ュ kecil = 'pyu'."
+        },
+        {
+          "id": "t3",
+          "surface": "は",
+          "reading": "わ",
+          "romaji": "wa",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Topik",
+          "sopRole": "TOPIC_SUBJECT",
+          "meaningId": "(penanda topik)",
+          "grammarNoteId": "Penanda topik."
+        },
+        {
+          "id": "t4",
+          "surface": "いくら",
+          "reading": "いくら",
+          "romaji": "ikura",
+          "scriptType": "HIRAGANA",
+          "pos": "PRONOUN",
+          "posLabelId": "Kata Tanya Harga",
+          "sopRole": "PREDICATE",
+          "meaningId": "berapa (harga)",
+          "grammarNoteId": "Dipakai menanyakan harga barang."
+        },
+        {
+          "id": "t5",
+          "surface": "です",
+          "reading": "です",
+          "romaji": "desu",
+          "scriptType": "HIRAGANA",
+          "pos": "COPULA",
+          "posLabelId": "Kopula Sopan",
+          "sopRole": "PREDICATE",
+          "meaningId": "adalah",
+          "grammarNoteId": "Kopula."
+        },
+        {
+          "id": "t6",
+          "surface": "か",
+          "reading": "か",
+          "romaji": "ka",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Tanya",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": "?",
+          "grammarNoteId": "Penanda tanya."
+        },
+        {
+          "id": "t7",
+          "surface": "。",
+          "reading": "。",
+          "romaji": ".",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Titik",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": ".",
+          "grammarNoteId": "Titik."
+        }
+      ]
+    },
+    {
+      "id": "mnn-03-c4",
+      "source": "curated",
+      "lessonId": "mnn-03",
+      "lessonRef": "Minna no Nihongo I - Bab 3",
+      "conversationId": "conv-mnn-03",
+      "seqOrder": 4,
+      "speaker": "B",
+      "japanese": "十万円です。",
+      "translationId": "Seratus ribu yen.",
+      "literalNote": "Predikat(100.000 yen).",
+      "clauses": [
+        {
+          "role": "PREDICATE",
+          "labelId": "Predikat",
+          "tokenIds": [
+            "t1",
+            "t2",
+            "t3"
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "id": "t1",
+          "surface": "十万円",
+          "reading": "じゅうまんえん",
+          "romaji": "juuman-en",
+          "scriptType": "KANJI",
+          "pos": "COUNTER",
+          "posLabelId": "Angka + Mata Uang",
+          "sopRole": "PREDICATE",
+          "meaningId": "100.000 yen",
+          "grammarNoteId": "10 (十) × 10.000 (万) = 100.000.",
+          "kanjiDetails": [
+            {
+              "char": "十",
+              "onyomi": "ジュウ",
+              "kunyomi": "とお",
+              "meaningId": "sepuluh",
+              "jlpt": "N5"
+            },
+            {
+              "char": "万",
+              "onyomi": "マン",
+              "kunyomi": "—",
+              "meaningId": "sepuluh ribu",
+              "jlpt": "N5"
+            },
+            {
+              "char": "円",
+              "onyomi": "エン",
+              "kunyomi": "—",
+              "meaningId": "yen",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "surface": "です",
+          "reading": "です",
+          "romaji": "desu",
+          "scriptType": "HIRAGANA",
+          "pos": "COPULA",
+          "posLabelId": "Kopula Sopan",
+          "sopRole": "PREDICATE",
+          "meaningId": "adalah",
+          "grammarNoteId": "Kopula."
+        },
+        {
+          "id": "t3",
+          "surface": "。",
+          "reading": "。",
+          "romaji": ".",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Titik",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": ".",
+          "grammarNoteId": "Titik."
+        }
+      ]
+    },
+    {
+      "id": "mnn-04-c1",
+      "source": "curated",
+      "lessonId": "mnn-04",
+      "lessonRef": "Minna no Nihongo I - Bab 4",
+      "conversationId": "conv-mnn-04",
+      "seqOrder": 1,
+      "speaker": "A",
+      "japanese": "今何時ですか。",
+      "translationId": "Sekarang jam berapa?",
+      "literalNote": "Waktu(Sekarang) + Predikat(jam berapa?).",
+      "clauses": [
+        {
+          "role": "ADVERBIAL_TIME",
+          "labelId": "Keterangan Waktu",
+          "tokenIds": [
+            "t1"
+          ]
+        },
+        {
+          "role": "PREDICATE",
+          "labelId": "Predikat",
+          "tokenIds": [
+            "t2",
+            "t3",
+            "t4",
+            "t5"
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "id": "t1",
+          "surface": "今",
+          "reading": "いま",
+          "romaji": "ima",
+          "scriptType": "KANJI",
+          "pos": "TIME_NOUN",
+          "posLabelId": "Kata Waktu",
+          "sopRole": "ADVERBIAL_TIME",
+          "meaningId": "sekarang",
+          "grammarNoteId": "Kata waktu relatif tidak memakai に.",
+          "kanjiDetails": [
+            {
+              "char": "今",
+              "onyomi": "コン",
+              "kunyomi": "いま",
+              "meaningId": "sekarang",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "surface": "何時",
+          "reading": "なんじ",
+          "romaji": "nanji",
+          "scriptType": "KANJI",
+          "pos": "TIME_NOUN",
+          "posLabelId": "Kata Tanya Jam",
+          "sopRole": "PREDICATE",
+          "meaningId": "jam berapa",
+          "grammarNoteId": "何 (nan) + 時 (ji).",
+          "kanjiDetails": [
+            {
+              "char": "何",
+              "onyomi": "カ",
+              "kunyomi": "なに/なん",
+              "meaningId": "apa",
+              "jlpt": "N5"
+            },
+            {
+              "char": "時",
+              "onyomi": "ジ",
+              "kunyomi": "とき",
+              "meaningId": "jam/waktu",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t3",
+          "surface": "です",
+          "reading": "です",
+          "romaji": "desu",
+          "scriptType": "HIRAGANA",
+          "pos": "COPULA",
+          "posLabelId": "Kopula Sopan",
+          "sopRole": "PREDICATE",
+          "meaningId": "adalah",
+          "grammarNoteId": "Kopula."
+        },
+        {
+          "id": "t4",
+          "surface": "か",
+          "reading": "か",
+          "romaji": "ka",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Tanya",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": "?",
+          "grammarNoteId": "Penanda tanya."
+        },
+        {
+          "id": "t5",
+          "surface": "。",
+          "reading": "。",
+          "romaji": ".",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Titik",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": ".",
+          "grammarNoteId": "Titik."
+        }
+      ]
+    },
+    {
+      "id": "mnn-04-c2",
+      "source": "curated",
+      "lessonId": "mnn-04",
+      "lessonRef": "Minna no Nihongo I - Bab 4",
+      "conversationId": "conv-mnn-04",
+      "seqOrder": 2,
+      "speaker": "B",
+      "japanese": "午前九時半です。",
+      "translationId": "Jam 9:30 pagi.",
+      "literalNote": "Predikat(Pagi jam 9 setengah).",
+      "clauses": [
+        {
+          "role": "PREDICATE",
+          "labelId": "Predikat",
+          "tokenIds": [
+            "t1",
+            "t2",
+            "t3",
+            "t4"
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "id": "t1",
+          "surface": "午前",
+          "reading": "ごぜん",
+          "romaji": "gozen",
+          "scriptType": "KANJI",
+          "pos": "TIME_NOUN",
+          "posLabelId": "Waktu (AM)",
+          "sopRole": "PREDICATE",
+          "meaningId": "pagi (AM)",
+          "grammarNoteId": "Kebalikan dari 午後 (gogo = PM).",
+          "kanjiDetails": [
+            {
+              "char": "午",
+              "onyomi": "ゴ",
+              "kunyomi": "—",
+              "meaningId": "siang",
+              "jlpt": "N5"
+            },
+            {
+              "char": "前",
+              "onyomi": "ゼン",
+              "kunyomi": "まえ",
+              "meaningId": "sebelum/depan",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "surface": "九時半",
+          "reading": "くじはん",
+          "romaji": "kujihan",
+          "scriptType": "KANJI",
+          "pos": "TIME_NOUN",
+          "posLabelId": "Jam + Setengah",
+          "sopRole": "PREDICATE",
+          "meaningId": "jam 9:30",
+          "grammarNoteId": "Angka 9 jam dibaca くじ (bukan きゅうじ). 半 = setengah.",
+          "kanjiDetails": [
+            {
+              "char": "九",
+              "onyomi": "ク/キュウ",
+              "kunyomi": "ここの(つ)",
+              "meaningId": "sembilan",
+              "jlpt": "N5"
+            },
+            {
+              "char": "時",
+              "onyomi": "ジ",
+              "kunyomi": "とき",
+              "meaningId": "jam",
+              "jlpt": "N5"
+            },
+            {
+              "char": "半",
+              "onyomi": "ハン",
+              "kunyomi": "—",
+              "meaningId": "setengah",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t3",
+          "surface": "です",
+          "reading": "です",
+          "romaji": "desu",
+          "scriptType": "HIRAGANA",
+          "pos": "COPULA",
+          "posLabelId": "Kopula Sopan",
+          "sopRole": "PREDICATE",
+          "meaningId": "adalah",
+          "grammarNoteId": "Kopula."
+        },
+        {
+          "id": "t4",
+          "surface": "。",
+          "reading": "。",
+          "romaji": ".",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Titik",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": ".",
+          "grammarNoteId": "Titik."
+        }
+      ]
+    },
+    {
+      "id": "mnn-04-c3",
+      "source": "curated",
+      "lessonId": "mnn-04",
+      "lessonRef": "Minna no Nihongo I - Bab 4",
+      "conversationId": "conv-mnn-04",
+      "seqOrder": 3,
+      "speaker": "A",
+      "japanese": "毎日何時に起きますか。",
+      "translationId": "Setiap hari bangun jam berapa?",
+      "literalNote": "Waktu(Setiap hari jam berapa) + Predikat(bangun?).",
+      "clauses": [
+        {
+          "role": "ADVERBIAL_TIME",
+          "labelId": "Keterangan Waktu",
+          "tokenIds": [
+            "t1",
+            "t2",
+            "t3"
+          ]
+        },
+        {
+          "role": "PREDICATE",
+          "labelId": "Predikat",
+          "tokenIds": [
+            "t4",
+            "t5",
+            "t6"
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "id": "t1",
+          "surface": "毎日",
+          "reading": "まいにち",
+          "romaji": "mainichi",
+          "scriptType": "KANJI",
+          "pos": "TIME_NOUN",
+          "posLabelId": "Frekuensi Waktu",
+          "sopRole": "ADVERBIAL_TIME",
+          "meaningId": "setiap hari",
+          "grammarNoteId": "Tidak memakai partikel に karena menyatakan kebiasaan berulang.",
+          "kanjiDetails": [
+            {
+              "char": "毎",
+              "onyomi": "マイ",
+              "kunyomi": "—",
+              "meaningId": "setiap",
+              "jlpt": "N5"
+            },
+            {
+              "char": "日",
+              "onyomi": "ニチ/ジツ",
+              "kunyomi": "ひ/か",
+              "meaningId": "hari",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "surface": "何時",
+          "reading": "なんじ",
+          "romaji": "nanji",
+          "scriptType": "KANJI",
+          "pos": "TIME_NOUN",
+          "posLabelId": "Kata Tanya Jam",
+          "sopRole": "ADVERBIAL_TIME",
+          "meaningId": "jam berapa",
+          "grammarNoteId": "Waktu spesifik.",
+          "kanjiDetails": [
+            {
+              "char": "何",
+              "onyomi": "カ",
+              "kunyomi": "なに/なん",
+              "meaningId": "apa",
+              "jlpt": "N5"
+            },
+            {
+              "char": "時",
+              "onyomi": "ジ",
+              "kunyomi": "とき",
+              "meaningId": "jam",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t3",
+          "surface": "に",
+          "reading": "に",
+          "romaji": "ni",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Waktu Spesifik",
+          "sopRole": "ADVERBIAL_TIME",
+          "meaningId": "pada (jam)",
+          "grammarNoteId": "に wajib menandai waktu spesifik (jam/tanggal/hari) terjadinya kata kerja."
+        },
+        {
+          "id": "t4",
+          "surface": "起きます",
+          "reading": "おきます",
+          "romaji": "okimasu",
+          "scriptType": "MIXED",
+          "pos": "VERB",
+          "posLabelId": "Kata Kerja (Bentuk ます)",
+          "sopRole": "PREDICATE",
+          "meaningId": "bangun",
+          "grammarNoteId": "Bentuk sopan non-lampau dari 起きる.",
+          "conjugation": {
+            "dictionaryForm": "起きる (okiru)",
+            "group": "Ichidan (Kelompok 2)",
+            "stem": "起き (oki)",
+            "ending": "ます (sopan non-lampau)",
+            "negative": "起きません",
+            "past": "起きました",
+            "teForm": "起きて"
+          }
+        },
+        {
+          "id": "t5",
+          "surface": "か",
+          "reading": "か",
+          "romaji": "ka",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Tanya",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": "?",
+          "grammarNoteId": "Penanda tanya."
+        },
+        {
+          "id": "t6",
+          "surface": "。",
+          "reading": "。",
+          "romaji": ".",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Titik",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": ".",
+          "grammarNoteId": "Titik."
+        }
+      ]
+    },
+    {
+      "id": "mnn-04-c4",
+      "source": "curated",
+      "lessonId": "mnn-04",
+      "lessonRef": "Minna no Nihongo I - Bab 4",
+      "conversationId": "conv-mnn-04",
+      "seqOrder": 4,
+      "speaker": "B",
+      "japanese": "六時に起きます。きのうは十一時に寝ました。",
+      "translationId": "Bangun jam 6. Kemarin saya tidur jam 11.",
+      "literalNote": "Waktu(Jam 6) + Predikat(bangun). Topik(Kemarin) + Waktu(Jam 11) + Predikat(tidur).",
+      "clauses": [
+        {
+          "role": "ADVERBIAL_TIME",
+          "labelId": "Waktu",
+          "tokenIds": [
+            "t1",
+            "t2",
+            "t6",
+            "t7",
+            "t8",
+            "t9"
+          ]
+        },
+        {
+          "role": "PREDICATE",
+          "labelId": "Predikat",
+          "tokenIds": [
+            "t3",
+            "t4",
+            "t10",
+            "t11"
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "id": "t1",
+          "surface": "六時",
+          "reading": "ろくじ",
+          "romaji": "rokuji",
+          "scriptType": "KANJI",
+          "pos": "TIME_NOUN",
+          "posLabelId": "Jam",
+          "sopRole": "ADVERBIAL_TIME",
+          "meaningId": "jam 6",
+          "grammarNoteId": "6 + jam.",
+          "kanjiDetails": [
+            {
+              "char": "六",
+              "onyomi": "ロク",
+              "kunyomi": "むっ(つ)",
+              "meaningId": "enam",
+              "jlpt": "N5"
+            },
+            {
+              "char": "時",
+              "onyomi": "ジ",
+              "kunyomi": "とき",
+              "meaningId": "jam",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "surface": "に",
+          "reading": "に",
+          "romaji": "ni",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Waktu",
+          "sopRole": "ADVERBIAL_TIME",
+          "meaningId": "pada",
+          "grammarNoteId": "Penanda waktu spesifik."
+        },
+        {
+          "id": "t3",
+          "surface": "起きます",
+          "reading": "おきます",
+          "romaji": "okimasu",
+          "scriptType": "MIXED",
+          "pos": "VERB",
+          "posLabelId": "Kata Kerja ます",
+          "sopRole": "PREDICATE",
+          "meaningId": "bangun",
+          "grammarNoteId": "Kebiasaan sekarang.",
+          "conjugation": {
+            "dictionaryForm": "起きる",
+            "group": "Ichidan (Kelompok 2)",
+            "stem": "起き",
+            "ending": "ます",
+            "negative": "起きません",
+            "past": "起きました"
+          }
+        },
+        {
+          "id": "t4",
+          "surface": "。",
+          "reading": "。",
+          "romaji": ".",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Titik",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": ".",
+          "grammarNoteId": "Titik."
+        },
+        {
+          "id": "t6",
+          "surface": "きのう",
+          "reading": "きのう",
+          "romaji": "kinou",
+          "scriptType": "HIRAGANA",
+          "pos": "TIME_NOUN",
+          "posLabelId": "Kata Waktu",
+          "sopRole": "ADVERBIAL_TIME",
+          "meaningId": "kemarin",
+          "grammarNoteId": "Bisa diikuti は untuk kontras waktu."
+        },
+        {
+          "id": "t7",
+          "surface": "は",
+          "reading": "わ",
+          "romaji": "wa",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Topik/Kontras",
+          "sopRole": "ADVERBIAL_TIME",
+          "meaningId": "(penanda topik)",
+          "grammarNoteId": "Membandingkan kemarin dengan hari biasa."
+        },
+        {
+          "id": "t8",
+          "surface": "十一時",
+          "reading": "じゅういちじ",
+          "romaji": "juuichiji",
+          "scriptType": "KANJI",
+          "pos": "TIME_NOUN",
+          "posLabelId": "Jam",
+          "sopRole": "ADVERBIAL_TIME",
+          "meaningId": "jam 11",
+          "grammarNoteId": "11 + jam.",
+          "kanjiDetails": [
+            {
+              "char": "十",
+              "onyomi": "ジュウ",
+              "kunyomi": "とお",
+              "meaningId": "sepuluh",
+              "jlpt": "N5"
+            },
+            {
+              "char": "一",
+              "onyomi": "イチ",
+              "kunyomi": "ひと(つ)",
+              "meaningId": "satu",
+              "jlpt": "N5"
+            },
+            {
+              "char": "時",
+              "onyomi": "ジ",
+              "kunyomi": "とき",
+              "meaningId": "jam",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t9",
+          "surface": "に",
+          "reading": "に",
+          "romaji": "ni",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Waktu",
+          "sopRole": "ADVERBIAL_TIME",
+          "meaningId": "pada",
+          "grammarNoteId": "Penanda waktu spesifik."
+        },
+        {
+          "id": "t10",
+          "surface": "寝ました",
+          "reading": "ねました",
+          "romaji": "nemashita",
+          "scriptType": "MIXED",
+          "pos": "VERB",
+          "posLabelId": "Kata Kerja Lampau",
+          "sopRole": "PREDICATE",
+          "meaningId": "telah tidur",
+          "grammarNoteId": "Bentuk lampau ました karena terjadi kemarin.",
+          "conjugation": {
+            "dictionaryForm": "寝る (neru)",
+            "group": "Ichidan (Kelompok 2)",
+            "stem": "寝 (ne)",
+            "ending": "ました (lampau sopan)",
+            "negative": "寝ません",
+            "past": "寝ました",
+            "teForm": "寝て"
+          }
+        },
+        {
+          "id": "t11",
+          "surface": "。",
+          "reading": "。",
+          "romaji": ".",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Titik",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": ".",
+          "grammarNoteId": "Titik."
+        }
+      ]
+    },
+    {
+      "id": "mnn-04-p1",
+      "source": "curated",
+      "lessonId": "mnn-04",
+      "lessonRef": "Minna no Nihongo I - Bab 4 (Pola)",
+      "conversationId": null,
+      "seqOrder": 5,
+      "speaker": null,
+      "japanese": "月曜日から金曜日まで働きます。",
+      "translationId": "Saya bekerja dari hari Senin sampai hari Jumat.",
+      "literalNote": "Waktu(Dari Senin sampai Jumat) + Predikat(bekerja).",
+      "clauses": [
+        {
+          "role": "ADVERBIAL_TIME",
+          "labelId": "Rentang Waktu",
+          "tokenIds": [
+            "t1",
+            "t2",
+            "t3",
+            "t4"
+          ]
+        },
+        {
+          "role": "PREDICATE",
+          "labelId": "Predikat",
+          "tokenIds": [
+            "t5",
+            "t6"
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "id": "t1",
+          "surface": "月曜日",
+          "reading": "げつようび",
+          "romaji": "getsuyoubi",
+          "scriptType": "KANJI",
+          "pos": "TIME_NOUN",
+          "posLabelId": "Nama Hari",
+          "sopRole": "ADVERBIAL_TIME",
+          "meaningId": "hari Senin",
+          "grammarNoteId": "月 (bulan) + 曜日 (hari dalam minggu).",
+          "kanjiDetails": [
+            {
+              "char": "月",
+              "onyomi": "ゲツ/ガツ",
+              "kunyomi": "つき",
+              "meaningId": "bulan",
+              "jlpt": "N5"
+            },
+            {
+              "char": "曜",
+              "onyomi": "ヨウ",
+              "kunyomi": "—",
+              "meaningId": "hari",
+              "jlpt": "N5"
+            },
+            {
+              "char": "日",
+              "onyomi": "ニチ/ジツ",
+              "kunyomi": "ひ/か",
+              "meaningId": "hari",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "surface": "から",
+          "reading": "から",
+          "romaji": "kara",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Awal",
+          "sopRole": "ADVERBIAL_TIME",
+          "meaningId": "dari",
+          "grammarNoteId": "Menandai titik awal waktu/tempat."
+        },
+        {
+          "id": "t3",
+          "surface": "金曜日",
+          "reading": "きんようび",
+          "romaji": "kinyoubi",
+          "scriptType": "KANJI",
+          "pos": "TIME_NOUN",
+          "posLabelId": "Nama Hari",
+          "sopRole": "ADVERBIAL_TIME",
+          "meaningId": "hari Jumat",
+          "grammarNoteId": "金 (emas/uang) + 曜日.",
+          "kanjiDetails": [
+            {
+              "char": "金",
+              "onyomi": "キン",
+              "kunyomi": "かね",
+              "meaningId": "emas/uang",
+              "jlpt": "N5"
+            },
+            {
+              "char": "曜",
+              "onyomi": "ヨウ",
+              "kunyomi": "—",
+              "meaningId": "hari",
+              "jlpt": "N5"
+            },
+            {
+              "char": "日",
+              "onyomi": "ニチ/ジツ",
+              "kunyomi": "ひ/か",
+              "meaningId": "hari",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t4",
+          "surface": "まで",
+          "reading": "まで",
+          "romaji": "made",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Batas Akhir",
+          "sopRole": "ADVERBIAL_TIME",
+          "meaningId": "sampai",
+          "grammarNoteId": "Menandai batas akhir waktu/tempat."
+        },
+        {
+          "id": "t5",
+          "surface": "働きます",
+          "reading": "はたらきます",
+          "romaji": "hatarakimasu",
+          "scriptType": "MIXED",
+          "pos": "VERB",
+          "posLabelId": "Kata Kerja ます",
+          "sopRole": "PREDICATE",
+          "meaningId": "bekerja",
+          "grammarNoteId": "Bentuk sopan dari 働く.",
+          "conjugation": {
+            "dictionaryForm": "働く (hataraku)",
+            "group": "Godan (Kelompok 1)",
+            "stem": "働き (hataraki)",
+            "ending": "ます",
+            "negative": "働きません",
+            "past": "働きました"
+          }
+        },
+        {
+          "id": "t6",
+          "surface": "。",
+          "reading": "。",
+          "romaji": ".",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Titik",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": ".",
+          "grammarNoteId": "Titik."
+        }
+      ]
+    },
+    {
+      "id": "mnn-05-c1",
+      "source": "curated",
+      "lessonId": "mnn-05",
+      "lessonRef": "Minna no Nihongo I - Bab 5",
+      "conversationId": "conv-mnn-05",
+      "seqOrder": 1,
+      "speaker": "A",
+      "japanese": "日曜日どこへ行きますか。",
+      "translationId": "Hari Minggu pergi ke mana?",
+      "literalNote": "Waktu(Hari Minggu) + Tujuan(ke mana) + Predikat(pergi?).",
+      "clauses": [
+        {
+          "role": "ADVERBIAL_TIME",
+          "labelId": "Waktu",
+          "tokenIds": [
+            "t1"
+          ]
+        },
+        {
+          "role": "ADVERBIAL_PLACE",
+          "labelId": "Tujuan",
+          "tokenIds": [
+            "t2",
+            "t3"
+          ]
+        },
+        {
+          "role": "PREDICATE",
+          "labelId": "Predikat",
+          "tokenIds": [
+            "t4",
+            "t5",
+            "t6"
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "id": "t1",
+          "surface": "日曜日",
+          "reading": "にちようび",
+          "romaji": "nichiyoubi",
+          "scriptType": "KANJI",
+          "pos": "TIME_NOUN",
+          "posLabelId": "Nama Hari",
+          "sopRole": "ADVERBIAL_TIME",
+          "meaningId": "hari Minggu",
+          "grammarNoteId": "に setelah nama hari bersifat opsional.",
+          "kanjiDetails": [
+            {
+              "char": "日",
+              "onyomi": "ニチ",
+              "kunyomi": "ひ",
+              "meaningId": "hari",
+              "jlpt": "N5"
+            },
+            {
+              "char": "曜",
+              "onyomi": "ヨウ",
+              "kunyomi": "—",
+              "meaningId": "hari",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "surface": "どこ",
+          "reading": "どこ",
+          "romaji": "doko",
+          "scriptType": "HIRAGANA",
+          "pos": "PRONOUN",
+          "posLabelId": "Kata Tanya Tempat",
+          "sopRole": "ADVERBIAL_PLACE",
+          "meaningId": "mana",
+          "grammarNoteId": "Tujuan."
+        },
+        {
+          "id": "t3",
+          "surface": "へ",
+          "reading": "え",
+          "romaji": "e",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Arah/Tujuan",
+          "sopRole": "ADVERBIAL_PLACE",
+          "meaningId": "ke",
+          "grammarNoteId": "Ditulis へ (he), tetapi WAJIB dibaca 'e' saat berfungsi sebagai partikel arah/tujuan."
+        },
+        {
+          "id": "t4",
+          "surface": "行きます",
+          "reading": "いきます",
+          "romaji": "ikimasu",
+          "scriptType": "MIXED",
+          "pos": "VERB",
+          "posLabelId": "Kata Kerja ます",
+          "sopRole": "PREDICATE",
+          "meaningId": "pergi",
+          "grammarNoteId": "Kata kerja perpindahan tempat.",
+          "conjugation": {
+            "dictionaryForm": "行く (iku)",
+            "group": "Godan (Kelompok 1)",
+            "stem": "行き (iki)",
+            "ending": "ます",
+            "negative": "行きません",
+            "past": "行きました",
+            "teForm": "行って"
+          },
+          "kanjiDetails": [
+            {
+              "char": "行",
+              "onyomi": "コウ",
+              "kunyomi": "い(く)",
+              "meaningId": "pergi",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t5",
+          "surface": "か",
+          "reading": "か",
+          "romaji": "ka",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Tanya",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": "?",
+          "grammarNoteId": "Penanda tanya."
+        },
+        {
+          "id": "t6",
+          "surface": "。",
+          "reading": "。",
+          "romaji": ".",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Titik",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": ".",
+          "grammarNoteId": "Titik."
+        }
+      ]
+    },
+    {
+      "id": "mnn-05-c2",
+      "source": "curated",
+      "lessonId": "mnn-05",
+      "lessonRef": "Minna no Nihongo I - Bab 5",
+      "conversationId": "conv-mnn-05",
+      "seqOrder": 2,
+      "speaker": "B",
+      "japanese": "友達と電車で東京へ行きます。",
+      "translationId": "Saya pergi ke Tokyo naik kereta bersama teman.",
+      "literalNote": "Teman(bersama teman) + Alat(naik kereta) + Tujuan(ke Tokyo) + Predikat(pergi).",
+      "clauses": [
+        {
+          "role": "ADVERBIAL_OTHER",
+          "labelId": "Bersama",
+          "tokenIds": [
+            "t1",
+            "t2"
+          ]
+        },
+        {
+          "role": "ADVERBIAL_OTHER",
+          "labelId": "Transportasi",
+          "tokenIds": [
+            "t3",
+            "t4"
+          ]
+        },
+        {
+          "role": "ADVERBIAL_PLACE",
+          "labelId": "Tujuan",
+          "tokenIds": [
+            "t5",
+            "t6"
+          ]
+        },
+        {
+          "role": "PREDICATE",
+          "labelId": "Predikat",
+          "tokenIds": [
+            "t7",
+            "t8"
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "id": "t1",
+          "surface": "友達",
+          "reading": "ともだち",
+          "romaji": "tomodachi",
+          "scriptType": "KANJI",
+          "pos": "NOUN",
+          "posLabelId": "Kata Benda",
+          "sopRole": "ADVERBIAL_OTHER",
+          "meaningId": "teman",
+          "grammarNoteId": "Orang yang menemani.",
+          "kanjiDetails": [
+            {
+              "char": "友",
+              "onyomi": "ユウ",
+              "kunyomi": "とも",
+              "meaningId": "teman",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "surface": "と",
+          "reading": "と",
+          "romaji": "to",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Penyerta",
+          "sopRole": "ADVERBIAL_OTHER",
+          "meaningId": "bersama / dengan",
+          "grammarNoteId": "Menunjukkan orang yang melakukan aksi bersama pembicara."
+        },
+        {
+          "id": "t3",
+          "surface": "電車",
+          "reading": "でんしゃ",
+          "romaji": "densha",
+          "scriptType": "KANJI",
+          "pos": "NOUN",
+          "posLabelId": "Transportasi",
+          "sopRole": "ADVERBIAL_OTHER",
+          "meaningId": "kereta listrik",
+          "grammarNoteId": "電 (listrik) + 車 (kendaraan).",
+          "kanjiDetails": [
+            {
+              "char": "電",
+              "onyomi": "デン",
+              "kunyomi": "—",
+              "meaningId": "listrik",
+              "jlpt": "N5"
+            },
+            {
+              "char": "車",
+              "onyomi": "シャ",
+              "kunyomi": "くるま",
+              "meaningId": "kendaraan",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t4",
+          "surface": "で",
+          "reading": "で",
+          "romaji": "de",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Alat/Cara",
+          "sopRole": "ADVERBIAL_OTHER",
+          "meaningId": "naik / dengan (alat)",
+          "grammarNoteId": "Menandai alat transportasi atau sarana yang digunakan."
+        },
+        {
+          "id": "t5",
+          "surface": "東京",
+          "reading": "とうきょう",
+          "romaji": "toukyou",
+          "scriptType": "KANJI",
+          "pos": "PLACE_NOUN",
+          "posLabelId": "Nama Kota",
+          "sopRole": "ADVERBIAL_PLACE",
+          "meaningId": "Tokyo",
+          "grammarNoteId": "東 (timur) + 京 (ibu kota).",
+          "kanjiDetails": [
+            {
+              "char": "東",
+              "onyomi": "トウ",
+              "kunyomi": "ひがし",
+              "meaningId": "timur",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t6",
+          "surface": "へ",
+          "reading": "え",
+          "romaji": "e",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Tujuan",
+          "sopRole": "ADVERBIAL_PLACE",
+          "meaningId": "ke",
+          "grammarNoteId": "Dibaca 'e'."
+        },
+        {
+          "id": "t7",
+          "surface": "行きます",
+          "reading": "いきます",
+          "romaji": "ikimasu",
+          "scriptType": "MIXED",
+          "pos": "VERB",
+          "posLabelId": "Kata Kerja ます",
+          "sopRole": "PREDICATE",
+          "meaningId": "pergi",
+          "grammarNoteId": "Bentuk sopan dari 行く.",
+          "conjugation": {
+            "dictionaryForm": "行く",
+            "group": "Godan (Kelompok 1)",
+            "stem": "行き",
+            "ending": "ます",
+            "negative": "行きません",
+            "past": "行きました"
+          },
+          "kanjiDetails": [
+            {
+              "char": "行",
+              "onyomi": "コウ",
+              "kunyomi": "い(く)",
+              "meaningId": "pergi",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t8",
+          "surface": "。",
+          "reading": "。",
+          "romaji": ".",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Titik",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": ".",
+          "grammarNoteId": "Titik."
+        }
+      ]
+    },
+    {
+      "id": "mnn-05-c3",
+      "source": "curated",
+      "lessonId": "mnn-05",
+      "lessonRef": "Minna no Nihongo I - Bab 5",
+      "conversationId": "conv-mnn-05",
+      "seqOrder": 3,
+      "speaker": "A",
+      "japanese": "何時に家へ帰りますか。",
+      "translationId": "Jam berapa pulang ke rumah?",
+      "literalNote": "Waktu(Jam berapa) + Tujuan(ke rumah) + Predikat(pulang?).",
+      "clauses": [
+        {
+          "role": "ADVERBIAL_TIME",
+          "labelId": "Waktu",
+          "tokenIds": [
+            "t1",
+            "t2"
+          ]
+        },
+        {
+          "role": "ADVERBIAL_PLACE",
+          "labelId": "Tujuan",
+          "tokenIds": [
+            "t3",
+            "t4"
+          ]
+        },
+        {
+          "role": "PREDICATE",
+          "labelId": "Predikat",
+          "tokenIds": [
+            "t5",
+            "t6",
+            "t7"
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "id": "t1",
+          "surface": "何時",
+          "reading": "なんじ",
+          "romaji": "nanji",
+          "scriptType": "KANJI",
+          "pos": "TIME_NOUN",
+          "posLabelId": "Kata Tanya Jam",
+          "sopRole": "ADVERBIAL_TIME",
+          "meaningId": "jam berapa",
+          "grammarNoteId": "Waktu.",
+          "kanjiDetails": [
+            {
+              "char": "何",
+              "onyomi": "カ",
+              "kunyomi": "なに/なん",
+              "meaningId": "apa",
+              "jlpt": "N5"
+            },
+            {
+              "char": "時",
+              "onyomi": "ジ",
+              "kunyomi": "とき",
+              "meaningId": "jam",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "surface": "に",
+          "reading": "に",
+          "romaji": "ni",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Waktu",
+          "sopRole": "ADVERBIAL_TIME",
+          "meaningId": "pada",
+          "grammarNoteId": "Penanda waktu spesifik."
+        },
+        {
+          "id": "t3",
+          "surface": "家",
+          "reading": "うち",
+          "romaji": "uchi",
+          "scriptType": "KANJI",
+          "pos": "PLACE_NOUN",
+          "posLabelId": "Tempat",
+          "sopRole": "ADVERBIAL_PLACE",
+          "meaningId": "rumah",
+          "grammarNoteId": "Bisa dibaca いえ (bangunan rumah) atau うち (rumah sendiri/keluarga)."
+        },
+        {
+          "id": "t4",
+          "surface": "へ",
+          "reading": "え",
+          "romaji": "e",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Tujuan",
+          "sopRole": "ADVERBIAL_PLACE",
+          "meaningId": "ke",
+          "grammarNoteId": "Dibaca 'e'."
+        },
+        {
+          "id": "t5",
+          "surface": "帰ります",
+          "reading": "かえります",
+          "romaji": "kaerimasu",
+          "scriptType": "MIXED",
+          "pos": "VERB",
+          "posLabelId": "Kata Kerja ます",
+          "sopRole": "PREDICATE",
+          "meaningId": "pulang",
+          "grammarNoteId": "Meskipun berakhiran -eru, 帰る masuk Kelompok 1 (Godan)!",
+          "conjugation": {
+            "dictionaryForm": "帰る (kaeru)",
+            "group": "Godan (Kelompok 1 - pengecualian)",
+            "stem": "帰り (kaeri)",
+            "ending": "ます",
+            "negative": "帰りません",
+            "past": "帰りました",
+            "teForm": "帰って"
+          }
+        },
+        {
+          "id": "t6",
+          "surface": "か",
+          "reading": "か",
+          "romaji": "ka",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Tanya",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": "?",
+          "grammarNoteId": "Penanda tanya."
+        },
+        {
+          "id": "t7",
+          "surface": "。",
+          "reading": "。",
+          "romaji": ".",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Titik",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": ".",
+          "grammarNoteId": "Titik."
+        }
+      ]
+    },
+    {
+      "id": "mnn-06-c1",
+      "source": "curated",
+      "lessonId": "mnn-06",
+      "lessonRef": "Minna no Nihongo I - Bab 6",
+      "conversationId": "conv-mnn-06",
+      "seqOrder": 1,
+      "speaker": "A",
+      "japanese": "いっしょに昼ごはんを食べませんか。",
+      "translationId": "Maukah makan siang bersama?",
+      "literalNote": "Keterangan(bersama) + Objek(makan siang) + Predikat(maukah makan?).",
+      "clauses": [
+        {
+          "role": "ADVERBIAL_OTHER",
+          "labelId": "Keterangan",
+          "tokenIds": [
+            "t1"
+          ]
+        },
+        {
+          "role": "OBJECT",
+          "labelId": "Objek",
+          "tokenIds": [
+            "t2",
+            "t3"
+          ]
+        },
+        {
+          "role": "PREDICATE",
+          "labelId": "Predikat (Ajakan)",
+          "tokenIds": [
+            "t4",
+            "t5",
+            "t6"
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "id": "t1",
+          "surface": "いっしょに",
+          "reading": "いっしょに",
+          "romaji": "issho ni",
+          "scriptType": "HIRAGANA",
+          "pos": "ADVERB",
+          "posLabelId": "Kata Keterangan",
+          "sopRole": "ADVERBIAL_OTHER",
+          "meaningId": "bersama-sama",
+          "grammarNoteId": "Mengandung っ kecil dan しょ.",
+          "kanaNoteId": "っ menggandakan 's', し+ょ = 'sho'."
+        },
+        {
+          "id": "t2",
+          "surface": "昼ごはん",
+          "reading": "ひるごはん",
+          "romaji": "hirugohan",
+          "scriptType": "MIXED",
+          "pos": "NOUN",
+          "posLabelId": "Kata Benda",
+          "sopRole": "OBJECT",
+          "meaningId": "makan siang",
+          "grammarNoteId": "Makanan siang."
+        },
+        {
+          "id": "t3",
+          "surface": "を",
+          "reading": "を",
+          "romaji": "o",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Objek",
+          "sopRole": "OBJECT",
+          "meaningId": "(penanda objek)",
+          "grammarNoteId": "Partikel objek langsung (dibaca 'o')."
+        },
+        {
+          "id": "t4",
+          "surface": "食べません",
+          "reading": "たべません",
+          "romaji": "tabemasen",
+          "scriptType": "MIXED",
+          "pos": "VERB",
+          "posLabelId": "Kata Kerja Negatif",
+          "sopRole": "PREDICATE",
+          "meaningId": "tidak makan",
+          "grammarNoteId": "Digabung dengan か menjadi kalimat ajakan halus: 'Maukah...?'",
+          "conjugation": {
+            "dictionaryForm": "食べる",
+            "group": "Ichidan (Kelompok 2)",
+            "stem": "食べ",
+            "ending": "ません",
+            "past": "食べました"
+          },
+          "kanjiDetails": [
+            {
+              "char": "食",
+              "onyomi": "ショク",
+              "kunyomi": "た(べる)",
+              "meaningId": "makan",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t5",
+          "surface": "か",
+          "reading": "か",
+          "romaji": "ka",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Tanya/Ajakan",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": "?",
+          "grammarNoteId": "Dengan ～ません, membentuk ajakan sopan."
+        },
+        {
+          "id": "t6",
+          "surface": "。",
+          "reading": "。",
+          "romaji": ".",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Titik",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": ".",
+          "grammarNoteId": "Titik."
+        }
+      ]
+    },
+    {
+      "id": "mnn-06-c2",
+      "source": "curated",
+      "lessonId": "mnn-06",
+      "lessonRef": "Minna no Nihongo I - Bab 6",
+      "conversationId": "conv-mnn-06",
+      "seqOrder": 2,
+      "speaker": "B",
+      "japanese": "ええ、いいですね。駅のレストランで食べましょう。",
+      "translationId": "Ya, ide bagus. Ayo makan di restoran stasiun.",
+      "literalNote": "Respon(Ya bagus) + Lokasi Aksi(di restoran stasiun) + Predikat(ayo makan).",
+      "clauses": [
+        {
+          "role": "CONJUNCTION",
+          "labelId": "Respon",
+          "tokenIds": [
+            "t1",
+            "t2",
+            "t3",
+            "t4"
+          ]
+        },
+        {
+          "role": "ADVERBIAL_PLACE",
+          "labelId": "Tempat Aksi",
+          "tokenIds": [
+            "t5",
+            "t6",
+            "t7",
+            "t8"
+          ]
+        },
+        {
+          "role": "PREDICATE",
+          "labelId": "Predikat (Ayo)",
+          "tokenIds": [
+            "t9",
+            "t10"
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "id": "t1",
+          "surface": "ええ",
+          "reading": "ええ",
+          "romaji": "ee",
+          "scriptType": "HIRAGANA",
+          "pos": "EXPRESSION",
+          "posLabelId": "Respon",
+          "sopRole": "CONJUNCTION",
+          "meaningId": "ya",
+          "grammarNoteId": "Lebih santai dari はい, sopan untuk percakapan."
+        },
+        {
+          "id": "t2",
+          "surface": "、",
+          "reading": "、",
+          "romaji": ",",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Koma",
+          "sopRole": "CONJUNCTION",
+          "meaningId": ",",
+          "grammarNoteId": "Koma."
+        },
+        {
+          "id": "t3",
+          "surface": "いいですね",
+          "reading": "いいですね",
+          "romaji": "ii desu ne",
+          "scriptType": "HIRAGANA",
+          "pos": "EXPRESSION",
+          "posLabelId": "Ungkapan Setuju",
+          "sopRole": "CONJUNCTION",
+          "meaningId": "bagus ya / setuju",
+          "grammarNoteId": "Partikel ね di akhir meminta persetujuan hangat."
+        },
+        {
+          "id": "t4",
+          "surface": "。",
+          "reading": "。",
+          "romaji": ".",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Titik",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": ".",
+          "grammarNoteId": "Titik."
+        },
+        {
+          "id": "t5",
+          "surface": "駅",
+          "reading": "えき",
+          "romaji": "eki",
+          "scriptType": "KANJI",
+          "pos": "PLACE_NOUN",
+          "posLabelId": "Tempat",
+          "sopRole": "ADVERBIAL_PLACE",
+          "meaningId": "stasiun",
+          "grammarNoteId": "Tempat.",
+          "kanjiDetails": [
+            {
+              "char": "駅",
+              "onyomi": "エキ",
+              "kunyomi": "—",
+              "meaningId": "stasiun",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t6",
+          "surface": "の",
+          "reading": "の",
+          "romaji": "no",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Penghubung",
+          "sopRole": "ADVERBIAL_PLACE",
+          "meaningId": "di / milik",
+          "grammarNoteId": "Restoran yang ada di stasiun."
+        },
+        {
+          "id": "t7",
+          "surface": "レストラン",
+          "reading": "れすとらん",
+          "romaji": "resutoran",
+          "scriptType": "KATAKANA",
+          "pos": "PLACE_NOUN",
+          "posLabelId": "Tempat (Katakana)",
+          "sopRole": "ADVERBIAL_PLACE",
+          "meaningId": "restoran",
+          "grammarNoteId": "Dari bahasa Inggris 'restaurant'."
+        },
+        {
+          "id": "t8",
+          "surface": "で",
+          "reading": "で",
+          "romaji": "de",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Lokasi Aksi",
+          "sopRole": "ADVERBIAL_PLACE",
+          "meaningId": "di (tempat kegiatan)",
+          "grammarNoteId": "Partikel で menandai tempat di mana suatu aksi aktif berlangsung."
+        },
+        {
+          "id": "t9",
+          "surface": "食べましょう",
+          "reading": "たべましょう",
+          "romaji": "tabemashou",
+          "scriptType": "MIXED",
+          "pos": "VERB",
+          "posLabelId": "Bentuk Ajakan (～ましょう)",
+          "sopRole": "PREDICATE",
+          "meaningId": "ayo makan",
+          "grammarNoteId": "Pola ～ましょう = 'Ayo ...!' untuk menanggapi ajakan.",
+          "conjugation": {
+            "dictionaryForm": "食べる",
+            "group": "Ichidan (Kelompok 2)",
+            "stem": "食べ",
+            "ending": "ましょう (ayo)"
+          },
+          "kanjiDetails": [
+            {
+              "char": "食",
+              "onyomi": "ショク",
+              "kunyomi": "た(べる)",
+              "meaningId": "makan",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t10",
+          "surface": "。",
+          "reading": "。",
+          "romaji": ".",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Titik",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": ".",
+          "grammarNoteId": "Titik."
+        }
+      ]
+    },
+    {
+      "id": "mnn-06-p1",
+      "source": "curated",
+      "lessonId": "mnn-06",
+      "lessonRef": "Minna no Nihongo I - Bab 6 (Pola)",
+      "conversationId": null,
+      "seqOrder": 3,
+      "speaker": null,
+      "japanese": "毎日図書館で本を読みます。",
+      "translationId": "Setiap hari saya membaca buku di perpustakaan.",
+      "literalNote": "Waktu(Setiap hari) + Tempat Aksi(di perpustakaan) + Objek(buku) + Predikat(membaca).",
+      "clauses": [
+        {
+          "role": "ADVERBIAL_TIME",
+          "labelId": "Waktu",
+          "tokenIds": [
+            "t1"
+          ]
+        },
+        {
+          "role": "ADVERBIAL_PLACE",
+          "labelId": "Tempat Aksi",
+          "tokenIds": [
+            "t2",
+            "t3"
+          ]
+        },
+        {
+          "role": "OBJECT",
+          "labelId": "Objek",
+          "tokenIds": [
+            "t4",
+            "t5"
+          ]
+        },
+        {
+          "role": "PREDICATE",
+          "labelId": "Predikat",
+          "tokenIds": [
+            "t6",
+            "t7"
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "id": "t1",
+          "surface": "毎日",
+          "reading": "まいにち",
+          "romaji": "mainichi",
+          "scriptType": "KANJI",
+          "pos": "TIME_NOUN",
+          "posLabelId": "Waktu",
+          "sopRole": "ADVERBIAL_TIME",
+          "meaningId": "setiap hari",
+          "grammarNoteId": "Kebiasaan.",
+          "kanjiDetails": [
+            {
+              "char": "毎",
+              "onyomi": "マイ",
+              "kunyomi": "—",
+              "meaningId": "setiap",
+              "jlpt": "N5"
+            },
+            {
+              "char": "日",
+              "onyomi": "ニチ",
+              "kunyomi": "ひ",
+              "meaningId": "hari",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "surface": "図書館",
+          "reading": "としょかん",
+          "romaji": "toshokan",
+          "scriptType": "KANJI",
+          "pos": "PLACE_NOUN",
+          "posLabelId": "Tempat",
+          "sopRole": "ADVERBIAL_PLACE",
+          "meaningId": "perpustakaan",
+          "grammarNoteId": "Tempat membaca.",
+          "kanjiDetails": [
+            {
+              "char": "書",
+              "onyomi": "ショ",
+              "kunyomi": "か(く)",
+              "meaningId": "menulis/buku",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t3",
+          "surface": "で",
+          "reading": "で",
+          "romaji": "de",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Lokasi Aksi",
+          "sopRole": "ADVERBIAL_PLACE",
+          "meaningId": "di",
+          "grammarNoteId": "Menandai lokasi aktivitas membaca."
+        },
+        {
+          "id": "t4",
+          "surface": "本",
+          "reading": "ほん",
+          "romaji": "hon",
+          "scriptType": "KANJI",
+          "pos": "NOUN",
+          "posLabelId": "Kata Benda",
+          "sopRole": "OBJECT",
+          "meaningId": "buku",
+          "grammarNoteId": "Objek.",
+          "kanjiDetails": [
+            {
+              "char": "本",
+              "onyomi": "ホン",
+              "kunyomi": "もと",
+              "meaningId": "buku",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t5",
+          "surface": "を",
+          "reading": "を",
+          "romaji": "o",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Objek",
+          "sopRole": "OBJECT",
+          "meaningId": "(penanda objek)",
+          "grammarNoteId": "Partikel objek langsung."
+        },
+        {
+          "id": "t6",
+          "surface": "読みます",
+          "reading": "よみます",
+          "romaji": "yomimasu",
+          "scriptType": "MIXED",
+          "pos": "VERB",
+          "posLabelId": "Kata Kerja ます",
+          "sopRole": "PREDICATE",
+          "meaningId": "membaca",
+          "grammarNoteId": "Bentuk sopan dari 読む.",
+          "conjugation": {
+            "dictionaryForm": "読む (yomu)",
+            "group": "Godan (Kelompok 1)",
+            "stem": "読み (yomi)",
+            "ending": "ます",
+            "negative": "読みません",
+            "past": "読みました",
+            "teForm": "読んで"
+          },
+          "kanjiDetails": [
+            {
+              "char": "読",
+              "onyomi": "ドク",
+              "kunyomi": "よ(む)",
+              "meaningId": "membaca",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t7",
+          "surface": "。",
+          "reading": "。",
+          "romaji": ".",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Titik",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": ".",
+          "grammarNoteId": "Titik."
+        }
+      ]
+    },
+    {
+      "id": "mnn-07-c1",
+      "source": "curated",
+      "lessonId": "mnn-07",
+      "lessonRef": "Minna no Nihongo I - Bab 7",
+      "conversationId": "conv-mnn-07",
+      "seqOrder": 1,
+      "speaker": "A",
+      "japanese": "日本語でレポートを書きますか。",
+      "translationId": "Apakah menulis laporan dalam bahasa Jepang?",
+      "literalNote": "Alat/Bahasa(dengan bahasa Jepang) + Objek(laporan) + Predikat(menulis?).",
+      "clauses": [
+        {
+          "role": "ADVERBIAL_OTHER",
+          "labelId": "Bahasa / Alat",
+          "tokenIds": [
+            "t1",
+            "t2"
+          ]
+        },
+        {
+          "role": "OBJECT",
+          "labelId": "Objek",
+          "tokenIds": [
+            "t3",
+            "t4"
+          ]
+        },
+        {
+          "role": "PREDICATE",
+          "labelId": "Predikat",
+          "tokenIds": [
+            "t5",
+            "t6",
+            "t7"
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "id": "t1",
+          "surface": "日本語",
+          "reading": "にほんご",
+          "romaji": "nihongo",
+          "scriptType": "KANJI",
+          "pos": "NOUN",
+          "posLabelId": "Bahasa",
+          "sopRole": "ADVERBIAL_OTHER",
+          "meaningId": "bahasa Jepang",
+          "grammarNoteId": "Bahasa yang dipakai.",
+          "kanjiDetails": [
+            {
+              "char": "日",
+              "onyomi": "ニチ",
+              "kunyomi": "ひ",
+              "meaningId": "hari",
+              "jlpt": "N5"
+            },
+            {
+              "char": "本",
+              "onyomi": "ホン",
+              "kunyomi": "もと",
+              "meaningId": "asal",
+              "jlpt": "N5"
+            },
+            {
+              "char": "語",
+              "onyomi": "ゴ",
+              "kunyomi": "かた(る)",
+              "meaningId": "bahasa",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "surface": "で",
+          "reading": "で",
+          "romaji": "de",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Alat/Bahasa",
+          "sopRole": "ADVERBIAL_OTHER",
+          "meaningId": "dengan / dalam",
+          "grammarNoteId": "で juga digunakan untuk menandai bahasa atau alat (mis. パソコンで = dengan laptop)."
+        },
+        {
+          "id": "t3",
+          "surface": "レポート",
+          "reading": "れぽーと",
+          "romaji": "repooto",
+          "scriptType": "KATAKANA",
+          "pos": "NOUN",
+          "posLabelId": "Kata Benda (Katakana)",
+          "sopRole": "OBJECT",
+          "meaningId": "laporan (report)",
+          "grammarNoteId": "Dari bahasa Inggris 'report'."
+        },
+        {
+          "id": "t4",
+          "surface": "を",
+          "reading": "を",
+          "romaji": "o",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Objek",
+          "sopRole": "OBJECT",
+          "meaningId": "(penanda objek)",
+          "grammarNoteId": "Partikel objek."
+        },
+        {
+          "id": "t5",
+          "surface": "書きます",
+          "reading": "かきます",
+          "romaji": "kakimasu",
+          "scriptType": "MIXED",
+          "pos": "VERB",
+          "posLabelId": "Kata Kerja ます",
+          "sopRole": "PREDICATE",
+          "meaningId": "menulis",
+          "grammarNoteId": "Bentuk sopan dari 書く.",
+          "conjugation": {
+            "dictionaryForm": "書く (kaku)",
+            "group": "Godan (Kelompok 1)",
+            "stem": "書き (kaki)",
+            "ending": "ます",
+            "negative": "書きません",
+            "past": "書きました",
+            "teForm": "書いて"
+          },
+          "kanjiDetails": [
+            {
+              "char": "書",
+              "onyomi": "ショ",
+              "kunyomi": "か(く)",
+              "meaningId": "menulis",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t6",
+          "surface": "か",
+          "reading": "か",
+          "romaji": "ka",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Tanya",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": "?",
+          "grammarNoteId": "Penanda tanya."
+        },
+        {
+          "id": "t7",
+          "surface": "。",
+          "reading": "。",
+          "romaji": ".",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Titik",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": ".",
+          "grammarNoteId": "Titik."
+        }
+      ]
+    },
+    {
+      "id": "mnn-07-c2",
+      "source": "curated",
+      "lessonId": "mnn-07",
+      "lessonRef": "Minna no Nihongo I - Bab 7",
+      "conversationId": "conv-mnn-07",
+      "seqOrder": 2,
+      "speaker": "B",
+      "japanese": "はい。先生にパソコンをもらいました。",
+      "translationId": "Ya. Saya menerima laptop dari guru.",
+      "literalNote": "Respon(Ya). Sumber(dari guru) + Objek(laptop) + Predikat(menerima).",
+      "clauses": [
+        {
+          "role": "CONJUNCTION",
+          "labelId": "Respon",
+          "tokenIds": [
+            "t1",
+            "t2"
+          ]
+        },
+        {
+          "role": "ADVERBIAL_OTHER",
+          "labelId": "Sumber Pemberi",
+          "tokenIds": [
+            "t3",
+            "t4"
+          ]
+        },
+        {
+          "role": "OBJECT",
+          "labelId": "Objek",
+          "tokenIds": [
+            "t5",
+            "t6"
+          ]
+        },
+        {
+          "role": "PREDICATE",
+          "labelId": "Predikat",
+          "tokenIds": [
+            "t7",
+            "t8"
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "id": "t1",
+          "surface": "はい",
+          "reading": "はい",
+          "romaji": "hai",
+          "scriptType": "HIRAGANA",
+          "pos": "EXPRESSION",
+          "posLabelId": "Respon",
+          "sopRole": "CONJUNCTION",
+          "meaningId": "ya",
+          "grammarNoteId": "Afirmatif."
+        },
+        {
+          "id": "t2",
+          "surface": "。",
+          "reading": "。",
+          "romaji": ".",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Titik",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": ".",
+          "grammarNoteId": "Titik."
+        },
+        {
+          "id": "t3",
+          "surface": "先生",
+          "reading": "せんせい",
+          "romaji": "sensei",
+          "scriptType": "KANJI",
+          "pos": "NOUN",
+          "posLabelId": "Orang",
+          "sopRole": "ADVERBIAL_OTHER",
+          "meaningId": "guru",
+          "grammarNoteId": "Pemberi.",
+          "kanjiDetails": [
+            {
+              "char": "先",
+              "onyomi": "セン",
+              "kunyomi": "さき",
+              "meaningId": "dulu",
+              "jlpt": "N5"
+            },
+            {
+              "char": "生",
+              "onyomi": "セイ",
+              "kunyomi": "い(きる)",
+              "meaningId": "hidup",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t4",
+          "surface": "に",
+          "reading": "に",
+          "romaji": "ni",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Pemberi (dengan もらいます)",
+          "sopRole": "ADVERBIAL_OTHER",
+          "meaningId": "dari",
+          "grammarNoteId": "Dengan kata kerja もらいます (menerima), orang yang memberi ditandai partikel に (atau から)."
+        },
+        {
+          "id": "t5",
+          "surface": "パソコン",
+          "reading": "ぱそこん",
+          "romaji": "pasokon",
+          "scriptType": "KATAKANA",
+          "pos": "NOUN",
+          "posLabelId": "Kata Benda (Katakana)",
+          "sopRole": "OBJECT",
+          "meaningId": "laptop / PC",
+          "grammarNoteId": "Singkatan dari 'Personal Computer'."
+        },
+        {
+          "id": "t6",
+          "surface": "を",
+          "reading": "を",
+          "romaji": "o",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Objek",
+          "sopRole": "OBJECT",
+          "meaningId": "(penanda objek)",
+          "grammarNoteId": "Barang yang diterima."
+        },
+        {
+          "id": "t7",
+          "surface": "もらいました",
+          "reading": "もらいました",
+          "romaji": "moraimashita",
+          "scriptType": "HIRAGANA",
+          "pos": "VERB",
+          "posLabelId": "Kata Kerja Lampau",
+          "sopRole": "PREDICATE",
+          "meaningId": "telah menerima",
+          "grammarNoteId": "Subjek (saya) menerima sesuatu dari orang lain.",
+          "conjugation": {
+            "dictionaryForm": "もらう (morau)",
+            "group": "Godan (Kelompok 1)",
+            "stem": "もらい (morai)",
+            "ending": "ました",
+            "negative": "もらいません",
+            "past": "もらいました",
+            "teForm": "もらって"
+          }
+        },
+        {
+          "id": "t8",
+          "surface": "。",
+          "reading": "。",
+          "romaji": ".",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Titik",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": ".",
+          "grammarNoteId": "Titik."
+        }
+      ]
+    },
+    {
+      "id": "mnn-07-p1",
+      "source": "curated",
+      "lessonId": "mnn-07",
+      "lessonRef": "Minna no Nihongo I - Bab 7 (Pola)",
+      "conversationId": null,
+      "seqOrder": 3,
+      "speaker": null,
+      "japanese": "私は母に花をあげました。",
+      "translationId": "Saya memberi bunga kepada ibu.",
+      "literalNote": "Topik(Saya) + Penerima(kepada ibu) + Objek(bunga) + Predikat(memberi).",
+      "clauses": [
+        {
+          "role": "TOPIC_SUBJECT",
+          "labelId": "Topik / Subjek",
+          "tokenIds": [
+            "t1",
+            "t2"
+          ]
+        },
+        {
+          "role": "ADVERBIAL_OTHER",
+          "labelId": "Penerima",
+          "tokenIds": [
+            "t3",
+            "t4"
+          ]
+        },
+        {
+          "role": "OBJECT",
+          "labelId": "Objek",
+          "tokenIds": [
+            "t5",
+            "t6"
+          ]
+        },
+        {
+          "role": "PREDICATE",
+          "labelId": "Predikat",
+          "tokenIds": [
+            "t7",
+            "t8"
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "id": "t1",
+          "surface": "私",
+          "reading": "わたし",
+          "romaji": "watashi",
+          "scriptType": "KANJI",
+          "pos": "PRONOUN",
+          "posLabelId": "Kata Ganti",
+          "sopRole": "TOPIC_SUBJECT",
+          "meaningId": "saya",
+          "grammarNoteId": "Pemberi.",
+          "kanjiDetails": [
+            {
+              "char": "私",
+              "onyomi": "シ",
+              "kunyomi": "わたし",
+              "meaningId": "saya",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "surface": "は",
+          "reading": "わ",
+          "romaji": "wa",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Topik",
+          "sopRole": "TOPIC_SUBJECT",
+          "meaningId": "(penanda topik)",
+          "grammarNoteId": "Topik."
+        },
+        {
+          "id": "t3",
+          "surface": "母",
+          "reading": "はは",
+          "romaji": "haha",
+          "scriptType": "KANJI",
+          "pos": "NOUN",
+          "posLabelId": "Keluarga",
+          "sopRole": "ADVERBIAL_OTHER",
+          "meaningId": "ibu (sendiri)",
+          "grammarNoteId": "Untuk menyebut ibu orang lain gunakan お母さん (okaasan).",
+          "kanjiDetails": [
+            {
+              "char": "母",
+              "onyomi": "ボ",
+              "kunyomi": "はは",
+              "meaningId": "ibu",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t4",
+          "surface": "に",
+          "reading": "に",
+          "romaji": "ni",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Penerima",
+          "sopRole": "ADVERBIAL_OTHER",
+          "meaningId": "kepada",
+          "grammarNoteId": "Dengan あげます (memberi), penerima ditandai partikel に."
+        },
+        {
+          "id": "t5",
+          "surface": "花",
+          "reading": "はな",
+          "romaji": "hana",
+          "scriptType": "KANJI",
+          "pos": "NOUN",
+          "posLabelId": "Kata Benda",
+          "sopRole": "OBJECT",
+          "meaningId": "bunga",
+          "grammarNoteId": "Barang yang diberikan.",
+          "kanjiDetails": [
+            {
+              "char": "花",
+              "onyomi": "カ",
+              "kunyomi": "はな",
+              "meaningId": "bunga",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t6",
+          "surface": "を",
+          "reading": "を",
+          "romaji": "o",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Objek",
+          "sopRole": "OBJECT",
+          "meaningId": "(penanda objek)",
+          "grammarNoteId": "Partikel objek."
+        },
+        {
+          "id": "t7",
+          "surface": "あげました",
+          "reading": "あげました",
+          "romaji": "agemashita",
+          "scriptType": "HIRAGANA",
+          "pos": "VERB",
+          "posLabelId": "Kata Kerja Lampau",
+          "sopRole": "PREDICATE",
+          "meaningId": "telah memberi",
+          "grammarNoteId": "Dipakai saat memberi ke orang lain (bukan kepada pembicara).",
+          "conjugation": {
+            "dictionaryForm": "あげる (ageru)",
+            "group": "Ichidan (Kelompok 2)",
+            "stem": "あげ (age)",
+            "ending": "ました",
+            "negative": "あげません",
+            "past": "あげました",
+            "teForm": "あげて"
+          }
+        },
+        {
+          "id": "t8",
+          "surface": "。",
+          "reading": "。",
+          "romaji": ".",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Titik",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": ".",
+          "grammarNoteId": "Titik."
+        }
+      ]
+    },
+    {
+      "id": "mnn-08-c1",
+      "source": "curated",
+      "lessonId": "mnn-08",
+      "lessonRef": "Minna no Nihongo I - Bab 8",
+      "conversationId": "conv-mnn-08",
+      "seqOrder": 1,
+      "speaker": "A",
+      "japanese": "東京はどんな町ですか。",
+      "translationId": "Tokyo itu kota yang seperti apa?",
+      "literalNote": "Topik(Tokyo) + Predikat(kota yang bagaimana?).",
+      "clauses": [
+        {
+          "role": "TOPIC_SUBJECT",
+          "labelId": "Topik / Subjek",
+          "tokenIds": [
+            "t1",
+            "t2"
+          ]
+        },
+        {
+          "role": "PREDICATE",
+          "labelId": "Predikat",
+          "tokenIds": [
+            "t3",
+            "t4",
+            "t5",
+            "t6",
+            "t7"
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "id": "t1",
+          "surface": "東京",
+          "reading": "とうきょう",
+          "romaji": "toukyou",
+          "scriptType": "KANJI",
+          "pos": "PLACE_NOUN",
+          "posLabelId": "Nama Kota",
+          "sopRole": "TOPIC_SUBJECT",
+          "meaningId": "Tokyo",
+          "grammarNoteId": "Ibu kota Jepang.",
+          "kanjiDetails": [
+            {
+              "char": "東",
+              "onyomi": "トウ",
+              "kunyomi": "ひがし",
+              "meaningId": "timur",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "surface": "は",
+          "reading": "わ",
+          "romaji": "wa",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Topik",
+          "sopRole": "TOPIC_SUBJECT",
+          "meaningId": "(penanda topik)",
+          "grammarNoteId": "Penanda topik."
+        },
+        {
+          "id": "t3",
+          "surface": "どんな",
+          "reading": "どんな",
+          "romaji": "donna",
+          "scriptType": "HIRAGANA",
+          "pos": "PRONOUN",
+          "posLabelId": "Kata Tanya Sifat",
+          "sopRole": "PREDICATE",
+          "meaningId": "yang seperti apa",
+          "grammarNoteId": "Selalu diikuti kata benda untuk menanyakan sifat/karakteristik."
+        },
+        {
+          "id": "t4",
+          "surface": "町",
+          "reading": "まち",
+          "romaji": "machi",
+          "scriptType": "KANJI",
+          "pos": "NOUN",
+          "posLabelId": "Kata Benda",
+          "sopRole": "PREDICATE",
+          "meaningId": "kota",
+          "grammarNoteId": "Kota / area pemukiman."
+        },
+        {
+          "id": "t5",
+          "surface": "です",
+          "reading": "です",
+          "romaji": "desu",
+          "scriptType": "HIRAGANA",
+          "pos": "COPULA",
+          "posLabelId": "Kopula Sopan",
+          "sopRole": "PREDICATE",
+          "meaningId": "adalah",
+          "grammarNoteId": "Kopula."
+        },
+        {
+          "id": "t6",
+          "surface": "か",
+          "reading": "か",
+          "romaji": "ka",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Tanya",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": "?",
+          "grammarNoteId": "Penanda tanya."
+        },
+        {
+          "id": "t7",
+          "surface": "。",
+          "reading": "。",
+          "romaji": ".",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Titik",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": ".",
+          "grammarNoteId": "Titik."
+        }
+      ]
+    },
+    {
+      "id": "mnn-08-c2",
+      "source": "curated",
+      "lessonId": "mnn-08",
+      "lessonRef": "Minna no Nihongo I - Bab 8",
+      "conversationId": "conv-mnn-08",
+      "seqOrder": 2,
+      "speaker": "B",
+      "japanese": "にぎやかな町です。でも、物価は高いです。",
+      "translationId": "Kota yang ramai. Tapi, biaya hidupnya mahal.",
+      "literalNote": "Predikat(kota yang ramai). Penghubung(Tapi) + Topik(harga barang) + Predikat(mahal).",
+      "clauses": [
+        {
+          "role": "PREDICATE",
+          "labelId": "Predikat 1",
+          "tokenIds": [
+            "t1",
+            "t2",
+            "t3",
+            "t4",
+            "t5"
+          ]
+        },
+        {
+          "role": "CONJUNCTION",
+          "labelId": "Penghubung",
+          "tokenIds": [
+            "t6",
+            "t7"
+          ]
+        },
+        {
+          "role": "TOPIC_SUBJECT",
+          "labelId": "Topik 2",
+          "tokenIds": [
+            "t8",
+            "t9"
+          ]
+        },
+        {
+          "role": "PREDICATE",
+          "labelId": "Predikat 2",
+          "tokenIds": [
+            "t10",
+            "t11",
+            "t12"
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "id": "t1",
+          "surface": "にぎやか",
+          "reading": "にぎやか",
+          "romaji": "nigiyaka",
+          "scriptType": "HIRAGANA",
+          "pos": "NA_ADJ",
+          "posLabelId": "Kata Sifat-な",
+          "sopRole": "PREDICATE",
+          "meaningId": "ramai / meriah",
+          "grammarNoteId": "Kata sifat-な memerlukan 'な' saat menerangkan kata benda di belakangnya."
+        },
+        {
+          "id": "t2",
+          "surface": "な",
+          "reading": "な",
+          "romaji": "na",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Penghubung Sifat-な",
+          "sopRole": "PREDICATE",
+          "meaningId": "(penghubung な)",
+          "grammarNoteId": "Wajib ada di antara kata sifat-な dan kata benda (町)."
+        },
+        {
+          "id": "t3",
+          "surface": "町",
+          "reading": "まち",
+          "romaji": "machi",
+          "scriptType": "KANJI",
+          "pos": "NOUN",
+          "posLabelId": "Kata Benda",
+          "sopRole": "PREDICATE",
+          "meaningId": "kota",
+          "grammarNoteId": "Kata benda yang dijelaskan."
+        },
+        {
+          "id": "t4",
+          "surface": "です",
+          "reading": "です",
+          "romaji": "desu",
+          "scriptType": "HIRAGANA",
+          "pos": "COPULA",
+          "posLabelId": "Kopula Sopan",
+          "sopRole": "PREDICATE",
+          "meaningId": "adalah",
+          "grammarNoteId": "Kopula."
+        },
+        {
+          "id": "t5",
+          "surface": "。",
+          "reading": "。",
+          "romaji": ".",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Titik",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": ".",
+          "grammarNoteId": "Titik."
+        },
+        {
+          "id": "t6",
+          "surface": "でも",
+          "reading": "でも",
+          "romaji": "demo",
+          "scriptType": "HIRAGANA",
+          "pos": "CONJUNCTION",
+          "posLabelId": "Kata Sambung",
+          "sopRole": "CONJUNCTION",
+          "meaningId": "tetapi",
+          "grammarNoteId": "Menghubungkan kalimat yang berlawanan."
+        },
+        {
+          "id": "t7",
+          "surface": "、",
+          "reading": "、",
+          "romaji": ",",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Koma",
+          "sopRole": "CONJUNCTION",
+          "meaningId": ",",
+          "grammarNoteId": "Koma."
+        },
+        {
+          "id": "t8",
+          "surface": "物価",
+          "reading": "ぶっか",
+          "romaji": "bukka",
+          "scriptType": "KANJI",
+          "pos": "NOUN",
+          "posLabelId": "Kata Benda",
+          "sopRole": "TOPIC_SUBJECT",
+          "meaningId": "harga barang / biaya hidup",
+          "grammarNoteId": "Gabungan 物 + 価."
+        },
+        {
+          "id": "t9",
+          "surface": "は",
+          "reading": "わ",
+          "romaji": "wa",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Topik",
+          "sopRole": "TOPIC_SUBJECT",
+          "meaningId": "(penanda topik)",
+          "grammarNoteId": "Penanda topik."
+        },
+        {
+          "id": "t10",
+          "surface": "高い",
+          "reading": "たかい",
+          "romaji": "takai",
+          "scriptType": "MIXED",
+          "pos": "I_ADJ",
+          "posLabelId": "Kata Sifat-い",
+          "sopRole": "PREDICATE",
+          "meaningId": "mahal / tinggi",
+          "grammarNoteId": "Kata sifat-い langsung disambung です untuk sopan; negatifnya くない (高くないです).",
+          "conjugation": {
+            "dictionaryForm": "高い (takai)",
+            "group": "Kata Sifat-い",
+            "stem": "高 (taka)",
+            "ending": "い",
+            "negative": "高くないです",
+            "past": "高かったです"
+          },
+          "kanjiDetails": [
+            {
+              "char": "高",
+              "onyomi": "コウ",
+              "kunyomi": "たか(い)",
+              "meaningId": "tinggi/mahal",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t11",
+          "surface": "です",
+          "reading": "です",
+          "romaji": "desu",
+          "scriptType": "HIRAGANA",
+          "pos": "COPULA",
+          "posLabelId": "Kopula Sopan",
+          "sopRole": "PREDICATE",
+          "meaningId": "(penanda sopan)",
+          "grammarNoteId": "Membuat kata sifat-い menjadi sopan."
+        },
+        {
+          "id": "t12",
+          "surface": "。",
+          "reading": "。",
+          "romaji": ".",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Titik",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": ".",
+          "grammarNoteId": "Titik."
+        }
+      ]
+    },
+    {
+      "id": "mnn-08-p1",
+      "source": "curated",
+      "lessonId": "mnn-08",
+      "lessonRef": "Minna no Nihongo I - Bab 8 (Pola)",
+      "conversationId": null,
+      "seqOrder": 3,
+      "speaker": null,
+      "japanese": "この部屋はあまり静かじゃありません。",
+      "translationId": "Kamar ini tidak terlalu tenang.",
+      "literalNote": "Topik(Kamar ini) + Keterangan(tidak terlalu) + Predikat(tidak tenang).",
+      "clauses": [
+        {
+          "role": "TOPIC_SUBJECT",
+          "labelId": "Topik / Subjek",
+          "tokenIds": [
+            "t1",
+            "t2",
+            "t3"
+          ]
+        },
+        {
+          "role": "ADVERBIAL_OTHER",
+          "labelId": "Penguat Negatif",
+          "tokenIds": [
+            "t4"
+          ]
+        },
+        {
+          "role": "PREDICATE",
+          "labelId": "Predikat",
+          "tokenIds": [
+            "t5",
+            "t6",
+            "t7"
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "id": "t1",
+          "surface": "この",
+          "reading": "この",
+          "romaji": "kono",
+          "scriptType": "HIRAGANA",
+          "pos": "PRONOUN",
+          "posLabelId": "Kata Tunjuk",
+          "sopRole": "TOPIC_SUBJECT",
+          "meaningId": "ini",
+          "grammarNoteId": "Melekat pada 部屋."
+        },
+        {
+          "id": "t2",
+          "surface": "部屋",
+          "reading": "へや",
+          "romaji": "heya",
+          "scriptType": "KANJI",
+          "pos": "NOUN",
+          "posLabelId": "Kata Benda",
+          "sopRole": "TOPIC_SUBJECT",
+          "meaningId": "kamar / ruangan",
+          "grammarNoteId": "Ruangan."
+        },
+        {
+          "id": "t3",
+          "surface": "は",
+          "reading": "わ",
+          "romaji": "wa",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Topik",
+          "sopRole": "TOPIC_SUBJECT",
+          "meaningId": "(penanda topik)",
+          "grammarNoteId": "Topik."
+        },
+        {
+          "id": "t4",
+          "surface": "あまり",
+          "reading": "あまり",
+          "romaji": "amari",
+          "scriptType": "HIRAGANA",
+          "pos": "ADVERB",
+          "posLabelId": "Kata Keterangan",
+          "sopRole": "ADVERBIAL_OTHER",
+          "meaningId": "(tidak) terlalu",
+          "grammarNoteId": "Kata keterangan あまり selalu berpasangan dengan bentuk negatif!"
+        },
+        {
+          "id": "t5",
+          "surface": "静か",
+          "reading": "しずか",
+          "romaji": "shizuka",
+          "scriptType": "MIXED",
+          "pos": "NA_ADJ",
+          "posLabelId": "Kata Sifat-な",
+          "sopRole": "PREDICATE",
+          "meaningId": "tenang / sunyi",
+          "grammarNoteId": "Bentuk negatif kata sifat-な memakai じゃありません (sama seperti kata benda)."
+        },
+        {
+          "id": "t6",
+          "surface": "じゃありません",
+          "reading": "じゃありません",
+          "romaji": "ja arimasen",
+          "scriptType": "HIRAGANA",
+          "pos": "COPULA",
+          "posLabelId": "Kopula Negatif",
+          "sopRole": "PREDICATE",
+          "meaningId": "tidak",
+          "grammarNoteId": "Penanda negatif sopan."
+        },
+        {
+          "id": "t7",
+          "surface": "。",
+          "reading": "。",
+          "romaji": ".",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Titik",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": ".",
+          "grammarNoteId": "Titik."
+        }
+      ]
+    },
+    {
+      "id": "mnn-09-c1",
+      "source": "curated",
+      "lessonId": "mnn-09",
+      "lessonRef": "Minna no Nihongo I - Bab 9",
+      "conversationId": "conv-mnn-09",
+      "seqOrder": 1,
+      "speaker": "A",
+      "japanese": "どんな音楽が好きですか。",
+      "translationId": "Suka musik yang seperti apa?",
+      "literalNote": "Objek Rasa(Musik seperti apa) + Predikat(suka?).",
+      "clauses": [
+        {
+          "role": "OBJECT",
+          "labelId": "Target Rasa (が)",
+          "tokenIds": [
+            "t1",
+            "t2",
+            "t3"
+          ]
+        },
+        {
+          "role": "PREDICATE",
+          "labelId": "Predikat",
+          "tokenIds": [
+            "t4",
+            "t5",
+            "t6",
+            "t7"
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "id": "t1",
+          "surface": "どんな",
+          "reading": "どんな",
+          "romaji": "donna",
+          "scriptType": "HIRAGANA",
+          "pos": "PRONOUN",
+          "posLabelId": "Kata Tanya",
+          "sopRole": "OBJECT",
+          "meaningId": "seperti apa",
+          "grammarNoteId": "Menanyakan jenis."
+        },
+        {
+          "id": "t2",
+          "surface": "音楽",
+          "reading": "おんがく",
+          "romaji": "ongaku",
+          "scriptType": "KANJI",
+          "pos": "NOUN",
+          "posLabelId": "Kata Benda",
+          "sopRole": "OBJECT",
+          "meaningId": "musik",
+          "grammarNoteId": "Musik."
+        },
+        {
+          "id": "t3",
+          "surface": "が",
+          "reading": "が",
+          "romaji": "ga",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Objek Rasa/Kemampuan",
+          "sopRole": "OBJECT",
+          "meaningId": "(penanda target)",
+          "grammarNoteId": "Kata sifat 好き (suka), 上手 (pandai), dan kata kerja わかります (paham) memakai が, bukan を!"
+        },
+        {
+          "id": "t4",
+          "surface": "好き",
+          "reading": "すき",
+          "romaji": "suki",
+          "scriptType": "MIXED",
+          "pos": "NA_ADJ",
+          "posLabelId": "Kata Sifat-な",
+          "sopRole": "PREDICATE",
+          "meaningId": "suka",
+          "grammarNoteId": "Suka / gemar."
+        },
+        {
+          "id": "t5",
+          "surface": "です",
+          "reading": "です",
+          "romaji": "desu",
+          "scriptType": "HIRAGANA",
+          "pos": "COPULA",
+          "posLabelId": "Kopula Sopan",
+          "sopRole": "PREDICATE",
+          "meaningId": "adalah",
+          "grammarNoteId": "Kopula."
+        },
+        {
+          "id": "t6",
+          "surface": "か",
+          "reading": "か",
+          "romaji": "ka",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Tanya",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": "?",
+          "grammarNoteId": "Penanda tanya."
+        },
+        {
+          "id": "t7",
+          "surface": "。",
+          "reading": "。",
+          "romaji": ".",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Titik",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": ".",
+          "grammarNoteId": "Titik."
+        }
+      ]
+    },
+    {
+      "id": "mnn-09-c2",
+      "source": "curated",
+      "lessonId": "mnn-09",
+      "lessonRef": "Minna no Nihongo I - Bab 9",
+      "conversationId": "conv-mnn-09",
+      "seqOrder": 2,
+      "speaker": "B",
+      "japanese": "日本のアニメが好きです。日本語がよくわかります。",
+      "translationId": "Saya suka anime Jepang. Saya cukup mengerti bahasa Jepang.",
+      "literalNote": "Target(Anime Jepang) + Predikat(suka). Target(Bahasa Jepang) + Keterangan(baik) + Predikat(mengerti).",
+      "clauses": [
+        {
+          "role": "OBJECT",
+          "labelId": "Target (が)",
+          "tokenIds": [
+            "t1",
+            "t2",
+            "t3",
+            "t4",
+            "t8",
+            "t9"
+          ]
+        },
+        {
+          "role": "ADVERBIAL_OTHER",
+          "labelId": "Keterangan",
+          "tokenIds": [
+            "t10"
+          ]
+        },
+        {
+          "role": "PREDICATE",
+          "labelId": "Predikat",
+          "tokenIds": [
+            "t5",
+            "t6",
+            "t11",
+            "t12"
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "id": "t1",
+          "surface": "日本",
+          "reading": "にほん",
+          "romaji": "nihon",
+          "scriptType": "KANJI",
+          "pos": "PLACE_NOUN",
+          "posLabelId": "Negara",
+          "sopRole": "OBJECT",
+          "meaningId": "Jepang",
+          "grammarNoteId": "Negara Jepang.",
+          "kanjiDetails": [
+            {
+              "char": "日",
+              "onyomi": "ニチ",
+              "kunyomi": "ひ",
+              "meaningId": "hari",
+              "jlpt": "N5"
+            },
+            {
+              "char": "本",
+              "onyomi": "ホン",
+              "kunyomi": "もと",
+              "meaningId": "asal",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "surface": "の",
+          "reading": "の",
+          "romaji": "no",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Kepemilikan",
+          "sopRole": "OBJECT",
+          "meaningId": "dari / buatan",
+          "grammarNoteId": "Anime buatan Jepang."
+        },
+        {
+          "id": "t3",
+          "surface": "アニメ",
+          "reading": "あにめ",
+          "romaji": "anime",
+          "scriptType": "KATAKANA",
+          "pos": "NOUN",
+          "posLabelId": "Kata Benda (Katakana)",
+          "sopRole": "OBJECT",
+          "meaningId": "anime",
+          "grammarNoteId": "Katakana."
+        },
+        {
+          "id": "t4",
+          "surface": "が",
+          "reading": "が",
+          "romaji": "ga",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Target",
+          "sopRole": "OBJECT",
+          "meaningId": "(penanda target)",
+          "grammarNoteId": "Pasangan 好き."
+        },
+        {
+          "id": "t5",
+          "surface": "好き",
+          "reading": "すき",
+          "romaji": "suki",
+          "scriptType": "MIXED",
+          "pos": "NA_ADJ",
+          "posLabelId": "Kata Sifat-な",
+          "sopRole": "PREDICATE",
+          "meaningId": "suka",
+          "grammarNoteId": "Suka."
+        },
+        {
+          "id": "t6",
+          "surface": "です。",
+          "reading": "です。",
+          "romaji": "desu.",
+          "scriptType": "HIRAGANA",
+          "pos": "COPULA",
+          "posLabelId": "Kopula + Titik",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": "adalah.",
+          "grammarNoteId": "Kopula + titik."
+        },
+        {
+          "id": "t8",
+          "surface": "日本語",
+          "reading": "にほんご",
+          "romaji": "nihongo",
+          "scriptType": "KANJI",
+          "pos": "NOUN",
+          "posLabelId": "Bahasa",
+          "sopRole": "OBJECT",
+          "meaningId": "bahasa Jepang",
+          "grammarNoteId": "Objek pemahaman.",
+          "kanjiDetails": [
+            {
+              "char": "語",
+              "onyomi": "ゴ",
+              "kunyomi": "かた(る)",
+              "meaningId": "bahasa",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t9",
+          "surface": "が",
+          "reading": "が",
+          "romaji": "ga",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Target",
+          "sopRole": "OBJECT",
+          "meaningId": "(penanda target)",
+          "grammarNoteId": "Pasangan わかります."
+        },
+        {
+          "id": "t10",
+          "surface": "よく",
+          "reading": "よく",
+          "romaji": "yoku",
+          "scriptType": "HIRAGANA",
+          "pos": "ADVERB",
+          "posLabelId": "Kata Keterangan Tingkat",
+          "sopRole": "ADVERBIAL_OTHER",
+          "meaningId": "dengan baik",
+          "grammarNoteId": "Menunjukkan tingkat pemahaman tinggi (だいたい = kira-kira, すこし = sedikit)."
+        },
+        {
+          "id": "t11",
+          "surface": "わかります",
+          "reading": "わかります",
+          "romaji": "wakarimasu",
+          "scriptType": "HIRAGANA",
+          "pos": "VERB",
+          "posLabelId": "Kata Kerja ます",
+          "sopRole": "PREDICATE",
+          "meaningId": "mengerti / paham",
+          "grammarNoteId": "Selalu menggunakan partikel が, bukan を.",
+          "conjugation": {
+            "dictionaryForm": "わかる (wakaru)",
+            "group": "Godan (Kelompok 1)",
+            "stem": "わかり (wakari)",
+            "ending": "ます",
+            "negative": "わかりません",
+            "past": "わかりました"
+          }
+        },
+        {
+          "id": "t12",
+          "surface": "。",
+          "reading": "。",
+          "romaji": ".",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Titik",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": ".",
+          "grammarNoteId": "Titik."
+        }
+      ]
+    },
+    {
+      "id": "mnn-09-p1",
+      "source": "curated",
+      "lessonId": "mnn-09",
+      "lessonRef": "Minna no Nihongo I - Bab 9 (Pola)",
+      "conversationId": null,
+      "seqOrder": 3,
+      "speaker": null,
+      "japanese": "時間がないですから、タクシーで行きます。",
+      "translationId": "Karena tidak ada waktu, saya pergi naik taksi.",
+      "literalNote": "Sebab(Karena tidak ada waktu) + Alat(naik taksi) + Predikat(pergi).",
+      "clauses": [
+        {
+          "role": "ADVERBIAL_OTHER",
+          "labelId": "Klausa Alasan (から)",
+          "tokenIds": [
+            "t1",
+            "t2",
+            "t3",
+            "t4",
+            "t5",
+            "t6"
+          ]
+        },
+        {
+          "role": "ADVERBIAL_OTHER",
+          "labelId": "Alat",
+          "tokenIds": [
+            "t7",
+            "t8"
+          ]
+        },
+        {
+          "role": "PREDICATE",
+          "labelId": "Predikat",
+          "tokenIds": [
+            "t9",
+            "t10"
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "id": "t1",
+          "surface": "時間",
+          "reading": "じかん",
+          "romaji": "jikan",
+          "scriptType": "KANJI",
+          "pos": "NOUN",
+          "posLabelId": "Kata Benda",
+          "sopRole": "ADVERBIAL_OTHER",
+          "meaningId": "waktu",
+          "grammarNoteId": "Durasi waktu.",
+          "kanjiDetails": [
+            {
+              "char": "時",
+              "onyomi": "ジ",
+              "kunyomi": "とき",
+              "meaningId": "waktu",
+              "jlpt": "N5"
+            },
+            {
+              "char": "間",
+              "onyomi": "カン",
+              "kunyomi": "あいだ",
+              "meaningId": "antara",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "surface": "が",
+          "reading": "が",
+          "romaji": "ga",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Subjek/Ada",
+          "sopRole": "ADVERBIAL_OTHER",
+          "meaningId": "(penanda ada/tidak)",
+          "grammarNoteId": "Pasangan ない/あります."
+        },
+        {
+          "id": "t3",
+          "surface": "ない",
+          "reading": "ない",
+          "romaji": "nai",
+          "scriptType": "HIRAGANA",
+          "pos": "I_ADJ",
+          "posLabelId": "Bentuk Negatif Ada",
+          "sopRole": "ADVERBIAL_OTHER",
+          "meaningId": "tidak ada",
+          "grammarNoteId": "Bentuk biasa dari ありません."
+        },
+        {
+          "id": "t4",
+          "surface": "です",
+          "reading": "です",
+          "romaji": "desu",
+          "scriptType": "HIRAGANA",
+          "pos": "COPULA",
+          "posLabelId": "Penanda Sopan",
+          "sopRole": "ADVERBIAL_OTHER",
+          "meaningId": "(sopan)",
+          "grammarNoteId": "Menyopankan ない."
+        },
+        {
+          "id": "t5",
+          "surface": "から",
+          "reading": "から",
+          "romaji": "kara",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Alasan",
+          "sopRole": "CONJUNCTION",
+          "meaningId": "karena",
+          "grammarNoteId": "Menghubungkan klausa alasan sebelum koma ke akibat setelah koma."
+        },
+        {
+          "id": "t6",
+          "surface": "、",
+          "reading": "、",
+          "romaji": ",",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Koma",
+          "sopRole": "CONJUNCTION",
+          "meaningId": ",",
+          "grammarNoteId": "Koma."
+        },
+        {
+          "id": "t7",
+          "surface": "タクシー",
+          "reading": "たくしー",
+          "romaji": "takushii",
+          "scriptType": "KATAKANA",
+          "pos": "NOUN",
+          "posLabelId": "Transportasi",
+          "sopRole": "ADVERBIAL_OTHER",
+          "meaningId": "taksi",
+          "grammarNoteId": "Dari bahasa Inggris 'taxi'."
+        },
+        {
+          "id": "t8",
+          "surface": "で",
+          "reading": "で",
+          "romaji": "de",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Alat",
+          "sopRole": "ADVERBIAL_OTHER",
+          "meaningId": "naik / dengan",
+          "grammarNoteId": "Alat transportasi."
+        },
+        {
+          "id": "t9",
+          "surface": "行きます",
+          "reading": "いきます",
+          "romaji": "ikimasu",
+          "scriptType": "MIXED",
+          "pos": "VERB",
+          "posLabelId": "Kata Kerja ます",
+          "sopRole": "PREDICATE",
+          "meaningId": "pergi",
+          "grammarNoteId": "Predikat utama.",
+          "conjugation": {
+            "dictionaryForm": "行く",
+            "group": "Godan (Kelompok 1)",
+            "stem": "行き",
+            "ending": "ます"
+          },
+          "kanjiDetails": [
+            {
+              "char": "行",
+              "onyomi": "コウ",
+              "kunyomi": "い(く)",
+              "meaningId": "pergi",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t10",
+          "surface": "。",
+          "reading": "。",
+          "romaji": ".",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Titik",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": ".",
+          "grammarNoteId": "Titik."
+        }
+      ]
+    },
+    {
+      "id": "mnn-10-c1",
+      "source": "curated",
+      "lessonId": "mnn-10",
+      "lessonRef": "Minna no Nihongo I - Bab 10",
+      "conversationId": "conv-mnn-10",
+      "seqOrder": 1,
+      "speaker": "A",
+      "japanese": "机の上に何がありますか。",
+      "translationId": "Di atas meja ada apa?",
+      "literalNote": "Lokasi(Di atas meja) + Subjek(apa) + Predikat(ada?).",
+      "clauses": [
+        {
+          "role": "ADVERBIAL_PLACE",
+          "labelId": "Lokasi Keberadaan",
+          "tokenIds": [
+            "t1",
+            "t2",
+            "t3",
+            "t4"
+          ]
+        },
+        {
+          "role": "TOPIC_SUBJECT",
+          "labelId": "Yang Ada (が)",
+          "tokenIds": [
+            "t5",
+            "t6"
+          ]
+        },
+        {
+          "role": "PREDICATE",
+          "labelId": "Predikat",
+          "tokenIds": [
+            "t7",
+            "t8",
+            "t9"
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "id": "t1",
+          "surface": "机",
+          "reading": "つくえ",
+          "romaji": "tsukue",
+          "scriptType": "KANJI",
+          "pos": "NOUN",
+          "posLabelId": "Kata Benda",
+          "sopRole": "ADVERBIAL_PLACE",
+          "meaningId": "meja",
+          "grammarNoteId": "Benda patokan lokasi."
+        },
+        {
+          "id": "t2",
+          "surface": "の",
+          "reading": "の",
+          "romaji": "no",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Posisi",
+          "sopRole": "ADVERBIAL_PLACE",
+          "meaningId": "dari",
+          "grammarNoteId": "Menghubungkan 机 dan 上."
+        },
+        {
+          "id": "t3",
+          "surface": "上",
+          "reading": "うえ",
+          "romaji": "ue",
+          "scriptType": "KANJI",
+          "pos": "PLACE_NOUN",
+          "posLabelId": "Kata Posisi",
+          "sopRole": "ADVERBIAL_PLACE",
+          "meaningId": "atas",
+          "grammarNoteId": "Posisi: 上 (atas), 下 (bawah), 中 (dalam), 外 (luar).",
+          "kanjiDetails": [
+            {
+              "char": "上",
+              "onyomi": "ジョウ",
+              "kunyomi": "うえ",
+              "meaningId": "atas",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t4",
+          "surface": "に",
+          "reading": "に",
+          "romaji": "ni",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Lokasi Keberadaan",
+          "sopRole": "ADVERBIAL_PLACE",
+          "meaningId": "di (tempat ada)",
+          "grammarNoteId": "Untuk kata kerja keberadaan (あります/います), lokasi memakai に (bukan で!)."
+        },
+        {
+          "id": "t5",
+          "surface": "何",
+          "reading": "なに",
+          "romaji": "nani",
+          "scriptType": "KANJI",
+          "pos": "PRONOUN",
+          "posLabelId": "Kata Tanya",
+          "sopRole": "TOPIC_SUBJECT",
+          "meaningId": "apa",
+          "grammarNoteId": "Dibaca なに di sini.",
+          "kanjiDetails": [
+            {
+              "char": "何",
+              "onyomi": "カ",
+              "kunyomi": "なに/なん",
+              "meaningId": "apa",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t6",
+          "surface": "が",
+          "reading": "が",
+          "romaji": "ga",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Subjek Keberadaan",
+          "sopRole": "TOPIC_SUBJECT",
+          "meaningId": "(penanda subjek)",
+          "grammarNoteId": "Benda yang ada ditandai partikel が."
+        },
+        {
+          "id": "t7",
+          "surface": "あります",
+          "reading": "あります",
+          "romaji": "arimasu",
+          "scriptType": "HIRAGANA",
+          "pos": "VERB",
+          "posLabelId": "Kata Kerja Keberadaan",
+          "sopRole": "PREDICATE",
+          "meaningId": "ada (benda mati)",
+          "grammarNoteId": "Dipakai khusus untuk benda mati dan tumbuhan.",
+          "conjugation": {
+            "dictionaryForm": "ある (aru)",
+            "group": "Godan (Kelompok 1)",
+            "stem": "あり (ari)",
+            "ending": "ます",
+            "negative": "ありません",
+            "past": "ありました"
+          }
+        },
+        {
+          "id": "t8",
+          "surface": "か",
+          "reading": "か",
+          "romaji": "ka",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Tanya",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": "?",
+          "grammarNoteId": "Penanda tanya."
+        },
+        {
+          "id": "t9",
+          "surface": "。",
+          "reading": "。",
+          "romaji": ".",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Titik",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": ".",
+          "grammarNoteId": "Titik."
+        }
+      ]
+    },
+    {
+      "id": "mnn-10-c2",
+      "source": "curated",
+      "lessonId": "mnn-10",
+      "lessonRef": "Minna no Nihongo I - Bab 10",
+      "conversationId": "conv-mnn-10",
+      "seqOrder": 2,
+      "speaker": "B",
+      "japanese": "マウスとコーヒーがあります。",
+      "translationId": "Ada mouse dan kopi.",
+      "literalNote": "Subjek(Mouse dan kopi) + Predikat(ada).",
+      "clauses": [
+        {
+          "role": "TOPIC_SUBJECT",
+          "labelId": "Yang Ada (が)",
+          "tokenIds": [
+            "t1",
+            "t2",
+            "t3",
+            "t4"
+          ]
+        },
+        {
+          "role": "PREDICATE",
+          "labelId": "Predikat",
+          "tokenIds": [
+            "t5",
+            "t6"
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "id": "t1",
+          "surface": "マウス",
+          "reading": "まうす",
+          "romaji": "mausu",
+          "scriptType": "KATAKANA",
+          "pos": "NOUN",
+          "posLabelId": "Kata Benda (Katakana)",
+          "sopRole": "TOPIC_SUBJECT",
+          "meaningId": "mouse (komputer)",
+          "grammarNoteId": "Katakana."
+        },
+        {
+          "id": "t2",
+          "surface": "と",
+          "reading": "と",
+          "romaji": "to",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Penghubung 'Dan'",
+          "sopRole": "TOPIC_SUBJECT",
+          "meaningId": "dan",
+          "grammarNoteId": "Menghubungkan daftar benda secara lengkap (kalau sebagian saja pakai や)."
+        },
+        {
+          "id": "t3",
+          "surface": "コーヒー",
+          "reading": "こーひー",
+          "romaji": "koohii",
+          "scriptType": "KATAKANA",
+          "pos": "NOUN",
+          "posLabelId": "Kata Benda (Katakana)",
+          "sopRole": "TOPIC_SUBJECT",
+          "meaningId": "kopi",
+          "grammarNoteId": "Perhatikan dua tanda panjang ー."
+        },
+        {
+          "id": "t4",
+          "surface": "が",
+          "reading": "が",
+          "romaji": "ga",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Subjek",
+          "sopRole": "TOPIC_SUBJECT",
+          "meaningId": "(penanda subjek)",
+          "grammarNoteId": "Penanda benda yang ada."
+        },
+        {
+          "id": "t5",
+          "surface": "あります",
+          "reading": "あります",
+          "romaji": "arimasu",
+          "scriptType": "HIRAGANA",
+          "pos": "VERB",
+          "posLabelId": "Kata Kerja Keberadaan",
+          "sopRole": "PREDICATE",
+          "meaningId": "ada",
+          "grammarNoteId": "Untuk benda mati.",
+          "conjugation": {
+            "dictionaryForm": "ある",
+            "group": "Godan",
+            "stem": "あり",
+            "ending": "ます",
+            "negative": "ありません"
+          }
+        },
+        {
+          "id": "t6",
+          "surface": "。",
+          "reading": "。",
+          "romaji": ".",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Titik",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": ".",
+          "grammarNoteId": "Titik."
+        }
+      ]
+    },
+    {
+      "id": "mnn-10-c3",
+      "source": "curated",
+      "lessonId": "mnn-10",
+      "lessonRef": "Minna no Nihongo I - Bab 10",
+      "conversationId": "conv-mnn-10",
+      "seqOrder": 3,
+      "speaker": "A",
+      "japanese": "田中さんはどこにいますか。",
+      "translationId": "Tanaka-san ada di mana?",
+      "literalNote": "Topik(Tanaka-san) + Lokasi(di mana) + Predikat(berada?).",
+      "clauses": [
+        {
+          "role": "TOPIC_SUBJECT",
+          "labelId": "Topik / Subjek",
+          "tokenIds": [
+            "t1",
+            "t2"
+          ]
+        },
+        {
+          "role": "ADVERBIAL_PLACE",
+          "labelId": "Lokasi",
+          "tokenIds": [
+            "t3",
+            "t4"
+          ]
+        },
+        {
+          "role": "PREDICATE",
+          "labelId": "Predikat",
+          "tokenIds": [
+            "t5",
+            "t6",
+            "t7"
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "id": "t1",
+          "surface": "田中さん",
+          "reading": "たなかさん",
+          "romaji": "tanaka-san",
+          "scriptType": "MIXED",
+          "pos": "NOUN",
+          "posLabelId": "Orang",
+          "sopRole": "TOPIC_SUBJECT",
+          "meaningId": "Saudara Tanaka",
+          "grammarNoteId": "Orang/makhluk hidup.",
+          "kanjiDetails": [
+            {
+              "char": "田",
+              "onyomi": "デン",
+              "kunyomi": "た",
+              "meaningId": "sawah",
+              "jlpt": "N5"
+            },
+            {
+              "char": "中",
+              "onyomi": "チュウ",
+              "kunyomi": "なか",
+              "meaningId": "tengah",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "surface": "は",
+          "reading": "わ",
+          "romaji": "wa",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Topik",
+          "sopRole": "TOPIC_SUBJECT",
+          "meaningId": "(penanda topik)",
+          "grammarNoteId": "Tanaka-san menjadi topik."
+        },
+        {
+          "id": "t3",
+          "surface": "どこ",
+          "reading": "どこ",
+          "romaji": "doko",
+          "scriptType": "HIRAGANA",
+          "pos": "PRONOUN",
+          "posLabelId": "Kata Tanya",
+          "sopRole": "ADVERBIAL_PLACE",
+          "meaningId": "mana",
+          "grammarNoteId": "Lokasi."
+        },
+        {
+          "id": "t4",
+          "surface": "に",
+          "reading": "に",
+          "romaji": "ni",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Lokasi",
+          "sopRole": "ADVERBIAL_PLACE",
+          "meaningId": "di",
+          "grammarNoteId": "Menandai lokasi berada."
+        },
+        {
+          "id": "t5",
+          "surface": "います",
+          "reading": "います",
+          "romaji": "imasu",
+          "scriptType": "HIRAGANA",
+          "pos": "VERB",
+          "posLabelId": "Kata Kerja Keberadaan",
+          "sopRole": "PREDICATE",
+          "meaningId": "ada (orang/hewan)",
+          "grammarNoteId": "Berbeda dengan あります, います dipakai khusus untuk manusia dan hewan!",
+          "conjugation": {
+            "dictionaryForm": "いる (iru)",
+            "group": "Ichidan (Kelompok 2)",
+            "stem": "い (i)",
+            "ending": "ます",
+            "negative": "いません",
+            "past": "いました"
+          }
+        },
+        {
+          "id": "t6",
+          "surface": "か",
+          "reading": "か",
+          "romaji": "ka",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Tanya",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": "?",
+          "grammarNoteId": "Penanda tanya."
+        },
+        {
+          "id": "t7",
+          "surface": "。",
+          "reading": "。",
+          "romaji": ".",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Titik",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": ".",
+          "grammarNoteId": "Titik."
+        }
+      ]
+    },
+    {
+      "id": "it-01-c1",
+      "source": "curated",
+      "lessonId": "it-01",
+      "lessonRef": "Bonus IT: Standup Engineer",
+      "conversationId": "conv-it-01",
+      "seqOrder": 1,
+      "speaker": "Leader",
+      "japanese": "今朝、サーバーにエラーがありましたか。",
+      "translationId": "Pagi ini, apakah ada error di server?",
+      "literalNote": "Waktu(Pagi ini) + Lokasi(di server) + Subjek(error) + Predikat(apakah ada?).",
+      "clauses": [
+        {
+          "role": "ADVERBIAL_TIME",
+          "labelId": "Waktu",
+          "tokenIds": [
+            "t1",
+            "t2"
+          ]
+        },
+        {
+          "role": "ADVERBIAL_PLACE",
+          "labelId": "Lokasi",
+          "tokenIds": [
+            "t3",
+            "t4"
+          ]
+        },
+        {
+          "role": "TOPIC_SUBJECT",
+          "labelId": "Subjek (が)",
+          "tokenIds": [
+            "t5",
+            "t6"
+          ]
+        },
+        {
+          "role": "PREDICATE",
+          "labelId": "Predikat",
+          "tokenIds": [
+            "t7",
+            "t8",
+            "t9"
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "id": "t1",
+          "surface": "今朝",
+          "reading": "けさ",
+          "romaji": "kesa",
+          "scriptType": "KANJI",
+          "pos": "TIME_NOUN",
+          "posLabelId": "Waktu",
+          "sopRole": "ADVERBIAL_TIME",
+          "meaningId": "pagi ini",
+          "grammarNoteId": "Bacaan khusus (jukujikun): 今 + 朝 dibaca けさ.",
+          "kanjiDetails": [
+            {
+              "char": "今",
+              "onyomi": "コン",
+              "kunyomi": "いま",
+              "meaningId": "sekarang",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "surface": "、",
+          "reading": "、",
+          "romaji": ",",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Koma",
+          "sopRole": "ADVERBIAL_TIME",
+          "meaningId": ",",
+          "grammarNoteId": "Koma."
+        },
+        {
+          "id": "t3",
+          "surface": "サーバー",
+          "reading": "さーばー",
+          "romaji": "saabaa",
+          "scriptType": "KATAKANA",
+          "pos": "NOUN",
+          "posLabelId": "Istilah IT (Katakana)",
+          "sopRole": "ADVERBIAL_PLACE",
+          "meaningId": "server",
+          "grammarNoteId": "Katakana dengan dua vokal panjang ー.",
+          "kanaNoteId": "サ + ー = saa, バ + ー = baa."
+        },
+        {
+          "id": "t4",
+          "surface": "に",
+          "reading": "に",
+          "romaji": "ni",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Lokasi",
+          "sopRole": "ADVERBIAL_PLACE",
+          "meaningId": "di",
+          "grammarNoteId": "Lokasi keberadaan error."
+        },
+        {
+          "id": "t5",
+          "surface": "エラー",
+          "reading": "えらー",
+          "romaji": "eraa",
+          "scriptType": "KATAKANA",
+          "pos": "NOUN",
+          "posLabelId": "Istilah IT (Katakana)",
+          "sopRole": "TOPIC_SUBJECT",
+          "meaningId": "error",
+          "grammarNoteId": "Dari bahasa Inggris 'error'."
+        },
+        {
+          "id": "t6",
+          "surface": "が",
+          "reading": "が",
+          "romaji": "ga",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Subjek",
+          "sopRole": "TOPIC_SUBJECT",
+          "meaningId": "(penanda subjek)",
+          "grammarNoteId": "Menandai error sebagai hal yang ada/terjadi."
+        },
+        {
+          "id": "t7",
+          "surface": "ありました",
+          "reading": "ありました",
+          "romaji": "arimashita",
+          "scriptType": "HIRAGANA",
+          "pos": "VERB",
+          "posLabelId": "Kata Kerja Lampau",
+          "sopRole": "PREDICATE",
+          "meaningId": "ada (tadi)",
+          "grammarNoteId": "Bentuk lampau sopan dari あります.",
+          "conjugation": {
+            "dictionaryForm": "ある",
+            "group": "Godan",
+            "stem": "あり",
+            "ending": "ました",
+            "negative": "ありません",
+            "past": "ありました"
+          }
+        },
+        {
+          "id": "t8",
+          "surface": "か",
+          "reading": "か",
+          "romaji": "ka",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Tanya",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": "?",
+          "grammarNoteId": "Penanda tanya."
+        },
+        {
+          "id": "t9",
+          "surface": "。",
+          "reading": "。",
+          "romaji": ".",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Titik",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": ".",
+          "grammarNoteId": "Titik."
+        }
+      ]
+    },
+    {
+      "id": "it-01-c2",
+      "source": "curated",
+      "lessonId": "it-01",
+      "lessonRef": "Bonus IT: Standup Engineer",
+      "conversationId": "conv-it-01",
+      "seqOrder": 2,
+      "speaker": "Kai",
+      "japanese": "はい、でも今はもう大丈夫です。",
+      "translationId": "Ya, tapi sekarang sudah aman / tidak apa-apa.",
+      "literalNote": "Respon(Ya) + Penghubung(tapi) + Waktu(sekarang) + Predikat(sudah aman).",
+      "clauses": [
+        {
+          "role": "CONJUNCTION",
+          "labelId": "Respon",
+          "tokenIds": [
+            "t1",
+            "t2",
+            "t3"
+          ]
+        },
+        {
+          "role": "ADVERBIAL_TIME",
+          "labelId": "Waktu",
+          "tokenIds": [
+            "t4",
+            "t5"
+          ]
+        },
+        {
+          "role": "PREDICATE",
+          "labelId": "Predikat",
+          "tokenIds": [
+            "t6",
+            "t7",
+            "t8",
+            "t9"
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "id": "t1",
+          "surface": "はい",
+          "reading": "はい",
+          "romaji": "hai",
+          "scriptType": "HIRAGANA",
+          "pos": "EXPRESSION",
+          "posLabelId": "Respon",
+          "sopRole": "CONJUNCTION",
+          "meaningId": "ya",
+          "grammarNoteId": "Ya."
+        },
+        {
+          "id": "t2",
+          "surface": "、",
+          "reading": "、",
+          "romaji": ",",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Koma",
+          "sopRole": "CONJUNCTION",
+          "meaningId": ",",
+          "grammarNoteId": "Koma."
+        },
+        {
+          "id": "t3",
+          "surface": "でも",
+          "reading": "でも",
+          "romaji": "demo",
+          "scriptType": "HIRAGANA",
+          "pos": "CONJUNCTION",
+          "posLabelId": "Penghubung",
+          "sopRole": "CONJUNCTION",
+          "meaningId": "tetapi",
+          "grammarNoteId": "Kontras."
+        },
+        {
+          "id": "t4",
+          "surface": "今",
+          "reading": "いま",
+          "romaji": "ima",
+          "scriptType": "KANJI",
+          "pos": "TIME_NOUN",
+          "posLabelId": "Waktu",
+          "sopRole": "ADVERBIAL_TIME",
+          "meaningId": "sekarang",
+          "grammarNoteId": "Sekarang.",
+          "kanjiDetails": [
+            {
+              "char": "今",
+              "onyomi": "コン",
+              "kunyomi": "いま",
+              "meaningId": "sekarang",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t5",
+          "surface": "は",
+          "reading": "わ",
+          "romaji": "wa",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Kontras",
+          "sopRole": "ADVERBIAL_TIME",
+          "meaningId": "(sekarang ini)",
+          "grammarNoteId": "Kontras antara tadi pagi dan sekarang."
+        },
+        {
+          "id": "t6",
+          "surface": "もう",
+          "reading": "もう",
+          "romaji": "mou",
+          "scriptType": "HIRAGANA",
+          "pos": "ADVERB",
+          "posLabelId": "Kata Keterangan",
+          "sopRole": "PREDICATE",
+          "meaningId": "sudah",
+          "grammarNoteId": "Menyatakan perubahan status menjadi sudah beres."
+        },
+        {
+          "id": "t7",
+          "surface": "大丈夫",
+          "reading": "だいじょうぶ",
+          "romaji": "daijoubu",
+          "scriptType": "KANJI",
+          "pos": "NA_ADJ",
+          "posLabelId": "Kata Sifat-な",
+          "sopRole": "PREDICATE",
+          "meaningId": "aman / baik-baik saja",
+          "grammarNoteId": "Sangat sering dipakai di kantor Jepang.",
+          "kanjiDetails": [
+            {
+              "char": "大",
+              "onyomi": "ダイ/タイ",
+              "kunyomi": "おお(きい)",
+              "meaningId": "besar",
+              "jlpt": "N5"
+            }
+          ]
+        },
+        {
+          "id": "t8",
+          "surface": "です",
+          "reading": "です",
+          "romaji": "desu",
+          "scriptType": "HIRAGANA",
+          "pos": "COPULA",
+          "posLabelId": "Kopula Sopan",
+          "sopRole": "PREDICATE",
+          "meaningId": "adalah",
+          "grammarNoteId": "Kopula."
+        },
+        {
+          "id": "t9",
+          "surface": "。",
+          "reading": "。",
+          "romaji": ".",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Titik",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": ".",
+          "grammarNoteId": "Titik."
+        }
+      ]
+    },
+    {
+      "id": "it-01-c3",
+      "source": "curated",
+      "lessonId": "it-01",
+      "lessonRef": "Bonus IT: Standup Engineer",
+      "conversationId": "conv-it-01",
+      "seqOrder": 3,
+      "speaker": "Kai",
+      "japanese": "これからログを確認します。",
+      "translationId": "Mulai sekarang saya akan mengecek log.",
+      "literalNote": "Waktu(Mulai sekarang) + Objek(log) + Predikat(mengecek).",
+      "clauses": [
+        {
+          "role": "ADVERBIAL_TIME",
+          "labelId": "Waktu",
+          "tokenIds": [
+            "t1"
+          ]
+        },
+        {
+          "role": "OBJECT",
+          "labelId": "Objek",
+          "tokenIds": [
+            "t2",
+            "t3"
+          ]
+        },
+        {
+          "role": "PREDICATE",
+          "labelId": "Predikat",
+          "tokenIds": [
+            "t4",
+            "t5"
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "id": "t1",
+          "surface": "これから",
+          "reading": "これから",
+          "romaji": "kore kara",
+          "scriptType": "HIRAGANA",
+          "pos": "TIME_NOUN",
+          "posLabelId": "Keterangan Waktu",
+          "sopRole": "ADVERBIAL_TIME",
+          "meaningId": "mulai sekarang / sebentar lagi",
+          "grammarNoteId": "Menyatakan tindakan yang segera dilakukan."
+        },
+        {
+          "id": "t2",
+          "surface": "ログ",
+          "reading": "ろぐ",
+          "romaji": "rogu",
+          "scriptType": "KATAKANA",
+          "pos": "NOUN",
+          "posLabelId": "Istilah IT (Katakana)",
+          "sopRole": "OBJECT",
+          "meaningId": "log (catatan sistem)",
+          "grammarNoteId": "Dari bahasa Inggris 'log'."
+        },
+        {
+          "id": "t3",
+          "surface": "を",
+          "reading": "を",
+          "romaji": "o",
+          "scriptType": "HIRAGANA",
+          "pos": "PARTICLE",
+          "posLabelId": "Partikel Objek",
+          "sopRole": "OBJECT",
+          "meaningId": "(penanda objek)",
+          "grammarNoteId": "Partikel objek."
+        },
+        {
+          "id": "t4",
+          "surface": "確認します",
+          "reading": "かくにんします",
+          "romaji": "kakunin shimasu",
+          "scriptType": "MIXED",
+          "pos": "VERB",
+          "posLabelId": "Kata Kerja する (Kelompok 3)",
+          "sopRole": "PREDICATE",
+          "meaningId": "mengecek / mengonfirmasi",
+          "grammarNoteId": "Kata benda 確認 + します menjadi kata kerja 'melakukan konfirmasi'.",
+          "conjugation": {
+            "dictionaryForm": "確認する (kakunin suru)",
+            "group": "Suru-verb (Kelompok 3)",
+            "stem": "確認し",
+            "ending": "ます",
+            "negative": "確認しません",
+            "past": "確認しました",
+            "teForm": "確認して"
+          }
+        },
+        {
+          "id": "t5",
+          "surface": "。",
+          "reading": "。",
+          "romaji": ".",
+          "scriptType": "PUNCTUATION",
+          "pos": "PUNCTUATION",
+          "posLabelId": "Titik",
+          "sopRole": "SENTENCE_FINAL",
+          "meaningId": ".",
+          "grammarNoteId": "Titik."
+        }
+      ]
+    }
+  ]
+}
