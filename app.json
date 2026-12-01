@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "nihongo-app",
+    "name": "SUMI · 墨",
     "slug": "nihongo-app",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -29,7 +29,7 @@
       [
         "expo-splash-screen",
         {
-          "backgroundColor": "#208AEF",
+          "backgroundColor": "#f3ede1",
           "image": "./assets/images/splash-icon.png",
           "imageWidth": 76
         }
